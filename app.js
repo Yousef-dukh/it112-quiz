@@ -215,32 +215,81 @@ function startQuiz(questions, settings) {
 
 const isPractice = session => ['practice', 'mistakes'].includes(session.settings.mode);
 const labelForType = question => TYPES[question.type];
+const matchLetter = index => String.fromCharCode(65 + index);
+
+function matchingControls(question, order, answer, locked) {
+  return `<div class="matching-grid">
+    <section class="match-column" aria-labelledby="match-items">
+      <h2 id="match-items">Column A · Items</h2>
+      <ul class="match-list">
+        ${question.pairs.map((pair, row) => `
+          <li class="match-card">
+            <div id="match-item-${row}" class="match-label">
+              <span class="match-badge">${matchLetter(row)}</span><span>${escapeHTML(pair.left)}</span>
+            </div>
+            ${locked ? `<p class="match-selection">Your match: ${order.indexOf(answer?.[row]) + 1 || '—'}</p>` : `
+              <div class="match-buttons" role="group" aria-labelledby="match-item-${row}">
+                ${order.map((right, index) => `<button type="button" data-action="match" data-row="${row}" data-value="${index}"
+                    aria-label="Answer ${index + 1} for item ${matchLetter(row)}"
+                    aria-pressed="${answer?.[row] === right}"${disabled(answer?.includes(right) && answer[row] !== right)}>${index + 1}</button>`).join('')}
+              </div>`}
+          </li>`).join('')}
+      </ul>
+    </section>
+    <section class="match-column" aria-labelledby="match-options">
+      <h2 id="match-options">Column B · Answers</h2>
+      <ol class="match-list" role="list">
+        ${order.map((right, index) => `<li class="match-card match-label">
+          <span class="match-badge">${index + 1}</span><span>${escapeHTML(right)}</span>
+        </li>`).join('')}
+      </ol>
+    </section>
+  </div>`;
+}
+
 function answerControls(question, item, answer, locked) {
-  if (question.type === 'matching') {
-    return question.pairs.map((pair, index) => `<label class="chapter-check" style="display:grid">
-      <strong>${escapeHTML(pair.left)}</strong>
-      <select name="pair-${index}" data-pair="${index}"${disabled(locked)}>
-        <option value="">Select a match</option>
-        ${item.order.map(right => `<option value="${escapeHTML(right)}"${selected(answer?.[index] === right)}>${escapeHTML(right)}</option>`).join('')}
-      </select>
-    </label>`).join('');
-  }
+  if (question.type === 'matching') return matchingControls(question, item.order, answer, locked);
   return item.order.map(id => {
     const choice = question.options.find(option => option.id === id);
-    return `<label class="choice"><input type="${question.type === 'ms' ? 'checkbox' : 'radio'}" name="answer" value="${escapeHTML(id)}"${checked(answer?.includes(id))}${disabled(locked)}><span>${escapeHTML(choice.text)}</span></label>`;
+    const status = locked && (question.correct.includes(id) ? 'correct' : answer?.includes(id) ? 'incorrect' : '');
+    const caption = status === 'correct' ? '✓ Correct answer' : '✕ Incorrect selection';
+    return `<label class="choice${status ? ` choice-${status}` : ''}"><input type="${question.type === 'ms' ? 'checkbox' : 'radio'}" name="answer" value="${escapeHTML(id)}"${checked(answer?.includes(id))}${disabled(locked)}>
+      <span class="choice-text">${escapeHTML(choice.text)}${status ? `<span class="choice-status">${caption}</span>` : ''}</span>
+    </label>`;
   }).join('');
 }
 
-function feedback(question, answer, status) {
+function feedback(question, answer, status, order) {
   let choices;
   if (question.type === 'matching') {
-    choices = question.pairs.map((pair, index) => `<li><strong>${escapeHTML(pair.left)} → ${escapeHTML(pair.right)}</strong>${answer?.[index] && answer[index] !== pair.right
-      ? ` (You chose ${escapeHTML(answer[index])}.)` : ''} ${escapeHTML(pair.feedback)}</li>`).join('');
+    choices = question.pairs.map((pair, index) => {
+      const chosen = answer?.[index];
+      const outcome = chosen ? chosen === pair.right ? 'correct' : 'incorrect' : '';
+      const match = order ? `${matchLetter(index)} → ${order.indexOf(pair.right) + 1} · ` : '';
+      const selection = outcome === 'incorrect' ? `You chose ${order ? `${order.indexOf(chosen) + 1} · ` : ''}${escapeHTML(chosen)}.` : '';
+      return `<li class="feedback-item ${outcome}">
+        <strong>${match}${escapeHTML(pair.left)} → ${escapeHTML(pair.right)}</strong>
+        ${outcome ? `<span class="feedback-tag">${outcome === 'correct' ? '✓ Correct match' : '✕ Incorrect match'}</span>` : ''}
+        <p>${selection ? `${selection} ` : ''}${escapeHTML(pair.feedback)}</p>
+      </li>`;
+    }).join('');
   } else {
-    choices = question.options.map(option => `<li><strong>${escapeHTML(option.text)}</strong> · ${question.correct.includes(option.id) ? 'Correct option' : 'Incorrect option'}${answer?.includes(option.id) ? ' · You selected' : ''}. ${escapeHTML(option.feedback)}</li>`).join('');
+    choices = question.options.map(option => {
+      const correct = question.correct.includes(option.id);
+      const chosen = answer?.includes(option.id);
+      return `<li class="feedback-item ${correct ? 'correct' : chosen ? 'incorrect' : ''}">
+        <strong>${escapeHTML(option.text)}</strong>
+        <span class="feedback-tag">${correct ? '✓ Correct option' : '✕ Incorrect option'}${chosen ? ' · You selected' : ''}</span>
+        <p>${escapeHTML(option.feedback)}</p>
+      </li>`;
+    }).join('');
   }
-  return `<div class="stack"><p class="${status === 'correct' ? 'answer-correct' : 'answer-incorrect'}">${{ correct: 'Correct', incorrect: 'Incorrect', unanswered: 'Unanswered' }[status]}</p>
-    <p class="meta">${questionRef(question)}</p><ul style="margin:0;padding-left:22px">${choices}</ul></div>`;
+  const label = { correct: 'Correct!', incorrect: 'Incorrect!', unanswered: 'Unanswered' }[status];
+  const icon = { correct: '✓', incorrect: '✕', unanswered: '–' }[status];
+  return `<div class="stack answer-feedback">
+    <p class="answer-verdict ${status}" tabindex="-1"><span aria-hidden="true">${icon}</span> ${label}</p>
+    <p class="meta">${questionRef(question)}</p><ul class="feedback-list">${choices}</ul>
+  </div>`;
 }
 
 function quiz() {
@@ -262,11 +311,11 @@ function quiz() {
       </div>
       <h1 id="question-heading" tabindex="-1">${escapeHTML(question.prompt)}</h1>
       ${question.type === 'ms' ? '<p class="subtle">Select every correct option.</p>' : ''}
-      ${question.type === 'matching' ? '<p class="subtle">Choose the match for each item. Each answer can be used once.</p>' : ''}
+      ${question.type === 'matching' ? '<p class="subtle">Choose a number for each letter. Tap a selected number again to clear it.</p>' : ''}
       <form id="answers" class="form-list" aria-labelledby="question-heading">${answerControls(question, item, answers[index], locked.includes(index))}</form>
       ${practice && !locked.includes(index) ? `<div class="actions">${button('Check answer', 'check', true)}${button(hints.includes(index) ? 'Hide hint' : 'Show hint', 'hint')}</div>
         ${hints.includes(index) ? `<p class="notice">${escapeHTML(question.hint)}</p>` : ''}<p id="answer-message" role="status" class="subtle"></p>` : ''}
-      ${practice && locked.includes(index) ? feedback(question, answers[index], grade(question, answers[index])) : ''}
+      ${practice && locked.includes(index) ? feedback(question, answers[index], grade(question, answers[index]), item.order) : ''}
     </div>
     <div class="between">
       <div class="actions"><button type="button" data-action="previous"${disabled(index === 0)}>Previous</button>
@@ -446,28 +495,38 @@ function render(focus = false) {
   }
 }
 
-function changeAnswer(form, input) {
+function setCurrentAnswer(answer) {
   const session = progress.active;
   const { index, items } = session;
   const question = lookup.get(items[index].id);
-  if (session.locked.includes(index)) return;
-  if (question.type === 'matching') {
-    if (input.value) {
-      for (const other of form.querySelectorAll('select')) {
-        if (other !== input && other.value === input.value) other.value = '';
-      }
-    }
-    session.answers[index] = [...form.querySelectorAll('select')].map(select => select.value);
-  } else {
-    session.answers[index] = [...form.querySelectorAll('input:checked')].map(option => option.value);
-  }
+  session.answers[index] = answer;
   save();
+  const message = main.querySelector('#answer-message');
+  if (message) message.textContent = '';
   const answered = items.filter((row, number) => hasAnswer(lookup.get(row.id), session.answers[number])).length;
   main.querySelector('progress').value = answered;
   const navButton = main.querySelector(`[data-action="jump"][data-value="${index}"]`);
-  const complete = hasAnswer(question, session.answers[index]);
+  const complete = hasAnswer(question, answer);
   navButton.classList.toggle('answered', complete);
   navButton.setAttribute('aria-label', `Question ${index + 1}, ${complete ? 'answered' : 'unanswered'}${session.flags.includes(index) ? ', flagged' : ''}`);
+}
+
+function selectMatch(control, session) {
+  const { index, items } = session;
+  if (session.locked.includes(index)) return;
+  const { order } = items[index];
+  const row = Number(control.dataset.row);
+  const right = order[Number(control.dataset.value)];
+  const answer = session.answers[index]?.slice() ?? order.map(() => '');
+  if (answer[row] !== right && answer.includes(right)) return;
+  answer[row] = answer[row] === right ? '' : right;
+  setCurrentAnswer(answer);
+  for (const choice of main.querySelectorAll('[data-action="match"]')) {
+    const value = order[Number(choice.dataset.value)];
+    const active = answer[Number(choice.dataset.row)] === value;
+    choice.setAttribute('aria-pressed', String(active));
+    choice.disabled = !active && answer.includes(value);
+  }
 }
 
 function openFinal() {
@@ -539,6 +598,9 @@ function handleClick(event) {
       main.querySelector(`[data-action="${action}"]`)?.focus({ preventScroll: true });
       break;
     }
+    case 'match':
+      selectMatch(control, session);
+      break;
     case 'check': {
       const question = lookup.get(session.items[session.index].id);
       if (!hasAnswer(question, session.answers[session.index])) {
@@ -548,8 +610,9 @@ function handleClick(event) {
       session.locked.push(session.index);
       save();
       render();
-      main.querySelector('.quiz-card .answer-correct, .quiz-card .answer-incorrect')?.setAttribute('role', 'status');
-      main.querySelector('[data-action="next"]:enabled, [data-action="review"]')?.focus({ preventScroll: true });
+      const verdict = main.querySelector('.quiz-card .answer-verdict');
+      verdict.focus({ preventScroll: true });
+      verdict.scrollIntoView({ block: 'nearest' });
       break;
     }
     case 'review':
@@ -608,7 +671,10 @@ main.addEventListener('input', event => {
 });
 main.addEventListener('change', event => {
   const input = event.target;
-  if (input.form?.id === 'answers') changeAnswer(input.form, input);
+  if (input.form?.id === 'answers') {
+    if (progress.active.locked.includes(progress.active.index)) return;
+    setCurrentAnswer([...input.form.querySelectorAll('input:checked')].map(option => option.value));
+  }
   else if (input.form?.id === 'builder' && input.name === 'mode') {
     const mode = input.value;
     const values = readForm(input.form);
@@ -687,7 +753,7 @@ async function init() {
     updateClock();
     setInterval(updateClock, 500);
     if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).catch(() => {});
     }
   } catch (error) {
     console.error(error);

@@ -1,10 +1,11 @@
 const CACHE_PREFIX = `it112-study-room-${self.registration.scope}-`;
-const CACHE = `${CACHE_PREFIX}v2`;
+const CACHE = `${CACHE_PREFIX}v3`;
 const FILES = ['./', './index.html', './styles.css', './app.js', './engine.js', './data/chapters.json',
   ...Array.from({ length: 9 }, (_, index) => `./data/chapter-${index + 1}.json`)];
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
+  const requests = FILES.map(path => new Request(new URL(path, self.registration.scope), { cache: 'reload' }));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(requests)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
@@ -22,12 +23,20 @@ self.addEventListener('fetch', event => {
   const childPath = './' + url.pathname.slice(new URL(self.registration.scope).pathname.length);
   if (request.mode !== 'navigate' && !FILES.includes(childPath)) return;
   event.respondWith((async () => {
+    let networkResponse;
     try {
-      const response = await fetch(request);
-      if (response.ok) return response;
-      return (await caches.match(request)) ?? response;
+      networkResponse = await fetch(request, { cache: 'no-cache' });
+      if (networkResponse.ok) return networkResponse;
     } catch {
-      return (await caches.match(request)) ?? (request.mode === 'navigate' ? await caches.match('./index.html') : Response.error());
+      // The versioned cache serves a complete copy when the network is unavailable.
     }
+    const cache = await caches.open(CACHE);
+    const cached = await cache.match(request);
+    if (cached) return cached;
+    if (request.mode === 'navigate') {
+      const page = await cache.match(new URL('./index.html', self.registration.scope));
+      if (page) return page;
+    }
+    return networkResponse ?? Response.error();
   })());
 });
