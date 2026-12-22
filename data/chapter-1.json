@@ -1,0 +1,1155 @@
+[
+  {
+    "id": "c1-s2-1",
+    "chapter": 1,
+    "slide": 2,
+    "page": 2,
+    "important": false,
+    "topic": "Information and data",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The presentation identifies binary digits as the representation used for information.",
+    "hint": "Think about the two values mentioned.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Binary represents information with the digits 0 and 1."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Binary represents information with the digits 0 and 1."
+      }
+    ]
+  },
+  {
+    "id": "c1-s3-1",
+    "chapter": 1,
+    "slide": 3,
+    "page": 3,
+    "important": false,
+    "topic": "Computer fundamentals",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which elements does the course list as required for a computer to perform useful tasks?",
+    "hint": "Include the people involved as well as the machine.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Hardware",
+        "feedback": "The physical equipment is one of the three elements."
+      },
+      {
+        "id": "b",
+        "text": "Software",
+        "feedback": "The instructions are one of the three elements."
+      },
+      {
+        "id": "c",
+        "text": "A user",
+        "feedback": "The course lists the computer user as the third element."
+      },
+      {
+        "id": "d",
+        "text": "An Internet connection",
+        "feedback": "The three-element model does not require a network."
+      }
+    ]
+  },
+  {
+    "id": "c1-s4-1",
+    "chapter": 1,
+    "slide": 4,
+    "page": 4,
+    "important": false,
+    "topic": "Input and output",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each task to its role in the computer system.",
+    "hint": "Follow data from entry through its later use.",
+    "pairs": [
+      {
+        "left": "Entering speech through a microphone",
+        "right": "Input",
+        "feedback": "The microphone captures data for the system."
+      },
+      {
+        "left": "Manipulating values with CPU instructions",
+        "right": "Processing",
+        "feedback": "The processor works on the input according to instructions."
+      },
+      {
+        "left": "Playing a result through speakers",
+        "right": "Output",
+        "feedback": "The speakers present the processed result."
+      },
+      {
+        "left": "Saving the result on an optical disc",
+        "right": "Storage",
+        "feedback": "The disc retains data for later use."
+      }
+    ]
+  },
+  {
+    "id": "c1-s7-1",
+    "chapter": 1,
+    "slide": 7,
+    "page": 7,
+    "important": false,
+    "topic": "Computer types",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which computer type does the slide associate with large organizations and use with terminals?",
+    "hint": "Think about a centralized computer serving an organization.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Mainframe",
+        "feedback": "The slide pairs mainframes with organizations such as banks and airlines and with terminal use."
+      },
+      {
+        "id": "b",
+        "text": "Workstation",
+        "feedback": "Workstations are presented for technical work such as design."
+      },
+      {
+        "id": "c",
+        "text": "Microcontroller",
+        "feedback": "A microcontroller is intended for embedded tasks."
+      },
+      {
+        "id": "d",
+        "text": "Personal digital assistant",
+        "feedback": "This is a handheld microcomputer."
+      }
+    ]
+  },
+  {
+    "id": "c1-s8-1",
+    "chapter": 1,
+    "slide": 8,
+    "page": 8,
+    "important": false,
+    "topic": "Engineering workstations",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which system is the most direct course example for designing an airplane with computer-aided design?",
+    "hint": "Identify the computer type linked with complex engineering calculations.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Workstation",
+        "feedback": "The course specifically uses airplane design as a workstation example."
+      },
+      {
+        "id": "b",
+        "text": "Mainframe",
+        "feedback": "The mainframe slide focuses on large organizations and terminals."
+      },
+      {
+        "id": "c",
+        "text": "Microcontroller",
+        "feedback": "An embedded controller is intended for a specific device function."
+      },
+      {
+        "id": "d",
+        "text": "PDA",
+        "feedback": "A PDA is described as a handheld microcomputer."
+      }
+    ]
+  },
+  {
+    "id": "c1-s9-1",
+    "chapter": 1,
+    "slide": 9,
+    "page": 9,
+    "important": false,
+    "topic": "Microcomputers",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The course classifies a notebook computer as a type of microcomputer.",
+    "hint": "Consider where laptops appear in the classification.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The personal-computer category includes laptops and notebooks."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The personal-computer category includes laptops and notebooks."
+      }
+    ]
+  },
+  {
+    "id": "c1-s11-1",
+    "chapter": 1,
+    "slide": 11,
+    "page": 11,
+    "important": false,
+    "topic": "Embedded computers",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "A small, specialized processor inside a smart appliance is called what?",
+    "hint": "Focus on a computer built into another product.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Microcontroller",
+        "feedback": "The slide also calls a microcontroller an embedded computer."
+      },
+      {
+        "id": "b",
+        "text": "Supercomputer",
+        "feedback": "A supercomputer uses many processors for large computations."
+      },
+      {
+        "id": "c",
+        "text": "Mainframe",
+        "feedback": "A mainframe serves large organizations."
+      },
+      {
+        "id": "d",
+        "text": "Workstation",
+        "feedback": "A workstation is a PC for tasks such as design and scientific work."
+      }
+    ]
+  },
+  {
+    "id": "c1-s12-1",
+    "chapter": 1,
+    "slide": 12,
+    "page": 12,
+    "important": false,
+    "topic": "Computer simulation",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which computer type is illustrated by simulations of hurricane tracks and ocean currents?",
+    "hint": "Consider the scale of the calculations described.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Supercomputer",
+        "feedback": "Those simulations are examples of work for supercomputers."
+      },
+      {
+        "id": "b",
+        "text": "Microcontroller",
+        "feedback": "The microcontroller example is a specialized processor embedded in a device."
+      },
+      {
+        "id": "c",
+        "text": "Laptop",
+        "feedback": "The defining laptop feature here is portable integration."
+      },
+      {
+        "id": "d",
+        "text": "Mainframe",
+        "feedback": "The mainframe example describes large organizations and terminals."
+      }
+    ]
+  },
+  {
+    "id": "c1-s13-1",
+    "chapter": 1,
+    "slide": 13,
+    "page": 13,
+    "important": false,
+    "topic": "Client/server model",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each client/server term to the correct role.",
+    "hint": "Separate the provider, the requesting devices, and the whole arrangement.",
+    "pairs": [
+      {
+        "left": "Server",
+        "right": "Provides shared services to other computers",
+        "feedback": "A server supplies services such as shared data or programs."
+      },
+      {
+        "left": "Client",
+        "right": "Connects to the service provider",
+        "feedback": "PCs, workstations, and other devices can act as clients."
+      },
+      {
+        "left": "Client/server network",
+        "right": "Links the provider and the clients",
+        "feedback": "The network is formed by linking servers and clients."
+      }
+    ]
+  },
+  {
+    "id": "c1-s14-1",
+    "chapter": 1,
+    "slide": 14,
+    "page": 14,
+    "important": false,
+    "topic": "Laptop characteristics",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which characteristics does the course use to distinguish laptops from desktops?",
+    "hint": "Look for physical or operating characteristics of the computer.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Size and weight",
+        "feedback": "The slide lists both under laptop distinguishing features."
+      },
+      {
+        "id": "b",
+        "text": "Input devices",
+        "feedback": "The integrated input arrangement is one difference."
+      },
+      {
+        "id": "c",
+        "text": "Power source",
+        "feedback": "The power source is explicitly listed."
+      },
+      {
+        "id": "d",
+        "text": "Number-system base",
+        "feedback": "The slide gives no separate laptop number-system base."
+      }
+    ]
+  },
+  {
+    "id": "c1-s15-1",
+    "chapter": 1,
+    "slide": 15,
+    "page": 15,
+    "important": false,
+    "topic": "Internet of Things",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which example most directly shows the IoT idea as explained in the course?",
+    "hint": "The connected functionality must be built into a thing.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "An Internet-connected thermostat controlled by home automation software",
+        "feedback": "The lecture lists thermostats among connected home devices."
+      },
+      {
+        "id": "b",
+        "text": "A thermostat adjusted only with a physical dial",
+        "feedback": "This example lacks the network functionality in the IoT definition."
+      },
+      {
+        "id": "c",
+        "text": "A local file organized into a folder",
+        "feedback": "File organization is a desktop task with no connected device specified."
+      },
+      {
+        "id": "d",
+        "text": "A mouse used to drag an icon",
+        "feedback": "The mouse is serving as an input device in this example."
+      }
+    ]
+  },
+  {
+    "id": "c1-s16-1",
+    "chapter": 1,
+    "slide": 16,
+    "page": 16,
+    "important": false,
+    "topic": "Operating systems",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The course describes the operating system as providing tools to configure hardware.",
+    "hint": "Consider the software layer between applications and hardware.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The OS controls hardware access and provides hardware configuration tools."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The OS controls hardware access and provides hardware configuration tools."
+      }
+    ]
+  },
+  {
+    "id": "c1-s17-1",
+    "chapter": 1,
+    "slide": 17,
+    "page": 17,
+    "important": false,
+    "topic": "Booting",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The slide defines booting as saving the operating system from main memory back to disk.",
+    "hint": "Determine which direction the operating system is moved during startup.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. Booting loads the operating system into main memory."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. Booting loads the operating system into main memory."
+      }
+    ]
+  },
+  {
+    "id": "c1-s18-1",
+    "chapter": 1,
+    "slide": 18,
+    "page": 18,
+    "important": false,
+    "topic": "Motherboards",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "What is another term for the mainboard that connects a computer’s components?",
+    "hint": "The name identifies the system’s central circuit board.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Motherboard",
+        "feedback": "The slide uses motherboard, system board, and mainboard for the same component."
+      },
+      {
+        "id": "b",
+        "text": "Workstation",
+        "feedback": "This is a type of computer, not a board."
+      },
+      {
+        "id": "c",
+        "text": "Storage device",
+        "feedback": "Storage retains data rather than interconnecting the whole system."
+      },
+      {
+        "id": "d",
+        "text": "Central processing unit",
+        "feedback": "The CPU executes instructions and is a component on the system."
+      }
+    ]
+  },
+  {
+    "id": "c1-s19-1",
+    "chapter": 1,
+    "slide": 19,
+    "page": 19,
+    "important": false,
+    "topic": "Startup checks",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which startup operation checks that the computer’s main components work before Windows loads?",
+    "hint": "Look for the diagnostic step that runs before the sign-in screen.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Power-On Self-Test",
+        "feedback": "POST is performed before Windows loads to check the main components."
+      },
+      {
+        "id": "b",
+        "text": "Windows sign-in",
+        "feedback": "Sign-in is offered when startup has proceeded successfully."
+      },
+      {
+        "id": "c",
+        "text": "Taskbar customization",
+        "feedback": "These preferences are changed through Windows settings."
+      },
+      {
+        "id": "d",
+        "text": "Desktop shortcut",
+        "feedback": "A shortcut links to a file; it does not perform the startup check."
+      }
+    ]
+  },
+  {
+    "id": "c1-s20-1",
+    "chapter": 1,
+    "slide": 20,
+    "page": 20,
+    "important": false,
+    "topic": "Windows configuration",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Where does the slide direct users to change options for how Start is displayed?",
+    "hint": "The path runs through the Windows Settings app.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Settings → Personalization → Start",
+        "feedback": "This is the path shown in the lecture."
+      },
+      {
+        "id": "b",
+        "text": "Settings → Start → Personalization",
+        "feedback": "The order of the two final levels is reversed."
+      },
+      {
+        "id": "c",
+        "text": "Settings → Network → Start",
+        "feedback": "The slide places Start options under Personalization."
+      },
+      {
+        "id": "d",
+        "text": "Settings → Devices → Start",
+        "feedback": "The slide does not use the Devices category for this task."
+      }
+    ]
+  },
+  {
+    "id": "c1-s21-1",
+    "chapter": 1,
+    "slide": 21,
+    "page": 21,
+    "important": false,
+    "topic": "User interfaces",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match the interaction to the interface used in the slide examples.",
+    "hint": "Watch for the difference between typing commands and manipulating onscreen objects.",
+    "pairs": [
+      {
+        "left": "Type a copy command",
+        "right": "Command-line interface",
+        "feedback": "The user enters a text instruction at the command line."
+      },
+      {
+        "left": "Drag a file with a mouse",
+        "right": "Graphical user interface",
+        "feedback": "The window and pointing device provide graphical interaction."
+      }
+    ]
+  },
+  {
+    "id": "c1-s24-1",
+    "chapter": 1,
+    "slide": 24,
+    "page": 24,
+    "important": false,
+    "topic": "Desktop icons",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which icon does the slide describe as having a small superimposed arrow?",
+    "hint": "The arrow indicates a link to an item.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Shortcut",
+        "feedback": "The overlay marks a link to a file."
+      },
+      {
+        "id": "b",
+        "text": "File",
+        "feedback": "A file icon can display the associated application picture."
+      },
+      {
+        "id": "c",
+        "text": "Folder",
+        "feedback": "A folder icon represents a container for files."
+      },
+      {
+        "id": "d",
+        "text": "Application",
+        "feedback": "An application icon represents the program itself."
+      }
+    ]
+  },
+  {
+    "id": "c1-s25-1",
+    "chapter": 1,
+    "slide": 25,
+    "page": 25,
+    "important": false,
+    "topic": "Desktop icons",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The course uses a hard disk as an example of a device represented by an icon.",
+    "hint": "Consider which icon category identifies storage hardware.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The device-icon examples include hard disk drives."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The device-icon examples include hard disk drives."
+      }
+    ]
+  },
+  {
+    "id": "c1-s2-2",
+    "chapter": 1,
+    "slide": 2,
+    "page": 2,
+    "important": false,
+    "topic": "Information and data",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which examples of information forms are listed in the introductory slide?",
+    "hint": "Look beyond typed text.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Words",
+        "feedback": "The list includes words."
+      },
+      {
+        "id": "b",
+        "text": "Sounds",
+        "feedback": "Sound is another listed form."
+      },
+      {
+        "id": "c",
+        "text": "Pictures",
+        "feedback": "Pictures are explicitly listed."
+      },
+      {
+        "id": "d",
+        "text": "A storage enclosure",
+        "feedback": "An enclosure is physical equipment."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c1-s2-3",
+    "chapter": 1,
+    "slide": 2,
+    "page": 2,
+    "important": false,
+    "topic": "Information and data",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does the slide call information when it is being stored and processed?",
+    "hint": "Separate a form of information from the term used when a computer handles it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Data",
+        "feedback": "The slide uses data in the storage and processing context."
+      },
+      {
+        "id": "b",
+        "text": "Output device",
+        "feedback": "A device presents a result."
+      },
+      {
+        "id": "c",
+        "text": "Instruction set",
+        "feedback": "Instructions tell a system what to do."
+      },
+      {
+        "id": "d",
+        "text": "Mass storage",
+        "feedback": "Mass storage is where data can be kept."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c1-s3-2",
+    "chapter": 1,
+    "slide": 3,
+    "page": 3,
+    "important": false,
+    "topic": "Computer fundamentals",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "In the lecture’s definition, information can be the output produced by processing raw data.",
+    "hint": "Follow the direction of the process.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide describes input as raw data and the resulting output as information."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide describes input as raw data and the resulting output as information."
+      }
+    ]
+  },
+  {
+    "id": "c1-s4-2",
+    "chapter": 1,
+    "slide": 4,
+    "page": 4,
+    "important": false,
+    "topic": "Input and output",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which devices in the lecture example can enter data into a computer?",
+    "hint": "Select equipment used to collect user input.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scanner",
+        "feedback": "A scanner digitizes material as input."
+      },
+      {
+        "id": "b",
+        "text": "Camera",
+        "feedback": "A camera captures image data."
+      },
+      {
+        "id": "c",
+        "text": "Keyboard",
+        "feedback": "A keyboard enters user input."
+      },
+      {
+        "id": "d",
+        "text": "Monitor",
+        "feedback": "The example uses the monitor to show results."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c1-s4-3",
+    "chapter": 1,
+    "slide": 4,
+    "page": 4,
+    "important": false,
+    "topic": "Processing",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "In the input–processing–output model, what directs the CPU’s manipulation of the input?",
+    "hint": "The processor follows instructions from software.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Instructions from the OS or an application",
+        "feedback": "Those instructions define how the CPU handles input."
+      },
+      {
+        "id": "b",
+        "text": "The loudspeaker signal",
+        "feedback": "Speakers present output."
+      },
+      {
+        "id": "c",
+        "text": "The color depth of the monitor",
+        "feedback": "That describes aspects of the display."
+      },
+      {
+        "id": "d",
+        "text": "The size of the optical disc",
+        "feedback": "Storage size does not determine the program’s steps."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c1-s7-2",
+    "chapter": 1,
+    "slide": 7,
+    "page": 7,
+    "important": false,
+    "topic": "Mainframes",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture groups mid-size computers, also called minicomputers, with smaller mainframes.",
+    "hint": "Read how the slide categorizes the smaller systems.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide describes small mainframes as mid-size computers or minicomputers."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide describes small mainframes as mid-size computers or minicomputers."
+      }
+    ]
+  },
+  {
+    "id": "c1-s8-2",
+    "chapter": 1,
+    "slide": 8,
+    "page": 8,
+    "important": false,
+    "topic": "Engineering workstations",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which activities does the workstation slide list as typical uses?",
+    "hint": "Look for computationally demanding work.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complex scientific calculations",
+        "feedback": "This is one of the workstation uses."
+      },
+      {
+        "id": "b",
+        "text": "Engineering calculations",
+        "feedback": "The slide includes engineering calculation."
+      },
+      {
+        "id": "c",
+        "text": "Movie special effects",
+        "feedback": "The slide provides this example."
+      },
+      {
+        "id": "d",
+        "text": "Controlling a single smart-appliance feature from inside its circuit board",
+        "feedback": "The course treats this as an embedded-computer use."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c1-s9-2",
+    "chapter": 1,
+    "slide": 9,
+    "page": 9,
+    "important": false,
+    "topic": "Personal computers",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide says Macs are personal computers, even though people often use PC for Windows systems.",
+    "hint": "Consider the difference between a category and everyday terminology.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide explicitly distinguishes the formal category from the common use of PC."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide explicitly distinguishes the formal category from the common use of PC."
+      }
+    ]
+  },
+  {
+    "id": "c1-s12-2",
+    "chapter": 1,
+    "slide": 12,
+    "page": 12,
+    "important": false,
+    "topic": "Computer simulation",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which architectural characteristic is linked to the high calculation rate of the supercomputer pictured in the lecture?",
+    "hint": "Consider how much processing hardware the system includes.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thousands of processors",
+        "feedback": "The slide links the calculation rate with a system consisting of many processors."
+      },
+      {
+        "id": "b",
+        "text": "A single embedded controller",
+        "feedback": "That is the smart-appliance category."
+      },
+      {
+        "id": "c",
+        "text": "One terminal doing all processing",
+        "feedback": "The slide describes a large processing system behind the interface."
+      },
+      {
+        "id": "d",
+        "text": "A portable display in the same case",
+        "feedback": "This describes the laptop’s construction."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c1-s13-2",
+    "chapter": 1,
+    "slide": 13,
+    "page": 13,
+    "important": false,
+    "topic": "Client/server model",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide says servers usually contain the same broad types of components as desktops, with more powerful and reliable components in the server.",
+    "hint": "Think about the component categories and the demands placed on them.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The server slide contrasts component capability and reliability with ordinary desktops."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The server slide contrasts component capability and reliability with ordinary desktops."
+      }
+    ]
+  },
+  {
+    "id": "c1-s14-2",
+    "chapter": 1,
+    "slide": 14,
+    "page": 14,
+    "important": false,
+    "topic": "Portable computers",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The lecture describes a laptop as placing the display, system components and input/output devices in one portable case.",
+    "hint": "Picture what must travel with a laptop.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. Integration into a single case is part of the laptop definition."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. Integration into a single case is part of the laptop definition."
+      }
+    ]
+  },
+  {
+    "id": "c1-s15-2",
+    "chapter": 1,
+    "slide": 15,
+    "page": 15,
+    "important": false,
+    "topic": "Mobile interfaces",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which control feature does the slide highlight as making modern smartphones easier to operate?",
+    "hint": "Think about the main input surface of the device.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Touchscreen",
+        "feedback": "The lecture specifically points to the touchscreen."
+      },
+      {
+        "id": "b",
+        "text": "Separate command-line terminal",
+        "feedback": "The smartphone example focuses on touch interaction."
+      },
+      {
+        "id": "c",
+        "text": "A removable optical drive",
+        "feedback": "A drive is for storage."
+      },
+      {
+        "id": "d",
+        "text": "An external pointing device",
+        "feedback": "The lecture emphasizes input through the phone’s own screen."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c1-s16-2",
+    "chapter": 1,
+    "slide": 16,
+    "page": 16,
+    "important": false,
+    "topic": "Operating systems",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The workstation slide says applications can manage access to the computer hardware without an operating system in its setup example.",
+    "hint": "Recall the software that provides the stable environment.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. The operating system provides the running environment and controls hardware access in this model."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. The operating system provides the running environment and controls hardware access in this model."
+      }
+    ]
+  },
+  {
+    "id": "c1-s19-2",
+    "chapter": 1,
+    "slide": 19,
+    "page": 19,
+    "important": false,
+    "topic": "Windows sign-in",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "In the Windows startup sequence, the sign-in prompt appears before the POST.",
+    "hint": "Think about whether the system tests its hardware before or after booting.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. POST checks components before Windows loads. Sign-in follows successful startup."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. POST checks components before Windows loads. Sign-in follows successful startup."
+      }
+    ]
+  },
+  {
+    "id": "c1-s21-2",
+    "chapter": 1,
+    "slide": 21,
+    "page": 21,
+    "important": false,
+    "topic": "Graphical interface elements",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which items appear in the lecture’s description of a graphical user interface?",
+    "hint": "Recall the visual controls and input device in the GUI example.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Menus",
+        "feedback": "Menus present graphical commands."
+      },
+      {
+        "id": "b",
+        "text": "Icons",
+        "feedback": "Icons depict files or controls."
+      },
+      {
+        "id": "c",
+        "text": "A pointing device",
+        "feedback": "The slide gives a mouse as an example."
+      },
+      {
+        "id": "d",
+        "text": "Only a typed command prompt",
+        "feedback": "A text-only prompt is the contrasting CLI example."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c1-s24-2",
+    "chapter": 1,
+    "slide": 24,
+    "page": 24,
+    "important": false,
+    "topic": "Desktop icons",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The type of a folder icon can provide a clue about the folder’s contents.",
+    "hint": "Think about the icons used for pictures and documents.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide mentions folder icon variations that indicate the type of contents."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide mentions folder icon variations that indicate the type of contents."
+      }
+    ]
+  }
+]

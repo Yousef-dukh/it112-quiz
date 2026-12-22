@@ -1,0 +1,3013 @@
+[
+  {
+    "id": "c6-s6-1",
+    "chapter": 6,
+    "slide": 6,
+    "page": 361,
+    "important": false,
+    "topic": "Networking basics",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "A network connects computer systems so they can share information.",
+    "hint": "Identify the purpose of connecting the computers.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Interconnected systems share information with one another in the slide’s definition."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Interconnected systems share information with one another in the slide’s definition."
+      }
+    ]
+  },
+  {
+    "id": "c6-s7-1",
+    "chapter": 6,
+    "slide": 7,
+    "page": 362,
+    "important": false,
+    "topic": "Transmission media",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which media does the slide name as ways to connect networked computers?",
+    "hint": "Think of physical cabling and wireless transmission.",
+    "correct": [
+      "a",
+      "b"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Copper wiring",
+        "feedback": "Copper links carry signals between devices."
+      },
+      {
+        "id": "b",
+        "text": "Radio signals",
+        "feedback": "Radio signals can carry data between wireless interfaces."
+      },
+      {
+        "id": "c",
+        "text": "Local RAM cells",
+        "feedback": "RAM stores computer data rather than being the described channel between computers."
+      },
+      {
+        "id": "d",
+        "text": "An operating system folder",
+        "feedback": "A folder organizes files but does not transmit data between computers."
+      }
+    ]
+  },
+  {
+    "id": "c6-s15-1",
+    "chapter": 6,
+    "slide": 15,
+    "page": 370,
+    "important": false,
+    "topic": "Wireless adapters",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which option is the slide’s example of an add-on card interface for a desktop wireless adapter?",
+    "hint": "The example is an expansion interface on the motherboard.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "PCIe",
+        "feedback": "The lecture lists PCI or PCI Express add-on cards for desktop machines."
+      },
+      {
+        "id": "b",
+        "text": "RJ-11",
+        "feedback": "This connects telephony wiring in the networking interfaces section."
+      },
+      {
+        "id": "c",
+        "text": "A drive letter",
+        "feedback": "A drive letter represents a logical storage volume."
+      },
+      {
+        "id": "d",
+        "text": "A browser extension",
+        "feedback": "This adds browser functionality rather than wireless hardware."
+      }
+    ]
+  },
+  {
+    "id": "c6-s16-1",
+    "chapter": 6,
+    "slide": 16,
+    "page": 371,
+    "important": true,
+    "topic": "Network categories",
+    "difficulty": "easy",
+    "type": "matching",
+    "prompt": "Match each network type with the scope given in the overview.",
+    "hint": "Arrange the networks roughly from a building to a large region.",
+    "pairs": [
+      {
+        "left": "LAN",
+        "right": "A house, school building or office",
+        "feedback": "A LAN connects nearby devices."
+      },
+      {
+        "left": "MAN",
+        "right": "A city or metropolitan area",
+        "feedback": "A MAN covers more area than a LAN."
+      },
+      {
+        "left": "WAN",
+        "right": "A broad area connecting separate local networks",
+        "feedback": "A WAN can cover a much larger geographic area."
+      }
+    ]
+  },
+  {
+    "id": "c6-s17-1",
+    "chapter": 6,
+    "slide": 17,
+    "page": 372,
+    "important": true,
+    "topic": "Local area networks",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The local area network example limits all LAN connections to Ethernet cable.",
+    "hint": "Consider whether a local network can include radio links.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. A LAN can connect devices by Ethernet or Wi-Fi in the lecture."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. A LAN can connect devices by Ethernet or Wi-Fi in the lecture."
+      }
+    ]
+  },
+  {
+    "id": "c6-s18-1",
+    "chapter": 6,
+    "slide": 18,
+    "page": 373,
+    "important": true,
+    "topic": "LAN resource sharing",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which benefits of a LAN does the lecture list?",
+    "hint": "Consider things that more than one local device can use.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A shared Internet connection",
+        "feedback": "LAN devices can use the same connection."
+      },
+      {
+        "id": "b",
+        "text": "Shared printers",
+        "feedback": "Multiple devices can print to shared printers."
+      },
+      {
+        "id": "c",
+        "text": "File sharing between devices",
+        "feedback": "Connected devices can share files."
+      },
+      {
+        "id": "d",
+        "text": "An automatic increase in every computer’s RAM",
+        "feedback": "Networking shares services and files without increasing installed physical memory."
+      }
+    ]
+  },
+  {
+    "id": "c6-s19-1",
+    "chapter": 6,
+    "slide": 19,
+    "page": 374,
+    "important": true,
+    "topic": "Wide area networks",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture describes a WAN as being able to link multiple LANs.",
+    "hint": "Think about how an organization can connect offices far apart.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Connecting separate LANs is described as creating a wider geographic network."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Connecting separate LANs is described as creating a wider geographic network."
+      }
+    ]
+  },
+  {
+    "id": "c6-s20-1",
+    "chapter": 6,
+    "slide": 20,
+    "page": 375,
+    "important": true,
+    "topic": "Metropolitan networks",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "What example illustrates the geographic scale of a MAN?",
+    "hint": "Its coverage is usually between a LAN and a WAN.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A city such as London",
+        "feedback": "The slide gives large cities as examples of MAN scale."
+      },
+      {
+        "id": "b",
+        "text": "A single room and one printer",
+        "feedback": "This is a much smaller local arrangement."
+      },
+      {
+        "id": "c",
+        "text": "One person’s nearby headset and keyboard",
+        "feedback": "This is the scale of a personal area network."
+      },
+      {
+        "id": "d",
+        "text": "A collection spanning continents",
+        "feedback": "This is a wide-area scale."
+      }
+    ]
+  },
+  {
+    "id": "c6-s22-1",
+    "chapter": 6,
+    "slide": 22,
+    "page": 377,
+    "important": true,
+    "topic": "Network addressing",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The lecture uses mailing addresses as an analogy for sending data to a device.",
+    "hint": "Consider what is needed to identify a destination.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Both mailing and network addresses identify where information is meant to go."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Both mailing and network addresses identify where information is meant to go."
+      }
+    ]
+  },
+  {
+    "id": "c6-s23-1",
+    "chapter": 6,
+    "slide": 23,
+    "page": 378,
+    "important": true,
+    "topic": "Physical addresses",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which name does the slide give to the physical address of a network interface?",
+    "hint": "Look for the abbreviation derived from media access control.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "MAC address",
+        "feedback": "The slide identifies MAC as the network interface’s physical address."
+      },
+      {
+        "id": "b",
+        "text": "IP address",
+        "feedback": "This is a logical address used for networking."
+      },
+      {
+        "id": "c",
+        "text": "Subnet mask",
+        "feedback": "The mask separates network and host portions of an IP address."
+      },
+      {
+        "id": "d",
+        "text": "SSID",
+        "feedback": "This is the wireless local network’s name."
+      }
+    ]
+  },
+  {
+    "id": "c6-s24-1",
+    "chapter": 6,
+    "slide": 24,
+    "page": 379,
+    "important": true,
+    "topic": "MAC diagram",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The physical address pictured on slide 24 uses four decimal numbers separated by periods.",
+    "hint": "Remember how the pictured address groups are separated.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The displayed MAC example uses six pairs of hexadecimal digits, with hyphens."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The displayed MAC example uses six pairs of hexadecimal digits, with hyphens."
+      }
+    ]
+  },
+  {
+    "id": "c6-s25-1",
+    "chapter": 6,
+    "slide": 25,
+    "page": 380,
+    "important": true,
+    "topic": "IPv4 format",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which form meets the lecture’s IPv4 address format?",
+    "hint": "You need four numerical values each between 0 and 255.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "192.168.0.101",
+        "feedback": "All four octets are within the stated range."
+      },
+      {
+        "id": "b",
+        "text": "192.168.0.300",
+        "feedback": "The final value exceeds 255."
+      },
+      {
+        "id": "c",
+        "text": "192.168.42",
+        "feedback": "There are only three numerical parts."
+      },
+      {
+        "id": "d",
+        "text": "192:168:0:101",
+        "feedback": "The punctuation is different from the dotted form of IPv4."
+      }
+    ]
+  },
+  {
+    "id": "c6-s26-1",
+    "chapter": 6,
+    "slide": 26,
+    "page": 381,
+    "important": true,
+    "topic": "IP address notation",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match the address type with the notation illustrated on the slide.",
+    "hint": "One uses dotted decimal and one uses hexadecimal groups separated by colons.",
+    "pairs": [
+      {
+        "left": "IPv4",
+        "right": "154.26.4.130",
+        "feedback": "This has four decimal octets."
+      },
+      {
+        "left": "IPv6",
+        "right": "35BC:FA77:4898:DAFC:200C:FBBC:A007:8973",
+        "feedback": "The diagram illustrates IPv6 with colon-separated hexadecimal groups."
+      }
+    ]
+  },
+  {
+    "id": "c6-s27-1",
+    "chapter": 6,
+    "slide": 27,
+    "page": 382,
+    "important": true,
+    "topic": "Classful subnet masks",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each class in the lecture’s classful table to its default subnet mask.",
+    "hint": "The number of leading 255 values grows from class A to class C.",
+    "pairs": [
+      {
+        "left": "Class A",
+        "right": "255.0.0.0",
+        "feedback": "The class A default mask uses one network octet."
+      },
+      {
+        "left": "Class B",
+        "right": "255.255.0.0",
+        "feedback": "Class B uses two network octets in the default mask."
+      },
+      {
+        "left": "Class C",
+        "right": "255.255.255.0",
+        "feedback": "Class C uses three network octets in the default mask."
+      }
+    ]
+  },
+  {
+    "id": "c6-s27-2",
+    "chapter": 6,
+    "slide": 27,
+    "page": 382,
+    "important": true,
+    "topic": "Classful address ranges",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which class in the slide’s table contains 185.10.0.5?",
+    "hint": "Use the first octet to check the class boundaries.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Class B",
+        "feedback": "185 lies in the range beginning with 128 through 191."
+      },
+      {
+        "id": "b",
+        "text": "Class A",
+        "feedback": "The table gives first octets 1 through 126 for A."
+      },
+      {
+        "id": "c",
+        "text": "Class C",
+        "feedback": "The table gives first octets 192 through 223 for C."
+      },
+      {
+        "id": "d",
+        "text": "Class D",
+        "feedback": "The table gives first octets 224 through 239 for D."
+      }
+    ]
+  },
+  {
+    "id": "c6-s28-1",
+    "chapter": 6,
+    "slide": 28,
+    "page": 383,
+    "important": false,
+    "topic": "IPv6 addressing",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide presents IPv6 as a response to the limited number of available IPv4 addresses.",
+    "hint": "Consider how the number of connected devices affects the address pool.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slides introduce the newer addressing version because IPv4 space is limited."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slides introduce the newer addressing version because IPv4 space is limited."
+      }
+    ]
+  },
+  {
+    "id": "c6-s29-1",
+    "chapter": 6,
+    "slide": 29,
+    "page": 384,
+    "important": true,
+    "topic": "Modems",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "What term is shortened from modulator/demodulator?",
+    "hint": "The device deals with signals between the ISP service and the customer network.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Modem",
+        "feedback": "The name is derived from modulation and demodulation."
+      },
+      {
+        "id": "b",
+        "text": "Switch",
+        "feedback": "A switch forwards data within a network."
+      },
+      {
+        "id": "c",
+        "text": "Access point",
+        "feedback": "An access point provides wireless devices with network access."
+      },
+      {
+        "id": "d",
+        "text": "Firewall",
+        "feedback": "A firewall checks traffic against rules."
+      }
+    ]
+  },
+  {
+    "id": "c6-s30-1",
+    "chapter": 6,
+    "slide": 30,
+    "page": 385,
+    "important": true,
+    "topic": "Router forwarding",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The router in the slide forwards data from one network to another.",
+    "hint": "Focus on the difference between routing across and switching within a network.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. A router examines the destination and forwards toward another network."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. A router examines the destination and forwards toward another network."
+      }
+    ]
+  },
+  {
+    "id": "c6-s31-1",
+    "chapter": 6,
+    "slide": 31,
+    "page": 386,
+    "important": true,
+    "topic": "Switch forwarding",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which device transfers data between wired devices within the same network in the slide example?",
+    "hint": "The traffic stays local instead of being sent toward a different network.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Switch",
+        "feedback": "The switch forwards local frames toward the appropriate connected device."
+      },
+      {
+        "id": "b",
+        "text": "Modem",
+        "feedback": "The modem converts signals associated with Internet access."
+      },
+      {
+        "id": "c",
+        "text": "Router",
+        "feedback": "Routers are highlighted for forwarding between networks."
+      },
+      {
+        "id": "d",
+        "text": "ISP",
+        "feedback": "An ISP is a service provider, not the local forwarding device."
+      }
+    ]
+  },
+  {
+    "id": "c6-s32-1",
+    "chapter": 6,
+    "slide": 32,
+    "page": 387,
+    "important": true,
+    "topic": "Wireless access points",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "In the lecture model, an access point can forward signals to wireless devices.",
+    "hint": "Identify what distinguishes it from an ordinary wired switch.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The access point uses wireless signals to connect and forward to devices."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The access point uses wireless signals to connect and forward to devices."
+      }
+    ]
+  },
+  {
+    "id": "c6-s33-1",
+    "chapter": 6,
+    "slide": 33,
+    "page": 388,
+    "important": true,
+    "topic": "Packet filtering",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What is the firewall function called when allowed packets pass and unwanted packets are dropped or rejected?",
+    "hint": "The decision is made on the packets trying to enter the network.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Packet filtering",
+        "feedback": "The slide names this rule-based pass or reject action packet filtering."
+      },
+      {
+        "id": "b",
+        "text": "Address assignment",
+        "feedback": "DHCP manages address assignment."
+      },
+      {
+        "id": "c",
+        "text": "Domain resolution",
+        "feedback": "DNS maps domain names to addresses."
+      },
+      {
+        "id": "d",
+        "text": "Modulation",
+        "feedback": "A modem converts the transmitted signal."
+      }
+    ]
+  },
+  {
+    "id": "c6-s34-1",
+    "chapter": 6,
+    "slide": 34,
+    "page": 389,
+    "important": true,
+    "topic": "Home networking",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which functions are presented as potentially combined in a small home router?",
+    "hint": "The course describes a multipurpose device for homes and small businesses.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Firewall",
+        "feedback": "The device can filter traffic."
+      },
+      {
+        "id": "b",
+        "text": "Routing",
+        "feedback": "Routing connects networks."
+      },
+      {
+        "id": "c",
+        "text": "Switching",
+        "feedback": "Switching can be combined in the same device."
+      },
+      {
+        "id": "d",
+        "text": "Disk partitioning",
+        "feedback": "Disk maintenance is not a network function in the home router summary."
+      }
+    ]
+  },
+  {
+    "id": "c6-s35-1",
+    "chapter": 6,
+    "slide": 35,
+    "page": 390,
+    "important": false,
+    "topic": "Wired interfaces",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each Registered Jack to its illustrated use.",
+    "hint": "The telephone connector is narrower than the common networking connector.",
+    "pairs": [
+      {
+        "left": "RJ-11",
+        "right": "Telephone line or DSL modem wall jack",
+        "feedback": "The lecture uses this connector for telephone service."
+      },
+      {
+        "left": "RJ-45",
+        "right": "Eight-contact network jack",
+        "feedback": "The slide describes it as wider than RJ-11 and common in networks."
+      }
+    ]
+  },
+  {
+    "id": "c6-s36-1",
+    "chapter": 6,
+    "slide": 36,
+    "page": 391,
+    "important": false,
+    "topic": "RFID",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide says passive RFID tags need their own power supply.",
+    "hint": "Compare the passive tag to the active version.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The lecture differentiates passive tags that do not require a power supply from active tags that do."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The lecture differentiates passive tags that do not require a power supply from active tags that do."
+      }
+    ]
+  },
+  {
+    "id": "c6-s37-1",
+    "chapter": 6,
+    "slide": 37,
+    "page": 392,
+    "important": false,
+    "topic": "Virtual LANs",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does the slide describe configuring to give computers VLAN membership?",
+    "hint": "Identify the setting on shared switching hardware.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Assign switch ports to logical groups.",
+        "feedback": "The lecture uses port assignment to define VLAN membership."
+      },
+      {
+        "id": "b",
+        "text": "Assign web browser tabs to a group.",
+        "feedback": "Browser tabs are unrelated to Layer 2 segmentation."
+      },
+      {
+        "id": "c",
+        "text": "Use a different optical disc for each group.",
+        "feedback": "Storage media do not configure VLAN membership."
+      },
+      {
+        "id": "d",
+        "text": "Change the physical monitor connection.",
+        "feedback": "The display path is unrelated to LAN grouping."
+      }
+    ]
+  },
+  {
+    "id": "c6-s39-1",
+    "chapter": 6,
+    "slide": 39,
+    "page": 394,
+    "important": false,
+    "topic": "Screened subnets",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The example allows traffic originating in the low-security screened subnet to access the high-security intranet by default.",
+    "hint": "Consider the direction between the trust zones.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The lecture keeps traffic from the screened or untrusted side from accessing the intranet."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The lecture keeps traffic from the screened or untrusted side from accessing the intranet."
+      }
+    ]
+  },
+  {
+    "id": "c6-s47-1",
+    "chapter": 6,
+    "slide": 47,
+    "page": 402,
+    "important": true,
+    "topic": "Wireless security terminology",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each Wi-Fi security generation with the characterization in the lecture.",
+    "hint": "Read the names in their historical sequence.",
+    "pairs": [
+      {
+        "left": "WEP",
+        "right": "Earliest wireless security option listed",
+        "feedback": "The lecture identifies WEP as the first wireless security option here."
+      },
+      {
+        "left": "WPA",
+        "right": "Described with TKIP",
+        "feedback": "The WPA description names the Temporal Key Integrity Protocol."
+      },
+      {
+        "left": "WPA2",
+        "right": "Described with AES",
+        "feedback": "The WPA2 example identifies the Advanced Encryption Standard."
+      }
+    ]
+  },
+  {
+    "id": "c6-s55-1",
+    "chapter": 6,
+    "slide": 55,
+    "page": 410,
+    "important": false,
+    "topic": "Internet access technology",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which technology uses telephone lines for high-speed Internet connectivity in the definition slide?",
+    "hint": "It is presented separately from the older dial-up service.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "DSL",
+        "feedback": "Digital Subscriber Line provides broadband over phone lines."
+      },
+      {
+        "id": "b",
+        "text": "Satellite",
+        "feedback": "This uses a satellite link."
+      },
+      {
+        "id": "c",
+        "text": "Cellular",
+        "feedback": "This uses cellular radio signals."
+      },
+      {
+        "id": "d",
+        "text": "Wi-Fi",
+        "feedback": "This uses radio between a device and an access point."
+      }
+    ]
+  },
+  {
+    "id": "c6-s56-1",
+    "chapter": 6,
+    "slide": 56,
+    "page": 411,
+    "important": false,
+    "topic": "Internet access technology",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each Internet service to the medium from the definition.",
+    "hint": "Think about the physical path of the signal.",
+    "pairs": [
+      {
+        "left": "Satellite",
+        "right": "Signals to and from a satellite",
+        "feedback": "A satellite carries the signal path."
+      },
+      {
+        "left": "Cellular",
+        "right": "Cellular radio signals",
+        "feedback": "The cellular service uses mobile radio."
+      },
+      {
+        "left": "Wi-Fi",
+        "right": "Radio signals to an access point",
+        "feedback": "The access point serves the local wireless link."
+      }
+    ]
+  },
+  {
+    "id": "c6-s59-1",
+    "chapter": 6,
+    "slide": 59,
+    "page": 414,
+    "important": false,
+    "topic": "Cable Internet",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The cable Internet slide links broadband service to the company carrying cable TV signals.",
+    "hint": "Think of a provider delivering both services to the same home.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The lecture describes Internet access over infrastructure used by cable TV providers."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The lecture describes Internet access over infrastructure used by cable TV providers."
+      }
+    ]
+  },
+  {
+    "id": "c6-s66-1",
+    "chapter": 6,
+    "slide": 66,
+    "page": 421,
+    "important": true,
+    "topic": "Internet protocol roles",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each protocol to the principal role in the definitions.",
+    "hint": "Separate routing from the two different transport behaviors.",
+    "pairs": [
+      {
+        "left": "IP",
+        "right": "Routes information over interconnected networks",
+        "feedback": "IP supplies addressing and packet routing."
+      },
+      {
+        "left": "TCP",
+        "right": "Establishes a connection and exchanges data",
+        "feedback": "The slide identifies TCP as providing a connected exchange."
+      },
+      {
+        "left": "UDP",
+        "right": "Sends without confirming successful reception",
+        "feedback": "The sending computer does not verify correct receipt in the course contrast."
+      }
+    ]
+  },
+  {
+    "id": "c6-s67-1",
+    "chapter": 6,
+    "slide": 67,
+    "page": 422,
+    "important": true,
+    "topic": "Web and name services",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide describes secure web transfer as a role of HTTPS.",
+    "hint": "Consider the S in the protocol abbreviation.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. HTTPS is presented as the secured form of HTTP for transferring web content."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. HTTPS is presented as the secured form of HTTP for transferring web content."
+      }
+    ]
+  },
+  {
+    "id": "c6-s68-1",
+    "chapter": 6,
+    "slide": 68,
+    "page": 423,
+    "important": true,
+    "topic": "Email protocol roles",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match the protocols with the behavior stated in the overview.",
+    "hint": "Distinguish sending email from two ways of receiving it.",
+    "pairs": [
+      {
+        "left": "SMTP",
+        "right": "Send email",
+        "feedback": "The overview uses SMTP for sending."
+      },
+      {
+        "left": "POP3",
+        "right": "Download mail in the receiving model",
+        "feedback": "The course describes POP3 as a download-oriented service."
+      },
+      {
+        "left": "IMAP",
+        "right": "Keep mail on the server while viewing it",
+        "feedback": "The overview associates server-retained mail with IMAP."
+      }
+    ]
+  },
+  {
+    "id": "c6-s69-1",
+    "chapter": 6,
+    "slide": 69,
+    "page": 424,
+    "important": true,
+    "topic": "HTTP methods",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match the course’s HTTP methods with the corresponding CRUD operations.",
+    "hint": "Consider whether the intended change is creation, reading, updating or deletion.",
+    "pairs": [
+      {
+        "left": "POST",
+        "right": "Create",
+        "feedback": "The slide associates these method and CRUD lists in this order."
+      },
+      {
+        "left": "GET",
+        "right": "Read",
+        "feedback": "GET retrieves a resource in the usual CRUD association."
+      },
+      {
+        "left": "PATCH",
+        "right": "Update",
+        "feedback": "PATCH represents a partial update."
+      },
+      {
+        "left": "DELETE",
+        "right": "Delete",
+        "feedback": "DELETE requests removal of the resource."
+      }
+    ]
+  },
+  {
+    "id": "c6-s69-2",
+    "chapter": 6,
+    "slide": 69,
+    "page": 424,
+    "important": true,
+    "topic": "Address configuration",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which protocol is responsible for automatically assigning an IP address to a host in the lecture?",
+    "hint": "Distinguish an address lease from translating a name.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "DHCP",
+        "feedback": "Dynamic Host Configuration Protocol manages and assigns IP addresses."
+      },
+      {
+        "id": "b",
+        "text": "DNS",
+        "feedback": "DNS resolves human-readable names to addresses."
+      },
+      {
+        "id": "c",
+        "text": "HTTP",
+        "feedback": "HTTP transfers web content."
+      },
+      {
+        "id": "d",
+        "text": "IMAP",
+        "feedback": "IMAP is used to access email stored on a server."
+      }
+    ]
+  },
+  {
+    "id": "c6-s70-1",
+    "chapter": 6,
+    "slide": 70,
+    "page": 425,
+    "important": true,
+    "topic": "Subnet masks",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "A subnet mask indicates which part of the address identifies the network and which part identifies the host.",
+    "hint": "The mask separates two roles played by bits of the address.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. This separation is the definition given for a subnet mask."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. This separation is the definition given for a subnet mask."
+      }
+    ]
+  },
+  {
+    "id": "c6-s72-1",
+    "chapter": 6,
+    "slide": 72,
+    "page": 427,
+    "important": true,
+    "topic": "Network reference models",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which two layers does the chapter say the TCP/IP model focuses on specifically?",
+    "hint": "Look for one layer concerned with routing and one with end-to-end transport.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Internet and Transport",
+        "feedback": "The slide identifies those two as the focus."
+      },
+      {
+        "id": "b",
+        "text": "Application and Link",
+        "feedback": "The slide describes other OSI functions as covered in the outer layers."
+      },
+      {
+        "id": "c",
+        "text": "Presentation and Session",
+        "feedback": "These are names from the OSI reference model, not that TCP/IP pair."
+      },
+      {
+        "id": "d",
+        "text": "Physical and Data Link",
+        "feedback": "Those are lower OSI layers rather than the stated TCP/IP focus."
+      }
+    ]
+  },
+  {
+    "id": "c6-s73-1",
+    "chapter": 6,
+    "slide": 73,
+    "page": 428,
+    "important": true,
+    "topic": "Application layer",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The Application layer, as described in the lecture, provides network service capabilities used by applications.",
+    "hint": "Separate the layer’s protocols from the apps using them.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The layer provides network functionality for processes without being the individual app."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The layer provides network functionality for processes without being the individual app."
+      }
+    ]
+  },
+  {
+    "id": "c6-s74-1",
+    "chapter": 6,
+    "slide": 74,
+    "page": 429,
+    "important": true,
+    "topic": "Transport choices",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "For the lecture’s speed-sensitive stream where some transmission loss is acceptable, which transport protocol fits?",
+    "hint": "Look for the protocol without confirmation of successful receipt.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "UDP",
+        "feedback": "The lecture uses audio or video streaming as an example for UDP."
+      },
+      {
+        "id": "b",
+        "text": "TCP",
+        "feedback": "TCP verifies reception, a different tradeoff from the illustrated example."
+      },
+      {
+        "id": "c",
+        "text": "ARP",
+        "feedback": "ARP relates logical and physical addresses."
+      },
+      {
+        "id": "d",
+        "text": "DNS",
+        "feedback": "DNS provides name resolution, not transport for a media stream."
+      }
+    ]
+  },
+  {
+    "id": "c6-s75-1",
+    "chapter": 6,
+    "slide": 75,
+    "page": 430,
+    "important": true,
+    "topic": "Internet layer protocols",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each Internet-layer protocol to the role attributed to it by the course.",
+    "hint": "Separate network routing, local address resolution, error information and group membership.",
+    "pairs": [
+      {
+        "left": "IP",
+        "right": "Network and host addressing for packet routing",
+        "feedback": "IP supports decisions about forwarding between networks."
+      },
+      {
+        "left": "ARP",
+        "right": "Find a MAC address corresponding to an IP address",
+        "feedback": "ARP associates the logical address with the physical interface address."
+      },
+      {
+        "left": "ICMP",
+        "right": "Communicate errors and operational information",
+        "feedback": "The lecture describes operational and error reporting."
+      },
+      {
+        "left": "IGMP",
+        "right": "Establish multicast group membership",
+        "feedback": "It enables multicast distribution to requesting members."
+      }
+    ]
+  },
+  {
+    "id": "c6-s76-1",
+    "chapter": 6,
+    "slide": 76,
+    "page": 431,
+    "important": true,
+    "topic": "Link-layer frames",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which information does the Link layer add or include in a frame according to the lecture?",
+    "hint": "Look for the source and destination physical identifiers.",
+    "correct": [
+      "a",
+      "b"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Source MAC address",
+        "feedback": "It identifies the sending interface at this layer."
+      },
+      {
+        "id": "b",
+        "text": "Destination MAC address",
+        "feedback": "It identifies the link-layer recipient."
+      },
+      {
+        "id": "c",
+        "text": "The recipient’s email inbox name",
+        "feedback": "Email identifiers are part of application services, not frame addresses."
+      },
+      {
+        "id": "d",
+        "text": "The browser’s search query as a link header field",
+        "feedback": "Search query content does not define physical addressing."
+      }
+    ]
+  },
+  {
+    "id": "c6-s77-1",
+    "chapter": 6,
+    "slide": 77,
+    "page": 432,
+    "important": true,
+    "topic": "Transport encapsulation",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The TCP diagram shows both a TCP header and an IP header accompanying the data payload.",
+    "hint": "Distinguish the two layered headers from the application data.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The TCP example labels its own header and a separate IP header."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The TCP example labels its own header and a separate IP header."
+      }
+    ]
+  },
+  {
+    "id": "c6-s78-1",
+    "chapter": 6,
+    "slide": 78,
+    "page": 433,
+    "important": true,
+    "topic": "Transport encapsulation",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which transport header appears next to the data payload in the UDP illustration?",
+    "hint": "The protocol in the title supplies the transport header.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "UDP header",
+        "feedback": "The illustration labels a UDP header and separately labels the IP header."
+      },
+      {
+        "id": "b",
+        "text": "TCP header",
+        "feedback": "That is shown on the distinct TCP slide."
+      },
+      {
+        "id": "c",
+        "text": "SMTP header",
+        "feedback": "SMTP is an email application protocol."
+      },
+      {
+        "id": "d",
+        "text": "DNS header",
+        "feedback": "DNS is an application protocol for name resolution."
+      }
+    ]
+  },
+  {
+    "id": "c6-s80-1",
+    "chapter": 6,
+    "slide": 80,
+    "page": 435,
+    "important": true,
+    "topic": "DNS ports",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which port does the DNS slide specify?",
+    "hint": "The protocol is the Internet’s name lookup service.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "53",
+        "feedback": "The DNS slide lists port 53."
+      },
+      {
+        "id": "b",
+        "text": "80",
+        "feedback": "The lecture identifies 80 as the default HTTP port."
+      },
+      {
+        "id": "c",
+        "text": "443",
+        "feedback": "The HTTPS slide lists 443."
+      },
+      {
+        "id": "d",
+        "text": "110",
+        "feedback": "The POP3 slide lists 110."
+      }
+    ]
+  },
+  {
+    "id": "c6-s81-1",
+    "chapter": 6,
+    "slide": 81,
+    "page": 436,
+    "important": true,
+    "topic": "HTTP transactions",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "An HTTP client can request a resource by its URL, and the server returns the data.",
+    "hint": "Follow the direction of the resource request.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide describes the client requesting a resource and the server responding."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide describes the client requesting a resource and the server responding."
+      }
+    ]
+  },
+  {
+    "id": "c6-s83-1",
+    "chapter": 6,
+    "slide": 83,
+    "page": 438,
+    "important": true,
+    "topic": "HTTPS defaults",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which default port is listed for HTTPS?",
+    "hint": "It differs from the port used by ordinary HTTP in the previous slide.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "443",
+        "feedback": "The slide lists HTTPS on 443 by default."
+      },
+      {
+        "id": "b",
+        "text": "80",
+        "feedback": "This is the lecture’s default HTTP port."
+      },
+      {
+        "id": "c",
+        "text": "53",
+        "feedback": "The lecture associates port 53 with DNS."
+      },
+      {
+        "id": "d",
+        "text": "143",
+        "feedback": "The IMAP slide gives this port."
+      }
+    ]
+  },
+  {
+    "id": "c6-s85-1",
+    "chapter": 6,
+    "slide": 85,
+    "page": 440,
+    "important": true,
+    "topic": "SMTP ports",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which TCP port is associated with SMTP in the slide’s default examples?",
+    "hint": "Select the port from the mail sending lecture, without assuming every provider uses it.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "25",
+        "feedback": "The slide lists TCP 25 for SMTP and notes providers can use other values."
+      },
+      {
+        "id": "b",
+        "text": "110",
+        "feedback": "The POP3 slide lists 110."
+      },
+      {
+        "id": "c",
+        "text": "143",
+        "feedback": "The IMAP slide lists 143."
+      },
+      {
+        "id": "d",
+        "text": "80",
+        "feedback": "The HTTP slide lists port 80."
+      }
+    ]
+  },
+  {
+    "id": "c6-s86-1",
+    "chapter": 6,
+    "slide": 86,
+    "page": 441,
+    "important": true,
+    "topic": "POP3 ports",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which TCP port is given for POP3 in the course slides?",
+    "hint": "Use the mail slide about downloading new messages to a client.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "110",
+        "feedback": "The slide identifies TCP 110 for POP3."
+      },
+      {
+        "id": "b",
+        "text": "143",
+        "feedback": "The IMAP slide lists 143."
+      },
+      {
+        "id": "c",
+        "text": "25",
+        "feedback": "SMTP is associated with port 25."
+      },
+      {
+        "id": "d",
+        "text": "53",
+        "feedback": "DNS is associated with port 53."
+      }
+    ]
+  },
+  {
+    "id": "c6-s87-1",
+    "chapter": 6,
+    "slide": 87,
+    "page": 442,
+    "important": true,
+    "topic": "IMAP synchronization",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which receiving protocol fits the slide’s example of viewing the same mailbox and folders on multiple devices?",
+    "hint": "The mail should remain organized on the server.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "IMAP",
+        "feedback": "IMAP keeps mail on the server so multiple devices can view it."
+      },
+      {
+        "id": "b",
+        "text": "SMTP",
+        "feedback": "SMTP sends mail rather than presenting the receiving mailbox."
+      },
+      {
+        "id": "c",
+        "text": "DHCP",
+        "feedback": "DHCP assigns addresses."
+      },
+      {
+        "id": "d",
+        "text": "FTP",
+        "feedback": "FTP transfers files rather than managing mail folders."
+      }
+    ]
+  },
+  {
+    "id": "c6-s87-2",
+    "chapter": 6,
+    "slide": 87,
+    "page": 442,
+    "important": true,
+    "topic": "IMAP ports",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The lecture lists TCP port 143 for IMAP.",
+    "hint": "Consult the receiving protocol that keeps mail organized on the server.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The IMAP slide explicitly gives port 143."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The IMAP slide explicitly gives port 143."
+      }
+    ]
+  },
+  {
+    "id": "c6-s71-1",
+    "chapter": 6,
+    "slide": 71,
+    "page": 426,
+    "important": true,
+    "topic": "OSI and TCP/IP models",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match the grouped OSI layers to their counterparts in the diagram.",
+    "hint": "The top three and bottom two OSI layers collapse together in the diagram.",
+    "pairs": [
+      {
+        "left": "Application, Presentation and Session",
+        "right": "TCP/IP Application",
+        "feedback": "The diagram groups the three upper layers into Application."
+      },
+      {
+        "left": "Transport",
+        "right": "TCP/IP Transport",
+        "feedback": "The diagram draws a direct link between the two Transport layers."
+      },
+      {
+        "left": "Network",
+        "right": "TCP/IP Network",
+        "feedback": "The diagram labels the TCP/IP counterpart Network; the surrounding slides use Internet Layer."
+      },
+      {
+        "left": "Data Link and Physical",
+        "right": "TCP/IP Link/Network Interface",
+        "feedback": "The two lower boxes both map to the link interface."
+      }
+    ]
+  },
+  {
+    "id": "c6-s82-1",
+    "chapter": 6,
+    "slide": 82,
+    "page": 437,
+    "important": true,
+    "topic": "HTTP illustration",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The plain HTTP diagram shows an outside observer between the computer and Internet to illustrate exposure during transfer.",
+    "hint": "Look for what the person icon represents between the two endpoints.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The HTTP section illustrates that ordinary HTTP does not provide encrypted transport."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The HTTP section illustrates that ordinary HTTP does not provide encrypted transport."
+      }
+    ]
+  },
+  {
+    "id": "c6-s89-1",
+    "chapter": 6,
+    "slide": 89,
+    "page": 444,
+    "important": false,
+    "topic": "Network and host portions",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which portion of 192.168.6.2 is labeled the host address in the house diagram?",
+    "hint": "The drawn divider separates the network portion from the last octet.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "2",
+        "feedback": "The final octet appears on the host side of the divider."
+      },
+      {
+        "id": "b",
+        "text": "192.168",
+        "feedback": "These octets stay on the network side."
+      },
+      {
+        "id": "c",
+        "text": "6",
+        "feedback": "The third octet is before the divider."
+      },
+      {
+        "id": "d",
+        "text": "192.168.6",
+        "feedback": "This is the network-address portion highlighted by the figure’s division."
+      }
+    ]
+  },
+  {
+    "id": "c6-s90-1",
+    "chapter": 6,
+    "slide": 90,
+    "page": 445,
+    "important": false,
+    "topic": "Subnet masks",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "With the illustrated mask 255.255.0.0 for 192.168.6.2, how many octets belong to the network portion?",
+    "hint": "Count the leading octets that are entirely set in the mask.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Two",
+        "feedback": "The first two octets have a mask value of 255."
+      },
+      {
+        "id": "b",
+        "text": "One",
+        "feedback": "That would correspond to only one leading 255."
+      },
+      {
+        "id": "c",
+        "text": "Three",
+        "feedback": "That would fit a mask of 255.255.255.0."
+      },
+      {
+        "id": "d",
+        "text": "Four",
+        "feedback": "The two final mask octets are zero and represent host bits."
+      }
+    ]
+  },
+  {
+    "id": "c6-s91-1",
+    "chapter": 6,
+    "slide": 91,
+    "page": 446,
+    "important": false,
+    "topic": "Network identifiers and broadcasts",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match the IPv4 address from the /24 example to its function.",
+    "hint": "For a mask of 255.255.255.0, compare the all-zero, all-one, and assigned last octet.",
+    "pairs": [
+      {
+        "left": "192.168.6.0",
+        "right": "Network identifier",
+        "feedback": "All host bits are zero."
+      },
+      {
+        "left": "192.168.6.255",
+        "right": "Broadcast address",
+        "feedback": "All host bits are one."
+      },
+      {
+        "left": "192.168.6.2",
+        "right": "Host address",
+        "feedback": "The example configures this address for a device."
+      }
+    ]
+  },
+  {
+    "id": "c6-s92-1",
+    "chapter": 6,
+    "slide": 92,
+    "page": 447,
+    "important": false,
+    "topic": "Subnet binary representation",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "With three host bits in the subnet diagram, the all-ones pattern 111 is marked as the broadcast address.",
+    "hint": "Separate usable host patterns from the reserved all-ones pattern.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The diagram marks 111 for broadcast and 000 for the network identifier."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The diagram marks 111 for broadcast and 000 for the network identifier."
+      }
+    ]
+  },
+  {
+    "id": "c6-s93-1",
+    "chapter": 6,
+    "slide": 93,
+    "page": 448,
+    "important": false,
+    "topic": "Usable host addresses",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "How many usable addresses does the 255.255.255.248 example list for the 192.168.6.0 subnet?",
+    "hint": "Exclude the network identifier and broadcast address from the pictured range.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "6",
+        "feedback": "The shown hosts end in 1 through 6, with 0 and 7 reserved."
+      },
+      {
+        "id": "b",
+        "text": "8",
+        "feedback": "Eight includes both reserved endpoint addresses."
+      },
+      {
+        "id": "c",
+        "text": "7",
+        "feedback": "Seven excludes only one reserved endpoint."
+      },
+      {
+        "id": "d",
+        "text": "4",
+        "feedback": "There are six values between the two reserved endpoints."
+      }
+    ]
+  },
+  {
+    "id": "c6-s6-2",
+    "chapter": 6,
+    "slide": 6,
+    "page": 361,
+    "important": false,
+    "topic": "Packet communication",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The networking introduction says different packets from a message may travel along different paths and are reassembled at the destination.",
+    "hint": "Consider whether the entire message must travel as one unit.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture describes packetization, multiple paths and reassembly."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture describes packetization, multiple paths and reassembly."
+      }
+    ]
+  },
+  {
+    "id": "c6-s7-2",
+    "chapter": 6,
+    "slide": 7,
+    "page": 362,
+    "important": false,
+    "topic": "Network protocols",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "A connected network medium by itself is enough for two computers to understand each other in the course example.",
+    "hint": "Think about the rules used on both devices.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. The slide also requires the network interfaces and a compatible configured protocol."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. The slide also requires the network interfaces and a compatible configured protocol."
+      }
+    ]
+  },
+  {
+    "id": "c6-s8-1",
+    "chapter": 6,
+    "slide": 8,
+    "page": 363,
+    "important": false,
+    "topic": "Wired network setup",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each wired component to its role in the illustrated connection.",
+    "hint": "Trace the cable from the computer to the building network.",
+    "pairs": [
+      {
+        "left": "Network interface",
+        "right": "Provides the computer’s RJ-45 port",
+        "feedback": "It attaches the computer to the medium."
+      },
+      {
+        "left": "Wall jack",
+        "right": "Provides a port connected to the wired network",
+        "feedback": "It links to the installed network wiring."
+      },
+      {
+        "left": "Network cable",
+        "right": "Joins the computer to the wall jack",
+        "feedback": "It provides the path between the two ports."
+      }
+    ]
+  },
+  {
+    "id": "c6-s9-1",
+    "chapter": 6,
+    "slide": 9,
+    "page": 364,
+    "important": false,
+    "topic": "Coaxial cable",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which components are listed for coaxial cable?",
+    "hint": "Visualize a center conductor surrounded by layers.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inner conductor",
+        "feedback": "The inner conductor carries the electrical signal."
+      },
+      {
+        "id": "b",
+        "text": "Metallic shield",
+        "feedback": "The shield is one of the surrounding layers."
+      },
+      {
+        "id": "c",
+        "text": "Plastic jacket",
+        "feedback": "The slide lists the outer plastic coating."
+      },
+      {
+        "id": "d",
+        "text": "Wireless access point",
+        "feedback": "This is a device, not a part of the cable."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c6-s13-1",
+    "chapter": 6,
+    "slide": 13,
+    "page": 368,
+    "important": false,
+    "topic": "Wireless Internet services",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "When does the slide suggest wireless service as an alternative to a wired Internet service?",
+    "hint": "Focus on the practicality of installing physical media.",
+    "options": [
+      {
+        "id": "a",
+        "text": "When laying cable is difficult or expensive.",
+        "feedback": "The slide gives those cases as reasons to use wireless."
+      },
+      {
+        "id": "b",
+        "text": "Whenever an application is a desktop program.",
+        "feedback": "The application type does not determine the physical medium."
+      },
+      {
+        "id": "c",
+        "text": "When an existing wired cable needs to become a file server.",
+        "feedback": "A physical line cannot serve files by itself."
+      },
+      {
+        "id": "d",
+        "text": "Only when the users are in the same room.",
+        "feedback": "The listed wireless Internet services include longer-range options."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c6-s14-1",
+    "chapter": 6,
+    "slide": 14,
+    "page": 369,
+    "important": false,
+    "topic": "Wireless network interface",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "A computer needs a wireless network interface to join the radio-based connection described in the course.",
+    "hint": "Consider the computer component that can send and receive the signal.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide requires a wireless network interface, whether built-in or added."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide requires a wireless network interface, whether built-in or added."
+      }
+    ]
+  },
+  {
+    "id": "c6-s15-2",
+    "chapter": 6,
+    "slide": 15,
+    "page": 370,
+    "important": false,
+    "topic": "Wireless adapter formats",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each adapter example to its usual installation in the slide.",
+    "hint": "Distinguish an expansion card, an external adapter and a built-in adapter.",
+    "pairs": [
+      {
+        "left": "PCI or PCIe",
+        "right": "A desktop expansion card",
+        "feedback": "The slide gives PCI and PCI Express as card standards."
+      },
+      {
+        "left": "USB adapter",
+        "right": "Plugs into a USB port",
+        "feedback": "It is an external adapter option."
+      },
+      {
+        "left": "Internal adapter",
+        "right": "Built into a laptop or tablet",
+        "feedback": "The chapter lists this type for portable systems."
+      }
+    ]
+  },
+  {
+    "id": "c6-s22-2",
+    "chapter": 6,
+    "slide": 22,
+    "page": 377,
+    "important": true,
+    "topic": "Network addressing",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The course’s addressing analogy compares parts of a device address to parts of a mailing destination.",
+    "hint": "Look beyond the general idea of labeling a device.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture explains that the parts help other devices determine where information goes."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture explains that the parts help other devices determine where information goes."
+      }
+    ]
+  },
+  {
+    "id": "c6-s25-2",
+    "chapter": 6,
+    "slide": 25,
+    "page": 380,
+    "important": true,
+    "topic": "IPv4 octets",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "How many binary bits does each decimal section of a dotted IPv4 address represent?",
+    "hint": "The name of the section is a clue to its size.",
+    "options": [
+      {
+        "id": "a",
+        "text": "8",
+        "feedback": "An octet has eight bits."
+      },
+      {
+        "id": "b",
+        "text": "4",
+        "feedback": "Four is the number of octets in the address."
+      },
+      {
+        "id": "c",
+        "text": "16",
+        "feedback": "Two octets contain 16 bits."
+      },
+      {
+        "id": "d",
+        "text": "32",
+        "feedback": "This is the number in the whole address."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c6-s26-2",
+    "chapter": 6,
+    "slide": 26,
+    "page": 381,
+    "important": true,
+    "topic": "IP address notation",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The illustrated uncompressed IPv6 address uses eight groups separated by colons.",
+    "hint": "Count the hexadecimal groups in the diagram.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. Each of the eight groups contains four hexadecimal digits in the example."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. Each of the eight groups contains four hexadecimal digits in the example."
+      }
+    ]
+  },
+  {
+    "id": "c6-s27-3",
+    "chapter": 6,
+    "slide": 27,
+    "page": 382,
+    "important": true,
+    "topic": "Classful address ranges",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each special address class in the table to its range.",
+    "hint": "Focus on the two ranges above Class C.",
+    "pairs": [
+      {
+        "left": "Class D",
+        "right": "224.0.0.0 through 239.255.255.255",
+        "feedback": "The table assigns first octets 224–239 to D."
+      },
+      {
+        "left": "Class E",
+        "right": "240.0.0.0 through 255.255.255.255",
+        "feedback": "The table gives the final range to E."
+      }
+    ]
+  },
+  {
+    "id": "c6-s29-2",
+    "chapter": 6,
+    "slide": 29,
+    "page": 384,
+    "important": true,
+    "topic": "Modem operation",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture’s modem example describes conversion during both download and upload.",
+    "hint": "Think about signals arriving from and going back to the ISP.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide explains translation into network data as well as the reverse direction."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide explains translation into network data as well as the reverse direction."
+      }
+    ]
+  },
+  {
+    "id": "c6-s30-2",
+    "chapter": 6,
+    "slide": 30,
+    "page": 385,
+    "important": true,
+    "topic": "Router forwarding",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which decision explains why the router in the mail example sends traffic onward to the ISP?",
+    "hint": "The intended recipient is on a different network.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The destination is outside the local network.",
+        "feedback": "The router forwards toward another network based on the destination."
+      },
+      {
+        "id": "b",
+        "text": "The message is currently being typed.",
+        "feedback": "Typing is an application-level action."
+      },
+      {
+        "id": "c",
+        "text": "The destination already connects to the same local switch port.",
+        "feedback": "That would be local forwarding."
+      },
+      {
+        "id": "d",
+        "text": "The message needs to be moved to CMOS.",
+        "feedback": "CMOS stores settings in the PC startup example."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c6-s32-2",
+    "chapter": 6,
+    "slide": 32,
+    "page": 387,
+    "important": true,
+    "topic": "Access point capacity",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture says enterprise access points support more devices than the small-office/home-office examples.",
+    "hint": "Compare the user populations in the two environments.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide distinguishes enterprise AP capacity from typical SOHO capacity."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide distinguishes enterprise AP capacity from typical SOHO capacity."
+      }
+    ]
+  },
+  {
+    "id": "c6-s38-1",
+    "chapter": 6,
+    "slide": 38,
+    "page": 393,
+    "important": false,
+    "topic": "Network media",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which are listed as communication channels for network nodes?",
+    "hint": "Pick examples of transmission media rather than active networking devices.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copper coaxial cable",
+        "feedback": "The lecture lists it as a wired medium."
+      },
+      {
+        "id": "b",
+        "text": "Optical fiber cable",
+        "feedback": "Fiber carries signal over a wired link."
+      },
+      {
+        "id": "c",
+        "text": "Radio waves",
+        "feedback": "Wireless networks can use radio waves."
+      },
+      {
+        "id": "d",
+        "text": "An access point’s administrator account",
+        "feedback": "An account is used to manage the device."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c6-s40-1",
+    "chapter": 6,
+    "slide": 40,
+    "page": 395,
+    "important": false,
+    "topic": "Client/server data sharing",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The server example allows users to store shared files on a centrally available server and access them from client computers.",
+    "hint": "Consider why the files are moved off one employee’s computer.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide gives storing the files on the server as an alternative to keeping them on an individual client."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide gives storing the files on the server as an alternative to keeping them on an individual client."
+      }
+    ]
+  },
+  {
+    "id": "c6-s48-1",
+    "chapter": 6,
+    "slide": 48,
+    "page": 403,
+    "important": false,
+    "topic": "Wi-Fi speed limits",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The wireless speed slide identifies greater distance between the access point and client as a factor that can make the connection slower.",
+    "hint": "Think about the signal after it has traveled farther.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture links increased distance to a lower possible connection speed."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture links increased distance to a lower possible connection speed."
+      }
+    ]
+  },
+  {
+    "id": "c6-s49-1",
+    "chapter": 6,
+    "slide": 49,
+    "page": 404,
+    "important": false,
+    "topic": "Wireless interference",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What common property of nearby radios may cause interference in the example?",
+    "hint": "Consider what it means for two systems to use the same part of the airwaves.",
+    "options": [
+      {
+        "id": "a",
+        "text": "They operate at the same frequency.",
+        "feedback": "The slide associates interference with devices using the same frequency."
+      },
+      {
+        "id": "b",
+        "text": "They use the same file extension.",
+        "feedback": "File extensions do not create radio interference."
+      },
+      {
+        "id": "c",
+        "text": "They share a monitor connector type.",
+        "feedback": "Display connector type is unrelated."
+      },
+      {
+        "id": "d",
+        "text": "They assign different subnet masks.",
+        "feedback": "Addressing does not create a conflicting radio signal."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c6-s55-2",
+    "chapter": 6,
+    "slide": 55,
+    "page": 410,
+    "important": false,
+    "topic": "Dial-up Internet",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The early dial-up example has the computer make a telephone call to the ISP to establish access.",
+    "hint": "Recall the connection setup that gives dial-up its name.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. A phone call to the ISP is the description on the slide."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. A phone call to the ISP is the description on the slide."
+      }
+    ]
+  },
+  {
+    "id": "c6-s57-1",
+    "chapter": 6,
+    "slide": 57,
+    "page": 412,
+    "important": false,
+    "topic": "VPN basics",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which term describes the use of a public Internet connection to create a private network in the course overview?",
+    "hint": "Read the idea of a private connection built over shared infrastructure.",
+    "options": [
+      {
+        "id": "a",
+        "text": "VPN",
+        "feedback": "The slide defines a Virtual Private Network for this purpose."
+      },
+      {
+        "id": "b",
+        "text": "DSL",
+        "feedback": "DSL is about how the ISP link reaches the building."
+      },
+      {
+        "id": "c",
+        "text": "Wi-Fi",
+        "feedback": "Wi-Fi is the local radio technology."
+      },
+      {
+        "id": "d",
+        "text": "DVI",
+        "feedback": "DVI is a digital display interface."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c6-s64-1",
+    "chapter": 6,
+    "slide": 64,
+    "page": 419,
+    "important": true,
+    "topic": "Web protocol terminology",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each Internet protocol abbreviation in the list to its expanded name.",
+    "hint": "Distinguish basic transport names from the system for finding names.",
+    "pairs": [
+      {
+        "left": "TCP",
+        "right": "Transmission Control Protocol",
+        "feedback": "This is the term used in the first protocol vocabulary list."
+      },
+      {
+        "left": "UDP",
+        "right": "User Datagram Protocol",
+        "feedback": "The slide expands UDP with Datagram."
+      },
+      {
+        "left": "DNS",
+        "right": "Domain Name System",
+        "feedback": "This is the expanded name displayed for DNS."
+      }
+    ]
+  },
+  {
+    "id": "c6-s65-1",
+    "chapter": 6,
+    "slide": 65,
+    "page": 420,
+    "important": true,
+    "topic": "Host configuration vocabulary",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which expansion does the slide give for DHCP?",
+    "hint": "The initials refer to a host configuration protocol.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dynamic Host Configuration Protocol",
+        "feedback": "This is the expanded form printed on the slide."
+      },
+      {
+        "id": "b",
+        "text": "Domain Host Communication Process",
+        "feedback": "This is not the slide’s term."
+      },
+      {
+        "id": "c",
+        "text": "Data Header Control Protocol",
+        "feedback": "DHCP is about host configuration."
+      },
+      {
+        "id": "d",
+        "text": "Distributed HTTP Connection Protocol",
+        "feedback": "HTTP is a separate protocol listed in the section."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c6-s70-2",
+    "chapter": 6,
+    "slide": 70,
+    "page": 425,
+    "important": true,
+    "topic": "Subnetting",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What is accomplished by subnetting in the course definition?",
+    "hint": "Think about reorganizing a larger address space into smaller networks.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dividing a network into smaller subnets",
+        "feedback": "That is the stated definition of subnetting."
+      },
+      {
+        "id": "b",
+        "text": "Turning a host name into an IP address",
+        "feedback": "DNS is used for name resolution."
+      },
+      {
+        "id": "c",
+        "text": "Creating a wireless radio connection",
+        "feedback": "Wi-Fi provides a wireless link."
+      },
+      {
+        "id": "d",
+        "text": "Adding a transport header to data",
+        "feedback": "Encapsulation involves headers rather than dividing the network."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c6-s74-2",
+    "chapter": 6,
+    "slide": 74,
+    "page": 429,
+    "important": true,
+    "topic": "Transport ports",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The slide describes transport-layer port numbers as identifying application protocols.",
+    "hint": "Separate network addressing from selection of a services endpoint on a host.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture identifies application protocols by ports at the transport layer."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture identifies application protocols by ports at the transport layer."
+      }
+    ]
+  },
+  {
+    "id": "c6-s75-2",
+    "chapter": 6,
+    "slide": 75,
+    "page": 430,
+    "important": true,
+    "topic": "Routing and frames",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which layer assigns routing decisions that forward a packet through multiple networks?",
+    "hint": "Look for the layer concerned with logical host addressing.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Internet layer",
+        "feedback": "The slide assigns the forwarding and routing operation to this layer."
+      },
+      {
+        "id": "b",
+        "text": "Link layer",
+        "feedback": "This handles frames and physical transmission over the local medium."
+      },
+      {
+        "id": "c",
+        "text": "Application layer",
+        "feedback": "This provides protocols used by applications."
+      },
+      {
+        "id": "d",
+        "text": "Transport layer",
+        "feedback": "This is concerned with ports and delivery between hosts."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c6-s76-2",
+    "chapter": 6,
+    "slide": 76,
+    "page": 431,
+    "important": true,
+    "topic": "Link-layer transmission",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The slide describes frames being converted into bits for transmission over the medium.",
+    "hint": "Distinguish transmission on the network medium from handling application messages.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The link layer encapsulates the data into frames and sends the corresponding bits."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The link layer encapsulates the data into frames and sends the corresponding bits."
+      }
+    ]
+  },
+  {
+    "id": "c6-s81-2",
+    "chapter": 6,
+    "slide": 81,
+    "page": 436,
+    "important": true,
+    "topic": "HTTP defaults",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What is the default TCP port in the lecture’s plain HTTP example?",
+    "hint": "Separate HTTP from HTTPS and the mail protocols.",
+    "options": [
+      {
+        "id": "a",
+        "text": "80",
+        "feedback": "The course gives port 80 as the default for HTTP."
+      },
+      {
+        "id": "b",
+        "text": "443",
+        "feedback": "The lecture gives 443 for HTTPS."
+      },
+      {
+        "id": "c",
+        "text": "53",
+        "feedback": "This is the port identified for DNS."
+      },
+      {
+        "id": "d",
+        "text": "25",
+        "feedback": "The slide about SMTP gives this mail transport port."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c6-s83-2",
+    "chapter": 6,
+    "slide": 83,
+    "page": 438,
+    "important": true,
+    "topic": "Secure transport terminology",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The SSL/TLS slide calls TLS the successor to SSL.",
+    "hint": "Think about the relationship between the two names over time.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide describes the historical succession and notes that people may still say SSL."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide describes the historical succession and notes that people may still say SSL."
+      }
+    ]
+  },
+  {
+    "id": "c6-s85-2",
+    "chapter": 6,
+    "slide": 85,
+    "page": 440,
+    "important": true,
+    "topic": "Email configuration",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which details does the slide say are needed to configure an email client?",
+    "hint": "Look for connection information, account details and settings needed together.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Server types and ports",
+        "feedback": "These identify how to connect to the mail services."
+      },
+      {
+        "id": "b",
+        "text": "Username and password",
+        "feedback": "The client needs account credentials."
+      },
+      {
+        "id": "c",
+        "text": "Security settings",
+        "feedback": "The slide lists security configuration as another requirement."
+      },
+      {
+        "id": "d",
+        "text": "The screen resolution of the mail server",
+        "feedback": "That is not needed for a client connection."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c6-s86-2",
+    "chapter": 6,
+    "slide": 86,
+    "page": 441,
+    "important": true,
+    "topic": "POP3 behavior",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "If the server keeps copies after POP3 downloads, the lecture warns that a user might download the same messages repeatedly.",
+    "hint": "Look for a possible side effect of retaining copies.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The POP3 slide names repeated downloading as a scenario."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The POP3 slide names repeated downloading as a scenario."
+      }
+    ]
+  },
+  {
+    "id": "c6-s87-3",
+    "chapter": 6,
+    "slide": 87,
+    "page": 442,
+    "important": true,
+    "topic": "IMAP folder behavior",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide describes IMAP as allowing users to organize messages in folders on the server.",
+    "hint": "Think about where the mailbox remains available for several clients.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture says IMAP can keep messages on the server and organize them in folders."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture says IMAP can keep messages on the server and organize them in folders."
+      }
+    ]
+  },
+  {
+    "id": "c6-s27-4",
+    "chapter": 6,
+    "slide": 27,
+    "page": 382,
+    "important": true,
+    "topic": "Special address classes",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The classful table assigns no default subnet mask to Class D or Class E.",
+    "hint": "Check the last two entries of the mask column.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. Both rows are marked N/A in the default-mask column."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. Both rows are marked N/A in the default-mask column."
+      }
+    ]
+  },
+  {
+    "id": "c6-s33-2",
+    "chapter": 6,
+    "slide": 33,
+    "page": 388,
+    "important": true,
+    "topic": "Firewall outcomes",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which actions does the firewall example say are possible after checking a packet?",
+    "hint": "Look for the different results of applying traffic rules.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pass the packet along",
+        "feedback": "The lecture describes forwarding safe packets."
+      },
+      {
+        "id": "b",
+        "text": "Drop the packet",
+        "feedback": "Dropping is one stated option for other packets."
+      },
+      {
+        "id": "c",
+        "text": "Reject the packet",
+        "feedback": "The slide gives rejection as another option."
+      },
+      {
+        "id": "d",
+        "text": "Give the sending device more RAM",
+        "feedback": "Packet filtering does not change physical memory."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c6-s47-2",
+    "chapter": 6,
+    "slide": 47,
+    "page": 402,
+    "important": true,
+    "topic": "Historical wireless protections",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The wireless-security slide presents WEP as a legacy option rather than the ordinary security choice when newer compatible options are available.",
+    "hint": "Read how the slide frames selecting WEP.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture restricts the legacy choice to compatibility cases."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture restricts the legacy choice to compatibility cases."
+      }
+    ]
+  },
+  {
+    "id": "c6-s68-2",
+    "chapter": 6,
+    "slide": 68,
+    "page": 423,
+    "important": true,
+    "topic": "Mail roles in combination",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "A client sends a new message, then checks mail stored on the server. Which order of protocol roles fits the lecture?",
+    "hint": "One protocol sends; a second handles retrieval or server-side access.",
+    "options": [
+      {
+        "id": "a",
+        "text": "SMTP first, then IMAP or POP3.",
+        "feedback": "SMTP sends and either receiving protocol can serve the second operation."
+      },
+      {
+        "id": "b",
+        "text": "IMAP first, then SMTP.",
+        "feedback": "This reverses the usual roles in the prompt."
+      },
+      {
+        "id": "c",
+        "text": "DNS first, then DHCP.",
+        "feedback": "These roles concern naming and address assignment."
+      },
+      {
+        "id": "d",
+        "text": "POP3 first, then FTP.",
+        "feedback": "POP3 is for receiving messages and FTP transfers files."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c6-s74-3",
+    "chapter": 6,
+    "slide": 74,
+    "page": 429,
+    "important": true,
+    "topic": "Reliable delivery",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The slide uses the TCP header to help a receiver assemble packets in the correct arrangement.",
+    "hint": "Think about how receiving systems organize pieces once transmitted.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The transport slide gives correct assembly as a benefit of the TCP header."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The transport slide gives correct assembly as a benefit of the TCP header."
+      }
+    ]
+  },
+  {
+    "id": "c6-s75-3",
+    "chapter": 6,
+    "slide": 75,
+    "page": 430,
+    "important": true,
+    "topic": "Multicast membership",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "In the course model, IGMP permits multicast delivery to hosts that have requested the traffic through group membership.",
+    "hint": "Distinguish group distribution from sending to every attached device.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture connects IGMP membership to directing multicast traffic to recipients that requested it."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture connects IGMP membership to directing multicast traffic to recipients that requested it."
+      }
+    ]
+  },
+  {
+    "id": "c6-s85-3",
+    "chapter": 6,
+    "slide": 85,
+    "page": 440,
+    "important": true,
+    "topic": "Email configuration",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The course says an Internet provider may use different mail port settings from the listed defaults.",
+    "hint": "Consider when a client must follow the provider’s configuration instructions.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The mail slide explicitly notes that default ports can be changed by some providers."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The mail slide explicitly notes that default ports can be changed by some providers."
+      }
+    ]
+  }
+]

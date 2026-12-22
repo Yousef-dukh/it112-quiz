@@ -1,0 +1,1645 @@
+[
+  {
+    "id": "c9-s2-1",
+    "chapter": 9,
+    "slide": 2,
+    "page": 628,
+    "important": false,
+    "topic": "Information assets",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which examples appear as information assets to protect on the chapter’s evolution slide?",
+    "hint": "Look for account and identity information.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Bank account numbers",
+        "feedback": "The slide names these as information assets."
+      },
+      {
+        "id": "b",
+        "text": "Credit card numbers",
+        "feedback": "The slide includes card information among the assets."
+      },
+      {
+        "id": "c",
+        "text": "National ID numbers",
+        "feedback": "The slide lists government identity information."
+      },
+      {
+        "id": "d",
+        "text": "Web browser window width",
+        "feedback": "The slide’s examples concern valuable identifying information, not application display settings."
+      }
+    ]
+  },
+  {
+    "id": "c9-s3-1",
+    "chapter": 9,
+    "slide": 3,
+    "page": 629,
+    "important": true,
+    "topic": "CIA triad",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each CIA objective to the incident that undermines it.",
+    "hint": "Think about unauthorized access, changes and interruption.",
+    "pairs": [
+      {
+        "left": "Confidentiality",
+        "right": "Unauthorized disclosure of information",
+        "feedback": "Disclosure means someone who is not permitted to see the data gets access."
+      },
+      {
+        "left": "Integrity",
+        "right": "Unauthorized alteration of data",
+        "feedback": "Integrity protects the correctness and consistency of information."
+      },
+      {
+        "left": "Availability",
+        "right": "Authorized users prevented from using the system",
+        "feedback": "Availability makes systems and data usable by authorized people."
+      }
+    ]
+  },
+  {
+    "id": "c9-s3-2",
+    "chapter": 9,
+    "slide": 3,
+    "page": 629,
+    "important": true,
+    "topic": "CIA triad",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "An authorized employee can sign in, but a record has changed without approval. Which CIA objective is directly affected by the change?",
+    "hint": "The issue described concerns the contents of the record.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Integrity",
+        "feedback": "The data have been altered."
+      },
+      {
+        "id": "b",
+        "text": "Availability",
+        "feedback": "The scenario says the employee can still access the system."
+      },
+      {
+        "id": "c",
+        "text": "Confidentiality",
+        "feedback": "The scenario does not describe information being disclosed."
+      },
+      {
+        "id": "d",
+        "text": "Risk tolerance",
+        "feedback": "This is a risk management decision, not a CIA objective."
+      }
+    ]
+  },
+  {
+    "id": "c9-s5-1",
+    "chapter": 9,
+    "slide": 5,
+    "page": 631,
+    "important": false,
+    "topic": "Cybersecurity scope",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The slide describes protecting information as it is processed, stored and transported.",
+    "hint": "Consider the different stages in the life of digital information.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The chapter definition covers information during all three stages."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The chapter definition covers information during all three stages."
+      }
+    ]
+  },
+  {
+    "id": "c9-s6-1",
+    "chapter": 9,
+    "slide": 6,
+    "page": 632,
+    "important": false,
+    "topic": "Security context",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which factors does the lecture say can affect an organization’s cybersecurity?",
+    "hint": "Look for aspects of its technology and ability to use or support it.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Platforms and tools used",
+        "feedback": "This is one of the stated factors."
+      },
+      {
+        "id": "b",
+        "text": "Level of IT complexity",
+        "feedback": "Complexity affects how cybersecurity is managed."
+      },
+      {
+        "id": "c",
+        "text": "User capability",
+        "feedback": "The community and its capabilities are included."
+      },
+      {
+        "id": "d",
+        "text": "Default page margins of a word processor",
+        "feedback": "This is not one of the stated security factors."
+      }
+    ]
+  },
+  {
+    "id": "c9-s7-1",
+    "chapter": 9,
+    "slide": 7,
+    "page": 633,
+    "important": false,
+    "topic": "Organizational threats",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The lecture limits cybersecurity to threats originating outside the organization.",
+    "hint": "Consider where a threat could originate.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide covers both internal and external threats."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide covers both internal and external threats."
+      }
+    ]
+  },
+  {
+    "id": "c9-s8-1",
+    "chapter": 9,
+    "slide": 8,
+    "page": 634,
+    "important": false,
+    "topic": "Digital assets protection",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which functions appear in the digital assets protection diagram?",
+    "hint": "The diagram includes preparing for incidents and addressing their consequences.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Identify",
+        "feedback": "Identify is one of the labeled functions."
+      },
+      {
+        "id": "b",
+        "text": "Detect",
+        "feedback": "Detect appears in the diagram."
+      },
+      {
+        "id": "c",
+        "text": "Recover",
+        "feedback": "Recover appears alongside the other functions."
+      },
+      {
+        "id": "d",
+        "text": "Compile",
+        "feedback": "Compilation is a programming activity rather than a label in the protection diagram."
+      }
+    ]
+  },
+  {
+    "id": "c9-s9-1",
+    "chapter": 9,
+    "slide": 9,
+    "page": 635,
+    "important": false,
+    "topic": "Security responsibilities",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which role does the slide associate with developing cybersecurity strategy and ensuring that risk assessments occur?",
+    "hint": "Identify the role focused specifically on managing cybersecurity.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Cybersecurity manager",
+        "feedback": "The lecture assigns these activities to the security manager."
+      },
+      {
+        "id": "b",
+        "text": "Executive management only",
+        "feedback": "The slide highlights organizational resources and infrastructure under executive management."
+      },
+      {
+        "id": "c",
+        "text": "An external ISP",
+        "feedback": "The network provider is not assigned this organizational role."
+      },
+      {
+        "id": "d",
+        "text": "A network client",
+        "feedback": "A client is a device or program role, not the responsible manager."
+      }
+    ]
+  },
+  {
+    "id": "c9-s10-1",
+    "chapter": 9,
+    "slide": 10,
+    "page": 636,
+    "important": false,
+    "topic": "Cybersecurity domains",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "Incident response is included among the cybersecurity domains in the lecture.",
+    "hint": "Consider work that takes place when a security event is detected.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Incident response is in the stated domain list."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Incident response is in the stated domain list."
+      }
+    ]
+  },
+  {
+    "id": "c9-s11-1",
+    "chapter": 9,
+    "slide": 11,
+    "page": 637,
+    "important": true,
+    "topic": "Risk terminology",
+    "difficulty": "easy",
+    "type": "matching",
+    "prompt": "Match each risk term to the lecture’s definition.",
+    "hint": "Differentiate value, a potential cause, a weakness and the possibility of harm.",
+    "pairs": [
+      {
+        "left": "Asset",
+        "right": "Something valuable worth protecting",
+        "feedback": "The slide includes information, people, finances and reputation."
+      },
+      {
+        "left": "Threat",
+        "right": "A potential cause of an unwanted incident",
+        "feedback": "A threat is a source of possible harm."
+      },
+      {
+        "left": "Vulnerability",
+        "right": "A weakness that can endanger an asset",
+        "feedback": "The weakness allows harm to the asset under relevant conditions."
+      },
+      {
+        "left": "Risk",
+        "right": "Likelihood of an event harming an information asset",
+        "feedback": "The course defines risk around possible adverse outcomes."
+      }
+    ]
+  },
+  {
+    "id": "c9-s11-2",
+    "chapter": 9,
+    "slide": 11,
+    "page": 637,
+    "important": true,
+    "topic": "Inherent and residual risk",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each exposure term to when it is measured in relation to controls.",
+    "hint": "Consider the baseline and the risk remaining after treatment.",
+    "pairs": [
+      {
+        "left": "Inherent risk",
+        "right": "Exposure before management actions are taken into account",
+        "feedback": "This is the baseline before considering the controls."
+      },
+      {
+        "left": "Residual risk",
+        "right": "Exposure remaining after a risk response",
+        "feedback": "A control can lower exposure while leaving some risk."
+      }
+    ]
+  },
+  {
+    "id": "c9-s12-1",
+    "chapter": 9,
+    "slide": 12,
+    "page": 638,
+    "important": true,
+    "topic": "Risk model",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "In the slide’s simplified diagram, risk is represented as vulnerability multiplied by threat.",
+    "hint": "Read the relationship printed at the bottom of the diagram.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide uses that simplified relationship to illustrate why both factors affect risk."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide uses that simplified relationship to illustrate why both factors affect risk."
+      }
+    ]
+  },
+  {
+    "id": "c9-s13-1",
+    "chapter": 9,
+    "slide": 13,
+    "page": 639,
+    "important": true,
+    "topic": "Risk management",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What is the target outcome of risk management in the course definition?",
+    "hint": "Focus on deciding which countermeasures reach the organization’s threshold.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Reduce risk to an acceptable level.",
+        "feedback": "The definition identifies threats and vulnerabilities and selects countermeasures to reach an acceptable level."
+      },
+      {
+        "id": "b",
+        "text": "Eliminate the need to review threats.",
+        "feedback": "Identifying threats is part of the ongoing risk work described."
+      },
+      {
+        "id": "c",
+        "text": "Guarantee that every risk becomes zero.",
+        "feedback": "The course recognizes residual risk."
+      },
+      {
+        "id": "d",
+        "text": "Make every organization follow identical controls irrespective of risks.",
+        "feedback": "Risk management assesses the risks to the specific information resources."
+      }
+    ]
+  },
+  {
+    "id": "c9-s14-1",
+    "chapter": 9,
+    "slide": 14,
+    "page": 640,
+    "important": true,
+    "topic": "Framing risk management",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which two factors are paired in the risk-management exhibit on slide 14?",
+    "hint": "Look in the assessment section of the exhibit.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Impact and likelihood",
+        "feedback": "These are the paired considerations on the figure."
+      },
+      {
+        "id": "b",
+        "text": "Confidentiality and account length",
+        "feedback": "Neither of these is paired as the two factors in the exhibit."
+      },
+      {
+        "id": "c",
+        "text": "Hardware and source language",
+        "feedback": "This is unrelated to the risk-management exhibit."
+      },
+      {
+        "id": "d",
+        "text": "Routing and filtering",
+        "feedback": "These are networking concepts rather than the figure’s risk assessment pair."
+      }
+    ]
+  },
+  {
+    "id": "c9-s15-1",
+    "chapter": 9,
+    "slide": 15,
+    "page": 641,
+    "important": true,
+    "topic": "Security implementation",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each implementation approach to its stated basis for selecting controls.",
+    "hint": "Distinguish the approach starting from standards from the one starting from organizational risk.",
+    "pairs": [
+      {
+        "left": "Compliance based",
+        "right": "Starts from industry standards",
+        "feedback": "The slide emphasizes externally specified controls."
+      },
+      {
+        "left": "Risk based",
+        "right": "Starts from risks affecting the organization",
+        "feedback": "Controls are selected to address identified risks."
+      },
+      {
+        "left": "Ad hoc",
+        "right": "Uses no relevant standard or consistent criterion",
+        "feedback": "The description gives vendor marketing as a possible influence."
+      },
+      {
+        "left": "Mixed",
+        "right": "Combines risk and compliance considerations",
+        "feedback": "The lecture lists using both approaches together."
+      }
+    ]
+  },
+  {
+    "id": "c9-s16-1",
+    "chapter": 9,
+    "slide": 16,
+    "page": 642,
+    "important": false,
+    "topic": "Risk measurement",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which criteria does the course list for measuring risk?",
+    "hint": "Look at the organization’s threshold, environment and available information.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Risk tolerance",
+        "feedback": "The slide lists an organization’s tolerance for risk."
+      },
+      {
+        "id": "b",
+        "text": "Size and scope of the environment",
+        "feedback": "The environment’s scale and scope are considered."
+      },
+      {
+        "id": "c",
+        "text": "Amount of data available",
+        "feedback": "Available data is listed as a criterion."
+      },
+      {
+        "id": "d",
+        "text": "Number of colors in the brand logo",
+        "feedback": "This is not a listed risk measurement factor."
+      }
+    ]
+  },
+  {
+    "id": "c9-s17-1",
+    "chapter": 9,
+    "slide": 17,
+    "page": 643,
+    "important": true,
+    "topic": "Threat agent motives",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each threat-agent category to the motivation emphasized in the lecture.",
+    "hint": "Identify whether the motive is ideology, profit or strategic intelligence.",
+    "pairs": [
+      {
+        "left": "Hacktivist",
+        "right": "Political or ideological objective",
+        "feedback": "The lecture highlights an ideological motivation."
+      },
+      {
+        "left": "Cybercriminal",
+        "right": "Financial profit",
+        "feedback": "The slide presents desire for profit as a main motive."
+      },
+      {
+        "left": "Nation state",
+        "right": "Intelligence or strategic goals",
+        "feedback": "The nation-state description includes gathering intelligence."
+      }
+    ]
+  },
+  {
+    "id": "c9-s17-2",
+    "chapter": 9,
+    "slide": 17,
+    "page": 643,
+    "important": true,
+    "topic": "Internal threat sources",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The lecture rules out current and former employees as possible sources of risk.",
+    "hint": "Consider people who know or have worked with an organization’s systems.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide names dissatisfied current or former employees as a possible risk source."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide names dissatisfied current or former employees as a possible risk source."
+      }
+    ]
+  },
+  {
+    "id": "c9-s18-1",
+    "chapter": 9,
+    "slide": 18,
+    "page": 644,
+    "important": false,
+    "topic": "Security terminology",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide uses the term attack for a threat that actually occurs and affects an asset.",
+    "hint": "Distinguish a potential event from its occurrence.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The course defines an attack as the occurrence of a threat caused by a threat agent."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The course defines an attack as the occurrence of a threat caused by a threat agent."
+      }
+    ]
+  },
+  {
+    "id": "c9-s21-1",
+    "chapter": 9,
+    "slide": 21,
+    "page": 647,
+    "important": true,
+    "topic": "Malware effects",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which effects are listed in the general description of malicious software?",
+    "hint": "Think about what harm the software is designed to cause.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Unauthorized access to systems",
+        "feedback": "The general description includes gaining access to targeted systems."
+      },
+      {
+        "id": "b",
+        "text": "Theft of information",
+        "feedback": "Stealing information is listed."
+      },
+      {
+        "id": "c",
+        "text": "Disruption of operations",
+        "feedback": "The slide includes disruption of computer operations."
+      },
+      {
+        "id": "d",
+        "text": "Consistent recovery from accidental deletion",
+        "feedback": "Recovery is a protective goal, not one of the described malware effects."
+      }
+    ]
+  },
+  {
+    "id": "c9-s22-1",
+    "chapter": 9,
+    "slide": 22,
+    "page": 648,
+    "important": true,
+    "topic": "Industrial cybersecurity",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What broad type of technology does the Stuxnet case study illustrate as a possible cybersecurity target?",
+    "hint": "Focus on systems that monitor or automate physical processes.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Industrial control systems",
+        "feedback": "The case study names SCADA systems and programmable logic controllers."
+      },
+      {
+        "id": "b",
+        "text": "Word-processing templates",
+        "feedback": "The case is about equipment control rather than document creation."
+      },
+      {
+        "id": "c",
+        "text": "Web search result pages",
+        "feedback": "The example concerns industrial equipment rather than search."
+      },
+      {
+        "id": "d",
+        "text": "Consumer media playlists",
+        "feedback": "These are unrelated to the industrial process example."
+      }
+    ]
+  },
+  {
+    "id": "c9-s24-1",
+    "chapter": 9,
+    "slide": 24,
+    "page": 650,
+    "important": true,
+    "topic": "Malware categories",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each category to the high-level description on the slide.",
+    "hint": "Focus on behavior from a recognition and classification perspective.",
+    "pairs": [
+      {
+        "left": "Virus",
+        "right": "Replicating code that requires intervention in the lecture contrast",
+        "feedback": "The course distinguishes viruses from self-spreading worms."
+      },
+      {
+        "left": "Worm",
+        "right": "Self-replicating code that spreads across networks",
+        "feedback": "The defining feature is independent spread."
+      },
+      {
+        "left": "Spyware",
+        "right": "Collects information without the subject knowing",
+        "feedback": "The category focuses on covert information gathering."
+      },
+      {
+        "left": "Adware",
+        "right": "Presents typically unwanted advertisements",
+        "feedback": "The course lists unwanted advertising as its primary behavior."
+      }
+    ]
+  },
+  {
+    "id": "c9-s24-2",
+    "chapter": 9,
+    "slide": 24,
+    "page": 650,
+    "important": true,
+    "topic": "Malware categories",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide describes a botnet as a group made up of infected machines.",
+    "hint": "Think of a set of compromised hosts acting as a group.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The course defines a botnet as a network of infected machines."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The course defines a botnet as a network of infected machines."
+      }
+    ]
+  },
+  {
+    "id": "c9-s24-3",
+    "chapter": 9,
+    "slide": 24,
+    "page": 650,
+    "important": true,
+    "topic": "Deceptive software",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What name does the slide give to malware disguised within an application that appears genuine?",
+    "hint": "Think about software that looks legitimate to the user.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Trojan horse",
+        "feedback": "The lecture describes malware hiding within an apparently genuine application."
+      },
+      {
+        "id": "b",
+        "text": "Worm",
+        "feedback": "This category emphasizes independent replication rather than the disguise."
+      },
+      {
+        "id": "c",
+        "text": "Adware",
+        "feedback": "Adware is described by the advertisements it presents."
+      },
+      {
+        "id": "d",
+        "text": "Botnet",
+        "feedback": "A botnet is a set of infected machines."
+      }
+    ]
+  },
+  {
+    "id": "c9-s25-1",
+    "chapter": 9,
+    "slide": 25,
+    "page": 651,
+    "important": true,
+    "topic": "Ransomware recognition",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which malware category is illustrated by a demand for payment to recover access to locked files?",
+    "hint": "Focus on the financial demand after loss of access.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Ransomware",
+        "feedback": "The slide describes locking access and requesting payment."
+      },
+      {
+        "id": "b",
+        "text": "Adware",
+        "feedback": "Adware presents advertisements and does not describe a ransom demand."
+      },
+      {
+        "id": "c",
+        "text": "Spyware",
+        "feedback": "Spyware gathers information covertly."
+      },
+      {
+        "id": "d",
+        "text": "A botnet",
+        "feedback": "A botnet refers to compromised machines operating as a network."
+      }
+    ]
+  },
+  {
+    "id": "c9-s26-1",
+    "chapter": 9,
+    "slide": 26,
+    "page": 652,
+    "important": true,
+    "topic": "Compromise indicators",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each term to its high-level description from the lecture.",
+    "hint": "Distinguish the already compromised computer from software watching input or hiding compromise.",
+    "pairs": [
+      {
+        "left": "Zombie",
+        "right": "An infected and compromised machine",
+        "feedback": "The term describes the status of a host."
+      },
+      {
+        "left": "Keylogger",
+        "right": "Secretly records keystrokes",
+        "feedback": "The lecture notes that some also record screen content."
+      },
+      {
+        "left": "Rootkit",
+        "right": "Conceals evidence of malware on the system",
+        "feedback": "The defining behavior is hiding malicious activity from ordinary visibility."
+      }
+    ]
+  },
+  {
+    "id": "c9-s26-2",
+    "chapter": 9,
+    "slide": 26,
+    "page": 652,
+    "important": true,
+    "topic": "Compromise indicators",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide defines a keylogger as a tool that removes malicious files from an infected computer.",
+    "hint": "Consider the input-related behavior behind the name.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. It secretly records user keystrokes; removal is not the behavior described."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. It secretly records user keystrokes; removal is not the behavior described."
+      }
+    ]
+  },
+  {
+    "id": "c9-s27-1",
+    "chapter": 9,
+    "slide": 27,
+    "page": 653,
+    "important": false,
+    "topic": "Security governance",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each document to the level of direction it provides.",
+    "hint": "Separate required behavior, interpretation, procedural steps and advice.",
+    "pairs": [
+      {
+        "left": "Policy",
+        "right": "Mandates allowed or prohibited behavior",
+        "feedback": "Policy sets what is required or forbidden."
+      },
+      {
+        "left": "Standard",
+        "right": "Interprets policy for specific scenarios",
+        "feedback": "Standards translate policy into more concrete requirements."
+      },
+      {
+        "left": "Procedure",
+        "right": "Details how to comply",
+        "feedback": "Procedures give the steps required to meet policy or standards."
+      },
+      {
+        "left": "Guideline",
+        "right": "Advises how to act in particular conditions",
+        "feedback": "Guidelines provide direction for decisions."
+      }
+    ]
+  },
+  {
+    "id": "c9-s28-1",
+    "chapter": 9,
+    "slide": 28,
+    "page": 654,
+    "important": false,
+    "topic": "Security policies",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which policy explains how to respond to incidents in a timely manner?",
+    "hint": "Choose the document whose primary purpose is handling an event.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Incident response policy",
+        "feedback": "The slide assigns timely incident handling to this policy."
+      },
+      {
+        "id": "b",
+        "text": "Access control policy",
+        "feedback": "This governs access provisioning and privileges."
+      },
+      {
+        "id": "c",
+        "text": "Staff information security policy",
+        "feedback": "This concerns security responsibilities and behavior for staff."
+      },
+      {
+        "id": "d",
+        "text": "A data-entry form",
+        "feedback": "A form can collect data but is not one of the policies discussed."
+      }
+    ]
+  },
+  {
+    "id": "c9-s29-1",
+    "chapter": 9,
+    "slide": 29,
+    "page": 655,
+    "important": false,
+    "topic": "Security controls",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which items appear in the lecture’s list of cybersecurity controls?",
+    "hint": "Choose activities that manage systems, access or permissions.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Patch management",
+        "feedback": "The course lists management of patches as a control."
+      },
+      {
+        "id": "b",
+        "text": "Identity management",
+        "feedback": "Management of identities is part of the controls list."
+      },
+      {
+        "id": "c",
+        "text": "Authorization",
+        "feedback": "Authorization is identified as an access control."
+      },
+      {
+        "id": "d",
+        "text": "Document pagination",
+        "feedback": "This is a document layout operation rather than a named control."
+      }
+    ]
+  },
+  {
+    "id": "c9-s3-3",
+    "chapter": 9,
+    "slide": 3,
+    "page": 629,
+    "important": true,
+    "topic": "CIA incident examples",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which examples illustrate the availability problem described on the CIA slide?",
+    "hint": "Select cases where rightful users cannot access the needed resource.",
+    "options": [
+      {
+        "id": "a",
+        "text": "An outage prevents authorized students from opening a service.",
+        "feedback": "Approved users lose legitimate access."
+      },
+      {
+        "id": "b",
+        "text": "A failure stops staff from retrieving needed records.",
+        "feedback": "Access is denied by the event."
+      },
+      {
+        "id": "c",
+        "text": "A user sees a record they were never permitted to see.",
+        "feedback": "This is disclosure, a confidentiality problem."
+      },
+      {
+        "id": "d",
+        "text": "A value changes without approval while the system stays usable.",
+        "feedback": "This is alteration, an integrity problem."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c9-s6-2",
+    "chapter": 9,
+    "slide": 6,
+    "page": 632,
+    "important": false,
+    "topic": "Organizational security factors",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture treats a company’s business model as relevant when understanding its cybersecurity environment.",
+    "hint": "Look for why one organization may have different needs from another.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide says organizations differ because of their business models and operating conditions."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide says organizations differ because of their business models and operating conditions."
+      }
+    ]
+  },
+  {
+    "id": "c9-s8-2",
+    "chapter": 9,
+    "slide": 8,
+    "page": 634,
+    "important": false,
+    "topic": "Cybersecurity response functions",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match protection functions to their general purpose.",
+    "hint": "Consider when an organization notices an issue, handles it or restores operations.",
+    "pairs": [
+      {
+        "left": "Detect",
+        "right": "Recognize an event affecting assets",
+        "feedback": "Detection makes the organization aware of the event."
+      },
+      {
+        "left": "Respond",
+        "right": "Handle the detected incident",
+        "feedback": "Response involves reacting to the issue."
+      },
+      {
+        "left": "Recover",
+        "right": "Restore affected operations",
+        "feedback": "Recovery concerns returning to functioning service."
+      }
+    ]
+  },
+  {
+    "id": "c9-s9-2",
+    "chapter": 9,
+    "slide": 9,
+    "page": 635,
+    "important": false,
+    "topic": "Executive management",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture assigns ensuring needed functions, resources and infrastructure to executive management.",
+    "hint": "Distinguish oversight and resourcing from direct use of security software.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The role description explicitly mentions organizational functions, resources and supporting infrastructure."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The role description explicitly mentions organizational functions, resources and supporting infrastructure."
+      }
+    ]
+  },
+  {
+    "id": "c9-s9-3",
+    "chapter": 9,
+    "slide": 9,
+    "page": 635,
+    "important": false,
+    "topic": "Cybersecurity manager duties",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which ongoing duties does the slide assign to the cybersecurity manager?",
+    "hint": "Look for assessment, measurement and mitigation responsibilities.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Make sure risk and business-impact assessments take place.",
+        "feedback": "The role includes ensuring these assessments occur."
+      },
+      {
+        "id": "b",
+        "text": "Implement monitoring and metrics.",
+        "feedback": "The slide names monitoring and metrics."
+      },
+      {
+        "id": "c",
+        "text": "Develop a risk mitigation strategy.",
+        "feedback": "The slide includes mitigation strategy among the duties."
+      },
+      {
+        "id": "d",
+        "text": "Sign into every staff workstation to perform basic work.",
+        "feedback": "This is not part of the role list."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c9-s10-2",
+    "chapter": 9,
+    "slide": 10,
+    "page": 636,
+    "important": false,
+    "topic": "Cybersecurity domains",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which activities or perspectives appear among the domains in the course overview?",
+    "hint": "Consider design, protected systems and changing technologies.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Security architecture",
+        "feedback": "This is one of the stated domains."
+      },
+      {
+        "id": "b",
+        "text": "Security of applications and data",
+        "feedback": "The list includes network, application and data security."
+      },
+      {
+        "id": "c",
+        "text": "Security implications of evolving technologies",
+        "feedback": "The overview explicitly includes evolving technologies."
+      },
+      {
+        "id": "d",
+        "text": "Fine-tuning presentation fonts",
+        "feedback": "That is outside the listed security domains."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c9-s11-3",
+    "chapter": 9,
+    "slide": 11,
+    "page": 637,
+    "important": true,
+    "topic": "Risk concepts",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "A system has stale user permissions that could allow unintended access. In the lecture’s terms, what are those permissions in this scenario?",
+    "hint": "Distinguish a weakness from the event it could allow.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A vulnerability",
+        "feedback": "The permissions are a weakness that could affect an asset."
+      },
+      {
+        "id": "b",
+        "text": "The asset itself",
+        "feedback": "The asset is what has value and needs protection."
+      },
+      {
+        "id": "c",
+        "text": "A completed incident",
+        "feedback": "The scenario only describes a precondition."
+      },
+      {
+        "id": "d",
+        "text": "Risk tolerance",
+        "feedback": "Tolerance describes how much risk the organization accepts."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c9-s11-4",
+    "chapter": 9,
+    "slide": 11,
+    "page": 637,
+    "important": true,
+    "topic": "Asset examples",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which examples does the lecture recognize as assets even beyond stored information?",
+    "hint": "Value can be physical, financial or intangible.",
+    "options": [
+      {
+        "id": "a",
+        "text": "People",
+        "feedback": "The asset definition lists people."
+      },
+      {
+        "id": "b",
+        "text": "Infrastructure",
+        "feedback": "The slide includes physical infrastructure."
+      },
+      {
+        "id": "c",
+        "text": "Company reputation",
+        "feedback": "This is named as an intangible asset."
+      },
+      {
+        "id": "d",
+        "text": "Every unwanted event",
+        "feedback": "An unwanted event is a threat manifestation, not the valuable resource."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c9-s12-2",
+    "chapter": 9,
+    "slide": 12,
+    "page": 638,
+    "important": true,
+    "topic": "Risk diagram",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "In the slide’s diagram, the same moderate vulnerability can have different risk outcomes as the threat changes.",
+    "hint": "Follow the two branches from moderate vulnerability.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide shows different risk levels in the two threat cases."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide shows different risk levels in the two threat cases."
+      }
+    ]
+  },
+  {
+    "id": "c9-s13-2",
+    "chapter": 9,
+    "slide": 13,
+    "page": 639,
+    "important": true,
+    "topic": "Risk treatment",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which actions are included in the course’s definition of risk management?",
+    "hint": "The workflow moves from recognizing issues to deciding a treatment.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Identify vulnerabilities",
+        "feedback": "Finding weaknesses is part of the definition."
+      },
+      {
+        "id": "b",
+        "text": "Identify threats to information resources",
+        "feedback": "Threats are examined alongside vulnerabilities."
+      },
+      {
+        "id": "c",
+        "text": "Decide on countermeasures",
+        "feedback": "The slide calls for choosing ways to reduce risk."
+      },
+      {
+        "id": "d",
+        "text": "Assume all organizations have the same acceptable risk level",
+        "feedback": "The objective is risk reduced to an acceptable level for the context."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c9-s15-2",
+    "chapter": 9,
+    "slide": 15,
+    "page": 641,
+    "important": true,
+    "topic": "Choosing security controls",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which approach is a manager following when controls are selected only from an external standard without checking how they apply to the organization’s own risks?",
+    "hint": "Identify the starting point used in the slide’s descriptions.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compliance-based approach",
+        "feedback": "The version described on the slide starts from industry standards."
+      },
+      {
+        "id": "b",
+        "text": "Risk-based approach",
+        "feedback": "This begins by identifying risks that affect the organization."
+      },
+      {
+        "id": "c",
+        "text": "Ad hoc approach",
+        "feedback": "This follows no relevant consistent standard or criteria."
+      },
+      {
+        "id": "d",
+        "text": "Mixed approach",
+        "feedback": "This explicitly combines risk and compliance considerations."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c9-s17-3",
+    "chapter": 9,
+    "slide": 17,
+    "page": 643,
+    "important": true,
+    "topic": "Threat agent categories",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which agent category is associated with seeking a competitive advantage in the lecture?",
+    "hint": "The motivation concerns competition between organizations.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Corporations",
+        "feedback": "The slide includes competitors acting for commercial advantage."
+      },
+      {
+        "id": "b",
+        "text": "Hacktivists",
+        "feedback": "The category is associated with ideological or political objectives."
+      },
+      {
+        "id": "c",
+        "text": "Current employees in general",
+        "feedback": "The slide identifies disgruntlement as the example employee motive."
+      },
+      {
+        "id": "d",
+        "text": "Nation states",
+        "feedback": "The slide describes intelligence and strategic objectives."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c9-s23-1",
+    "chapter": 9,
+    "slide": 23,
+    "page": 649,
+    "important": true,
+    "topic": "Malware propagation recognition",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "A security team finds that malware observed on a first machine subsequently appeared on additional machines connected to it. Which aspect of the incident are they investigating?",
+    "hint": "Focus on the transition from one device to multiple devices.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Propagation between machines",
+        "feedback": "The class activity identifies machine-to-machine spread as propagation."
+      },
+      {
+        "id": "b",
+        "text": "Risk tolerance",
+        "feedback": "This is an organization’s threshold when evaluating exposure."
+      },
+      {
+        "id": "c",
+        "text": "Initial detection time only",
+        "feedback": "The question describes what occurred across machines after the first case."
+      },
+      {
+        "id": "d",
+        "text": "Asset valuation",
+        "feedback": "That determines the worth of resources involved."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c9-s27-2",
+    "chapter": 9,
+    "slide": 27,
+    "page": 653,
+    "important": false,
+    "topic": "Security procedures",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "An organization already has a policy and wants written steps staff can follow to comply. Which document category does the slide describe for those steps?",
+    "hint": "Separate the overall requirement from the instructions for applying it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Procedure",
+        "feedback": "Procedures detail how to comply with policies and standards."
+      },
+      {
+        "id": "b",
+        "text": "Policy",
+        "feedback": "A policy states required or forbidden behavior at a higher level."
+      },
+      {
+        "id": "c",
+        "text": "Asset register",
+        "feedback": "This identifies assets, not compliance steps in the slide’s list."
+      },
+      {
+        "id": "d",
+        "text": "Incident alert",
+        "feedback": "An alert announces an event rather than documenting compliance steps."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c9-s28-2",
+    "chapter": 9,
+    "slide": 28,
+    "page": 654,
+    "important": false,
+    "topic": "Access control policy",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which issues does the slide say should appear in an access control policy?",
+    "hint": "Think about granting and limiting access throughout its lifecycle.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Least privilege",
+        "feedback": "The slide includes limiting access to required rights."
+      },
+      {
+        "id": "b",
+        "text": "Segregation of duties",
+        "feedback": "The policy addresses separation of responsibilities."
+      },
+      {
+        "id": "c",
+        "text": "Emergency access",
+        "feedback": "Emergency access is explicitly listed."
+      },
+      {
+        "id": "d",
+        "text": "Print layout defaults",
+        "feedback": "Document formatting is unrelated to access rules."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c9-s29-2",
+    "chapter": 9,
+    "slide": 29,
+    "page": 655,
+    "important": false,
+    "topic": "Security controls",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each listed control to the administrative activity it addresses.",
+    "hint": "Think of approved modifications, user privileges and authorized resource actions.",
+    "pairs": [
+      {
+        "left": "Change management",
+        "right": "Oversees changes to systems",
+        "feedback": "This control governs the change process."
+      },
+      {
+        "left": "Privileged user management",
+        "right": "Manages elevated accounts",
+        "feedback": "It concerns accounts with higher privileges."
+      },
+      {
+        "left": "Authorization",
+        "right": "Determines whether a requested action is allowed",
+        "feedback": "It controls access following identification or authentication."
+      }
+    ]
+  },
+  {
+    "id": "c9-s15-3",
+    "chapter": 9,
+    "slide": 15,
+    "page": 641,
+    "important": true,
+    "topic": "Mixed cybersecurity approaches",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The course lists using risk-based and compliance-based approaches together as a possible implementation strategy.",
+    "hint": "The numbered list goes beyond the three distinct starting points.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The fourth item explicitly describes a combination of risk and compliance approaches."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The fourth item explicitly describes a combination of risk and compliance approaches."
+      }
+    ]
+  },
+  {
+    "id": "c9-s22-2",
+    "chapter": 9,
+    "slide": 22,
+    "page": 648,
+    "important": true,
+    "topic": "Industrial cybersecurity impacts",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which kinds of processes does the industrial control systems case study mention?",
+    "hint": "Focus on the physical services automated by the controllers.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Water processes",
+        "feedback": "Water control is among the stated examples."
+      },
+      {
+        "id": "b",
+        "text": "Electricity processes",
+        "feedback": "The slide also mentions electricity."
+      },
+      {
+        "id": "c",
+        "text": "Oil pumps",
+        "feedback": "Oil pump control is included."
+      },
+      {
+        "id": "d",
+        "text": "Desktop presentation transitions",
+        "feedback": "Presentation design is not a control-system application in the case."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c9-s28-3",
+    "chapter": 9,
+    "slide": 28,
+    "page": 654,
+    "important": false,
+    "topic": "Access provisioning",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide’s access control policy covers both physical and logical access provisioning.",
+    "hint": "Think about granting building access and granting system access.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. Both physical and logical access appear in the policy description."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. Both physical and logical access appear in the policy description."
+      }
+    ]
+  }
+]

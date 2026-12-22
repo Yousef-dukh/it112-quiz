@@ -1,0 +1,3899 @@
+[
+  {
+    "id": "c7-s5-1",
+    "chapter": 7,
+    "slide": 5,
+    "page": 455,
+    "important": true,
+    "topic": "Data and information",
+    "difficulty": "easy",
+    "type": "matching",
+    "prompt": "Match each term to its description as used in the lecture.",
+    "hint": "Follow the change from raw facts to interpretation.",
+    "pairs": [
+      {
+        "left": "Data",
+        "right": "Raw facts",
+        "feedback": "Data may be quantitative or qualitative before it is processed."
+      },
+      {
+        "left": "Information",
+        "right": "Data processed for a context or application",
+        "feedback": "Processing gives the facts meaning in a specific context."
+      },
+      {
+        "left": "Knowledge",
+        "right": "Human perception of the real world",
+        "feedback": "The lecture uses knowledge for the human understanding involved."
+      }
+    ]
+  },
+  {
+    "id": "c7-s5-2",
+    "chapter": 7,
+    "slide": 5,
+    "page": 455,
+    "important": true,
+    "topic": "Data classification",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide classifies a descriptive observation as quantitative data.",
+    "hint": "Think about the difference between numbers and descriptions.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. Descriptive data are qualitative; numeric data are quantitative."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. Descriptive data are qualitative; numeric data are quantitative."
+      }
+    ]
+  },
+  {
+    "id": "c7-s8-1",
+    "chapter": 7,
+    "slide": 8,
+    "page": 458,
+    "important": false,
+    "topic": "Database definitions",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "What does the course definition of a database emphasize?",
+    "hint": "Think about the connection between stored items and how they are arranged.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "An organized collection of logically related data",
+        "feedback": "The organized relationship between stored data is central to the definition."
+      },
+      {
+        "id": "b",
+        "text": "An unordered set of unrelated files",
+        "feedback": "The lecture specifies organization and logical relationships."
+      },
+      {
+        "id": "c",
+        "text": "A single program that manages user passwords",
+        "feedback": "A program to manage data would differ from the data collection itself."
+      },
+      {
+        "id": "d",
+        "text": "A printed report of a query result",
+        "feedback": "A report can present database information but is not the collection."
+      }
+    ]
+  },
+  {
+    "id": "c7-s10-1",
+    "chapter": 7,
+    "slide": 10,
+    "page": 460,
+    "important": false,
+    "topic": "Digital data",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which types of digital data can be stored in a database according to the lecture?",
+    "hint": "The answer includes far more than text and numbers.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Boolean values",
+        "feedback": "Booleans are in the list of digital data examples."
+      },
+      {
+        "id": "b",
+        "text": "Sounds",
+        "feedback": "Digital sounds are listed."
+      },
+      {
+        "id": "c",
+        "text": "Video",
+        "feedback": "Digital video is also listed."
+      },
+      {
+        "id": "d",
+        "text": "A physical paper document without digitizing it",
+        "feedback": "The definition on the slide is limited to data in digital form."
+      }
+    ]
+  },
+  {
+    "id": "c7-s12-1",
+    "chapter": 7,
+    "slide": 12,
+    "page": 462,
+    "important": false,
+    "topic": "Database advantages",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which advantages of databases are listed on the slide with student-record examples?",
+    "hint": "Look for benefits of managing information centrally.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Store and retrieve large quantities of information",
+        "feedback": "This is listed as an advantage."
+      },
+      {
+        "id": "b",
+        "text": "Enable information sharing",
+        "feedback": "A database can serve multiple users or functions."
+      },
+      {
+        "id": "c",
+        "text": "Provide data centralization",
+        "feedback": "This is a benefit of maintaining an organized storage location."
+      },
+      {
+        "id": "d",
+        "text": "Require the data to be written separately for every application",
+        "feedback": "That goes against centralizing and sharing data."
+      }
+    ]
+  },
+  {
+    "id": "c7-s13-1",
+    "chapter": 7,
+    "slide": 13,
+    "page": 463,
+    "important": true,
+    "topic": "Fields",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "A database field is a column with a field name and characteristics such as its type and size.",
+    "hint": "Look across the column headers in a table.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Fields represent categories of information and have names and data properties."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Fields represent categories of information and have names and data properties."
+      }
+    ]
+  },
+  {
+    "id": "c7-s14-1",
+    "chapter": 7,
+    "slide": 14,
+    "page": 464,
+    "important": true,
+    "topic": "Data types",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Why can a phone number fit a text field in the course example?",
+    "hint": "Consider whether the digits will be used for arithmetic.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Its digits are treated as characters rather than numbers for calculation.",
+        "feedback": "Text can store a combination of letters or digits."
+      },
+      {
+        "id": "b",
+        "text": "Every field containing digits must be numeric.",
+        "feedback": "The text example specifically includes phone numbers."
+      },
+      {
+        "id": "c",
+        "text": "A text field automatically computes totals from its digits.",
+        "feedback": "Numeric fields are used for calculations."
+      },
+      {
+        "id": "d",
+        "text": "Text fields store dates only.",
+        "feedback": "A text field can store more than dates."
+      }
+    ]
+  },
+  {
+    "id": "c7-s15-1",
+    "chapter": 7,
+    "slide": 15,
+    "page": 465,
+    "important": true,
+    "topic": "Numeric data types",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide treats Currency as a separate Access data type from ordinary numeric values.",
+    "hint": "Look for the Access-specific note about money.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide identifies Currency as a separate Access type."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide identifies Currency as a separate Access type."
+      }
+    ]
+  },
+  {
+    "id": "c7-s16-1",
+    "chapter": 7,
+    "slide": 16,
+    "page": 466,
+    "important": true,
+    "topic": "Data types",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each field type to the data it holds in the lecture’s classification.",
+    "hint": "Distinguish calendar values, longer text and multimedia objects.",
+    "pairs": [
+      {
+        "left": "Date",
+        "right": "A birthday or due date",
+        "feedback": "These are date-field examples."
+      },
+      {
+        "left": "Memo",
+        "right": "A long piece of text",
+        "feedback": "Memo is the course’s term for long text."
+      },
+      {
+        "left": "Object",
+        "right": "A picture, video clip or document",
+        "feedback": "Object fields are described for embedded material."
+      }
+    ]
+  },
+  {
+    "id": "c7-s17-1",
+    "chapter": 7,
+    "slide": 17,
+    "page": 467,
+    "important": true,
+    "topic": "Access data types",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match the field feature to its job.",
+    "hint": "Identify the web link, automatic record value and lookup field.",
+    "pairs": [
+      {
+        "left": "Hyperlink",
+        "right": "Stores a link to a web page",
+        "feedback": "The data type stores link information."
+      },
+      {
+        "left": "AutoNumber",
+        "right": "Assigns values as records are added",
+        "feedback": "The lecture describes automatic numbering of records."
+      },
+      {
+        "left": "Lookup Wizard",
+        "right": "Creates a lookup field",
+        "feedback": "The wizard configures a field to look up a value."
+      }
+    ]
+  },
+  {
+    "id": "c7-s18-1",
+    "chapter": 7,
+    "slide": 18,
+    "page": 468,
+    "important": true,
+    "topic": "Records",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "What do the related field values for one entity make up?",
+    "hint": "Think about the data you see horizontally for one item.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A record",
+        "feedback": "One entity’s related field values form a record."
+      },
+      {
+        "id": "b",
+        "text": "A field",
+        "feedback": "A field is the same category across records."
+      },
+      {
+        "id": "c",
+        "text": "A table",
+        "feedback": "A table contains multiple related records."
+      },
+      {
+        "id": "d",
+        "text": "A report",
+        "feedback": "A report presents selected or summarized information."
+      }
+    ]
+  },
+  {
+    "id": "c7-s19-1",
+    "chapter": 7,
+    "slide": 19,
+    "page": 469,
+    "important": true,
+    "topic": "Tables",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The slide defines a table as a group of unrelated fields with no records.",
+    "hint": "Think of a table as a container of complete entries.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The definition describes a group of related records."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The definition describes a group of related records."
+      }
+    ]
+  },
+  {
+    "id": "c7-s20-1",
+    "chapter": 7,
+    "slide": 20,
+    "page": 470,
+    "important": true,
+    "topic": "Keys",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which field role lets you identify a specific record unambiguously by its value?",
+    "hint": "The value needs to differ for each record.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Primary key",
+        "feedback": "A unique primary key value identifies its record."
+      },
+      {
+        "id": "b",
+        "text": "Any numeric field",
+        "feedback": "Numeric values can repeat across many records."
+      },
+      {
+        "id": "c",
+        "text": "Any text field",
+        "feedback": "Text fields need not be unique."
+      },
+      {
+        "id": "d",
+        "text": "Any foreign key",
+        "feedback": "A foreign key can repeat as multiple records reference one other record."
+      }
+    ]
+  },
+  {
+    "id": "c7-s21-1",
+    "chapter": 7,
+    "slide": 21,
+    "page": 471,
+    "important": false,
+    "topic": "Database objects",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each database object to its purpose.",
+    "hint": "Separate entering, selecting, and presenting data.",
+    "pairs": [
+      {
+        "left": "Form",
+        "right": "Enter or display data in an easy-to-read layout",
+        "feedback": "Forms provide a focused interface for data input and display."
+      },
+      {
+        "left": "Query",
+        "right": "Retrieve and process selected data from tables",
+        "feedback": "Queries choose and process data from one or more tables."
+      },
+      {
+        "left": "Report",
+        "right": "Present information as output",
+        "feedback": "A report formats the resulting data for presentation."
+      }
+    ]
+  },
+  {
+    "id": "c7-s26-1",
+    "chapter": 7,
+    "slide": 26,
+    "page": 476,
+    "important": false,
+    "topic": "Database utilities",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The database utilities slide includes loading data from files and backing up the database.",
+    "hint": "These are maintenance and import tasks outside day-to-day data entry.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Both loading and periodically backing up the database are listed functions."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Both loading and periodically backing up the database are listed functions."
+      }
+    ]
+  },
+  {
+    "id": "c7-s27-1",
+    "chapter": 7,
+    "slide": 27,
+    "page": 477,
+    "important": false,
+    "topic": "Logical and physical views",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each view to its focus.",
+    "hint": "Distinguish arrangement on storage media from the way users see information.",
+    "pairs": [
+      {
+        "left": "Physical view",
+        "right": "How data is stored on and retrieved from media",
+        "feedback": "The slide gives hard disks and other media as examples."
+      },
+      {
+        "left": "Logical view",
+        "right": "How the information appears to the user",
+        "feedback": "The logical view describes the representation exposed to its users."
+      }
+    ]
+  },
+  {
+    "id": "c7-s33-1",
+    "chapter": 7,
+    "slide": 33,
+    "page": 483,
+    "important": false,
+    "topic": "Data dictionaries",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which items does the relational model slide place in a data dictionary?",
+    "hint": "Choose information that describes fields rather than individual data values.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Field data types",
+        "feedback": "The dictionary defines the type for each field."
+      },
+      {
+        "id": "b",
+        "text": "Default values",
+        "feedback": "Defaults are among the stored definitions."
+      },
+      {
+        "id": "c",
+        "text": "Field validation rules",
+        "feedback": "The dictionary can define acceptable input."
+      },
+      {
+        "id": "d",
+        "text": "Every user’s already-entered records",
+        "feedback": "Actual rows are data, while the dictionary stores definitions."
+      }
+    ]
+  },
+  {
+    "id": "c7-s35-1",
+    "chapter": 7,
+    "slide": 35,
+    "page": 485,
+    "important": true,
+    "topic": "Foreign keys",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does a foreign key in one table refer to in the lecture’s relational model?",
+    "hint": "The target value already identifies a record in a related table.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The primary key of the related table",
+        "feedback": "Foreign-key values match key values in the referenced table."
+      },
+      {
+        "id": "b",
+        "text": "The print layout of a report",
+        "feedback": "Report formatting does not connect related tables."
+      },
+      {
+        "id": "c",
+        "text": "A column’s data type label",
+        "feedback": "The link uses values, not just the designation of the type."
+      },
+      {
+        "id": "d",
+        "text": "Any unrelated value in the same record",
+        "feedback": "A foreign key represents a reference to a related key."
+      }
+    ]
+  },
+  {
+    "id": "c7-s37-1",
+    "chapter": 7,
+    "slide": 37,
+    "page": 487,
+    "important": true,
+    "topic": "Relationship types",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each relationship to the number of records linked on either side.",
+    "hint": "Follow the direction written in each relationship name.",
+    "pairs": [
+      {
+        "left": "One-to-one",
+        "right": "One record to one record",
+        "feedback": "A matching record links to a single partner."
+      },
+      {
+        "left": "One-to-many",
+        "right": "One record to several records",
+        "feedback": "A single parent can be referenced by multiple child records."
+      },
+      {
+        "left": "Many-to-one",
+        "right": "Several records to one record",
+        "feedback": "The view starts from the side with several records."
+      },
+      {
+        "left": "Many-to-many",
+        "right": "Several records to several records",
+        "feedback": "Both sides can have multiple matches."
+      }
+    ]
+  },
+  {
+    "id": "c7-s38-1",
+    "chapter": 7,
+    "slide": 38,
+    "page": 488,
+    "important": true,
+    "topic": "One-to-one relationships",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which field connects the two population tables in the one-to-one illustration?",
+    "hint": "Look for the common column that identifies locations.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "NAME",
+        "feedback": "Both source tables contain the same location identifier NAME."
+      },
+      {
+        "id": "b",
+        "text": "AREA",
+        "feedback": "The first source table shows AREA but the second does not."
+      },
+      {
+        "id": "c",
+        "text": "POP1990",
+        "feedback": "Only the first source table contains the 1990 figures."
+      },
+      {
+        "id": "d",
+        "text": "POP1997",
+        "feedback": "Only the second source table contains the 1997 figures."
+      }
+    ]
+  },
+  {
+    "id": "c7-s39-1",
+    "chapter": 7,
+    "slide": 39,
+    "page": 489,
+    "important": true,
+    "topic": "One-to-many relationships",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which of these students joins to the advisor Shorter in the slide’s combined result?",
+    "hint": "Use the advisor name as the matching field.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Eric",
+        "feedback": "The result pairs Shorter with Eric."
+      },
+      {
+        "id": "b",
+        "text": "Brian",
+        "feedback": "The result pairs Brian with Ruby."
+      },
+      {
+        "id": "c",
+        "text": "Devin",
+        "feedback": "The result pairs Devin with Mollett."
+      },
+      {
+        "id": "d",
+        "text": "Ryan",
+        "feedback": "The result pairs Ryan with Mollett."
+      }
+    ]
+  },
+  {
+    "id": "c7-s40-1",
+    "chapter": 7,
+    "slide": 40,
+    "page": 490,
+    "important": true,
+    "topic": "Many-to-one relationships",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which two site records share the D1 vegetation type in the many-to-one example?",
+    "hint": "Compare the Veg Type codes in the original SITE table.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "WV1 and MD1",
+        "feedback": "Both site rows list D1 and therefore share the matching vegetation-type record."
+      },
+      {
+        "id": "b",
+        "text": "WV1 and WV2",
+        "feedback": "WV2 is associated with C2."
+      },
+      {
+        "id": "c",
+        "text": "MD1 and MD2",
+        "feedback": "MD2 is associated with S3."
+      },
+      {
+        "id": "d",
+        "text": "WV2 and MD2",
+        "feedback": "These rows use C2 and S3."
+      }
+    ]
+  },
+  {
+    "id": "c7-s42-1",
+    "chapter": 7,
+    "slide": 42,
+    "page": 492,
+    "important": false,
+    "topic": "Database schema levels",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The lecture presents conceptual, physical and external schemas as distinct levels of database abstraction.",
+    "hint": "Consider the whole description, storage, and the user’s view.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The three levels on the slide are conceptual or logical, physical, and external."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The three levels on the slide are conceptual or logical, physical, and external."
+      }
+    ]
+  },
+  {
+    "id": "c7-s45-1",
+    "chapter": 7,
+    "slide": 45,
+    "page": 495,
+    "important": true,
+    "topic": "DBMS languages",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The overview expands DML as Data Manipulation Language.",
+    "hint": "The M describes how the language works with stored data.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide lists the acronym DML beside Data Manipulation Language."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide lists the acronym DML beside Data Manipulation Language."
+      }
+    ]
+  },
+  {
+    "id": "c7-s46-1",
+    "chapter": 7,
+    "slide": 46,
+    "page": 496,
+    "important": true,
+    "topic": "Database definition language",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which language does the course associate with defining the conceptual schema?",
+    "hint": "A database designer needs to specify the structure up front.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "DDL",
+        "feedback": "Data Definition Language is used to specify the conceptual schema."
+      },
+      {
+        "id": "b",
+        "text": "DML",
+        "feedback": "DML is for retrieval and updates."
+      },
+      {
+        "id": "c",
+        "text": "HTML",
+        "feedback": "HTML structures web documents."
+      },
+      {
+        "id": "d",
+        "text": "VBScript",
+        "feedback": "The programming chapter discusses VBScript for scripts."
+      }
+    ]
+  },
+  {
+    "id": "c7-s47-1",
+    "chapter": 7,
+    "slide": 47,
+    "page": 497,
+    "important": true,
+    "topic": "Relation definitions",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which properties of relations can be specified with the DDL in the lecture?",
+    "hint": "Consider structure and constraints rather than an ordinary lookup.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The schema for each relation",
+        "feedback": "DDL defines its organization."
+      },
+      {
+        "id": "b",
+        "text": "A domain of allowed values for an attribute",
+        "feedback": "DDL can specify attribute domains."
+      },
+      {
+        "id": "c",
+        "text": "Integrity constraints",
+        "feedback": "Constraints state rules that the data must satisfy."
+      },
+      {
+        "id": "d",
+        "text": "A request to retrieve matching rows",
+        "feedback": "Normal retrieval is a manipulation/querying operation."
+      }
+    ]
+  },
+  {
+    "id": "c7-s48-1",
+    "chapter": 7,
+    "slide": 48,
+    "page": 498,
+    "important": true,
+    "topic": "Database manipulation language",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture says DML can specify retrievals and updates and can be embedded in a host language.",
+    "hint": "Consider what program code could use to operate on the stored data.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Both retrievals and updates are DML uses, and the slide mentions embedding DML commands."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Both retrievals and updates are DML uses, and the slide mentions embedding DML commands."
+      }
+    ]
+  },
+  {
+    "id": "c7-s49-1",
+    "chapter": 7,
+    "slide": 49,
+    "page": 499,
+    "important": false,
+    "topic": "DBMS advantages",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "Control of data redundancy and improved integrity are listed as DBMS advantages.",
+    "hint": "Think about the benefits of controlled storage.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The lecture lists both as advantages."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The lecture lists both as advantages."
+      }
+    ]
+  },
+  {
+    "id": "c7-s51-1",
+    "chapter": 7,
+    "slide": 51,
+    "page": 501,
+    "important": false,
+    "topic": "DBMS trade-offs",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which potential disadvantages of a DBMS are listed?",
+    "hint": "Look for costs of moving to and maintaining a centralized system.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Complexity",
+        "feedback": "The slide lists the complexity of adopting a DBMS."
+      },
+      {
+        "id": "b",
+        "text": "Additional hardware costs",
+        "feedback": "Extra hardware can add costs."
+      },
+      {
+        "id": "c",
+        "text": "Greater impact of a failure",
+        "feedback": "A centralized failure can affect more users or operations."
+      },
+      {
+        "id": "d",
+        "text": "No need for storage or memory",
+        "feedback": "The list describes disk and memory use as a cost."
+      }
+    ]
+  },
+  {
+    "id": "c7-s52-1",
+    "chapter": 7,
+    "slide": 52,
+    "page": 502,
+    "important": true,
+    "topic": "Microsoft Access",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "What is Microsoft Access used to create and manage in the lecture?",
+    "hint": "The application is introduced as a database tool.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Databases",
+        "feedback": "The slide introduces Access for creating and managing a database."
+      },
+      {
+        "id": "b",
+        "text": "Device drivers",
+        "feedback": "Drivers are system software for controlling hardware."
+      },
+      {
+        "id": "c",
+        "text": "Slide decks",
+        "feedback": "Presentations are a different application category."
+      },
+      {
+        "id": "d",
+        "text": "Web browser extensions",
+        "feedback": "Extensions supplement a browser’s capabilities."
+      }
+    ]
+  },
+  {
+    "id": "c7-s53-1",
+    "chapter": 7,
+    "slide": 53,
+    "page": 503,
+    "important": true,
+    "topic": "Access field definitions",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "In the Access introduction, one field can have several data types at the same time.",
+    "hint": "Distinguish the number of fields from the type assigned to one field.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide states that each field has one data type."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide states that each field has one data type."
+      }
+    ]
+  },
+  {
+    "id": "c7-s54-1",
+    "chapter": 7,
+    "slide": 54,
+    "page": 504,
+    "important": true,
+    "topic": "Creating databases",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does the lecture say to select when starting a new empty Access database?",
+    "hint": "Choose the option used when beginning from scratch.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Blank desktop database",
+        "feedback": "This is the option shown in the creation steps."
+      },
+      {
+        "id": "b",
+        "text": "Query Design",
+        "feedback": "This designs a query within an already-open database."
+      },
+      {
+        "id": "c",
+        "text": "Print Preview",
+        "feedback": "This previews report output."
+      },
+      {
+        "id": "d",
+        "text": "Layout View",
+        "feedback": "This is a view for working on objects such as forms and reports."
+      }
+    ]
+  },
+  {
+    "id": "c7-s56-1",
+    "chapter": 7,
+    "slide": 56,
+    "page": 506,
+    "important": true,
+    "topic": "Access table views",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each table view to the task the slide assigns it.",
+    "hint": "Separate changing the table structure from working with its data.",
+    "pairs": [
+      {
+        "left": "Design View",
+        "right": "Set data types and the primary key",
+        "feedback": "Design View modifies the structure of the table."
+      },
+      {
+        "left": "Datasheet View",
+        "right": "Enter and view record data",
+        "feedback": "Datasheet View displays records for data entry and review."
+      }
+    ]
+  },
+  {
+    "id": "c7-s57-1",
+    "chapter": 7,
+    "slide": 57,
+    "page": 507,
+    "important": true,
+    "topic": "Access navigation",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The slide says to use the Home tab’s View arrow to switch between table Design and Datasheet views.",
+    "hint": "Recall the control used to switch the current presentation.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The Home tab contains the View arrow used in the example."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The Home tab contains the View arrow used in the example."
+      }
+    ]
+  },
+  {
+    "id": "c7-s58-1",
+    "chapter": 7,
+    "slide": 58,
+    "page": 508,
+    "important": true,
+    "topic": "Table design",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide recommends moving several unrelated topics into one table to reduce duplication.",
+    "hint": "Ask what a separate table for each topic accomplishes.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide favors separate tables by topic so data is stored once."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide favors separate tables by topic so data is stored once."
+      }
+    ]
+  },
+  {
+    "id": "c7-s59-1",
+    "chapter": 7,
+    "slide": 59,
+    "page": 509,
+    "important": true,
+    "topic": "Tables in Access",
+    "difficulty": "easy",
+    "type": "matching",
+    "prompt": "Match the Access table structure in the diagram to its name.",
+    "hint": "Determine the direction of each group of cells.",
+    "pairs": [
+      {
+        "left": "Column",
+        "right": "Field",
+        "feedback": "A column holds the same category of data across records."
+      },
+      {
+        "left": "Row",
+        "right": "Record",
+        "feedback": "A row holds related fields for a single entry."
+      }
+    ]
+  },
+  {
+    "id": "c7-s60-1",
+    "chapter": 7,
+    "slide": 60,
+    "page": 510,
+    "important": true,
+    "topic": "Access table design",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What needs to be selected for each field as it is entered in Table Design?",
+    "hint": "Each field needs a definition that tells Access what it can hold.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Its data type",
+        "feedback": "The steps say to enter field names and choose an appropriate type for each."
+      },
+      {
+        "id": "b",
+        "text": "The report’s print orientation",
+        "feedback": "Report layout is independent of table creation."
+      },
+      {
+        "id": "c",
+        "text": "A duplicate primary key",
+        "feedback": "Table creation does not assign duplicate keys to fields."
+      },
+      {
+        "id": "d",
+        "text": "A different navigation tab for every field",
+        "feedback": "The field rows use the same design view."
+      }
+    ]
+  },
+  {
+    "id": "c7-s62-1",
+    "chapter": 7,
+    "slide": 62,
+    "page": 512,
+    "important": true,
+    "topic": "Primary key constraints",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which constraints apply to a primary key in the slide’s Access example?",
+    "hint": "Think of what would prevent missing or ambiguous identifiers.",
+    "correct": [
+      "a",
+      "b"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "It must be unique.",
+        "feedback": "Duplicate key values cannot distinguish distinct records."
+      },
+      {
+        "id": "b",
+        "text": "It must not contain Null.",
+        "feedback": "A missing primary key value cannot identify a record."
+      },
+      {
+        "id": "c",
+        "text": "It must consist of just one column.",
+        "feedback": "The lecture allows a key of one or more fields."
+      },
+      {
+        "id": "d",
+        "text": "It must use the Text data type.",
+        "feedback": "The lecture does not limit primary keys to that data type."
+      }
+    ]
+  },
+  {
+    "id": "c7-s63-1",
+    "chapter": 7,
+    "slide": 63,
+    "page": 513,
+    "important": true,
+    "topic": "Access primary-key steps",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "After positioning the cursor in the intended field in Design View, which toolbar control does the slide use?",
+    "hint": "The control marks the field as the table’s identifier.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Primary Key",
+        "feedback": "The slide shows pressing the Primary Key button before saving the table."
+      },
+      {
+        "id": "b",
+        "text": "Sort Ascending",
+        "feedback": "This changes record order without setting a key."
+      },
+      {
+        "id": "c",
+        "text": "Report",
+        "feedback": "This creates a different database object."
+      },
+      {
+        "id": "d",
+        "text": "View",
+        "feedback": "This switches the display mode rather than setting a key."
+      }
+    ]
+  },
+  {
+    "id": "c7-s64-1",
+    "chapter": 7,
+    "slide": 64,
+    "page": 514,
+    "important": true,
+    "topic": "Access data entry",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The slide uses Tab to move to the next cell while entering a record in Datasheet View.",
+    "hint": "Consider how to progress across one row.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The course recommends Tab to advance through the record’s cells."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The course recommends Tab to advance through the record’s cells."
+      }
+    ]
+  },
+  {
+    "id": "c7-s65-1",
+    "chapter": 7,
+    "slide": 65,
+    "page": 515,
+    "important": true,
+    "topic": "Sorting records",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does the lecture instruct you to do before clicking Sort Ascending or Sort Descending?",
+    "hint": "Identify the field that should determine the order.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Place the cursor in a record cell of the field to sort by.",
+        "feedback": "Access sorts using the selected field in the example."
+      },
+      {
+        "id": "b",
+        "text": "Select the entire database file in Finder.",
+        "feedback": "Sorting takes place in an open table."
+      },
+      {
+        "id": "c",
+        "text": "Set every text field as a primary key.",
+        "feedback": "Sorting and defining an identifier are different operations."
+      },
+      {
+        "id": "d",
+        "text": "Open the table in Print Preview.",
+        "feedback": "The slide uses Sort & Filter on the Home tab."
+      }
+    ]
+  },
+  {
+    "id": "c7-s66-1",
+    "chapter": 7,
+    "slide": 66,
+    "page": 516,
+    "important": true,
+    "topic": "Form purpose",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Forms can enter, edit and display table data in a structured layout.",
+    "hint": "The form provides an interface to a table.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The lecture identifies forms as a primary interface for those tasks."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The lecture identifies forms as a primary interface for those tasks."
+      }
+    ]
+  },
+  {
+    "id": "c7-s67-1",
+    "chapter": 7,
+    "slide": 67,
+    "page": 517,
+    "important": true,
+    "topic": "Access form controls",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What links elements of a form to specific table fields in the lecture?",
+    "hint": "Think of the text boxes or similar objects a designer places on a form.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Controls",
+        "feedback": "The slide describes controls as the special object types linked to fields."
+      },
+      {
+        "id": "b",
+        "text": "Catalogs",
+        "feedback": "Catalogs collect SQL schemas."
+      },
+      {
+        "id": "c",
+        "text": "Foreign keys",
+        "feedback": "A foreign key connects table records, not a form element to its displayed field."
+      },
+      {
+        "id": "d",
+        "text": "Reports",
+        "feedback": "Reports are a separate kind of formatted output."
+      }
+    ]
+  },
+  {
+    "id": "c7-s68-1",
+    "chapter": 7,
+    "slide": 68,
+    "page": 518,
+    "important": true,
+    "topic": "Access form views",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each form view with the main task emphasized in the lecture.",
+    "hint": "Differentiate use, detailed structure, and visual editing with real data.",
+    "pairs": [
+      {
+        "left": "Form View",
+        "right": "View, add or edit records",
+        "feedback": "Form View is used to interact with records."
+      },
+      {
+        "left": "Design View",
+        "right": "Inspect the header, detail and footer structure",
+        "feedback": "Design View exposes detailed sections."
+      },
+      {
+        "left": "Layout View",
+        "right": "Adjust controls while real data is displayed",
+        "feedback": "Layout View combines a visual layout with current records."
+      }
+    ]
+  },
+  {
+    "id": "c7-s69-1",
+    "chapter": 7,
+    "slide": 69,
+    "page": 519,
+    "important": true,
+    "topic": "Creating an Access form",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The Create tab’s Form command opens the new form in Layout View in the lecture example.",
+    "hint": "Recall the view the slide names at the end of the sequence.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide says the generated form opens in Layout View."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide says the generated form opens in Layout View."
+      }
+    ]
+  },
+  {
+    "id": "c7-s70-1",
+    "chapter": 7,
+    "slide": 70,
+    "page": 520,
+    "important": true,
+    "topic": "Access reports",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The lecture describes a report as an effective way to present data in printed form.",
+    "hint": "Think about the intended output of a report.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The report definition emphasizes control of printed size and appearance."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The report definition emphasizes control of printed size and appearance."
+      }
+    ]
+  },
+  {
+    "id": "c7-s71-1",
+    "chapter": 7,
+    "slide": 71,
+    "page": 521,
+    "important": true,
+    "topic": "Report output",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which parts can be used to summarize data in a report according to the lecture?",
+    "hint": "Look for elements used in formatted summaries.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Calculations",
+        "feedback": "Reports can calculate summarized information."
+      },
+      {
+        "id": "b",
+        "text": "Totals",
+        "feedback": "Totals are listed as report summary elements."
+      },
+      {
+        "id": "c",
+        "text": "Record lists",
+        "feedback": "Reports can display lists of records."
+      },
+      {
+        "id": "d",
+        "text": "New hardware drivers",
+        "feedback": "Drivers do not summarize database records."
+      }
+    ]
+  },
+  {
+    "id": "c7-s72-1",
+    "chapter": 7,
+    "slide": 72,
+    "page": 522,
+    "important": true,
+    "topic": "Creating Access reports",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What must be open to start creating the report in the example?",
+    "hint": "Access needs a source for the report’s rows.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The table or query the report will use",
+        "feedback": "The lecture starts by opening the underlying table or query."
+      },
+      {
+        "id": "b",
+        "text": "The registry editor",
+        "feedback": "Registry settings are unrelated to the source rows."
+      },
+      {
+        "id": "c",
+        "text": "A blank slide deck",
+        "feedback": "Access generates the report from a database object."
+      },
+      {
+        "id": "d",
+        "text": "The downloaded print driver file",
+        "feedback": "Printing may use a driver later, but it is not a data source."
+      }
+    ]
+  },
+  {
+    "id": "c7-s73-1",
+    "chapter": 7,
+    "slide": 73,
+    "page": 523,
+    "important": true,
+    "topic": "Access report views",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each report view to the task named in the slide.",
+    "hint": "Separate checking the printed page, viewing data, visual editing and structural editing.",
+    "pairs": [
+      {
+        "left": "Print Preview",
+        "right": "See how the report looks on paper",
+        "feedback": "Print Preview simulates printed output."
+      },
+      {
+        "left": "Report View",
+        "right": "View the data outside Print Preview",
+        "feedback": "This view displays the report data."
+      },
+      {
+        "left": "Layout View",
+        "right": "Make design changes while browsing data",
+        "feedback": "This view combines editing and live data."
+      },
+      {
+        "left": "Design View",
+        "right": "Examine and change detailed report structure",
+        "feedback": "This exposes the report’s layout structure."
+      }
+    ]
+  },
+  {
+    "id": "c7-s74-1",
+    "chapter": 7,
+    "slide": 74,
+    "page": 524,
+    "important": true,
+    "topic": "Printing Access reports",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The slide uses the Print icon after switching the report to Print Preview.",
+    "hint": "Look for the action after checking the projected print layout.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The illustrated sequence is Print Preview, then Print, then confirmation."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The illustrated sequence is Print Preview, then Print, then confirmation."
+      }
+    ]
+  },
+  {
+    "id": "c7-s75-1",
+    "chapter": 7,
+    "slide": 75,
+    "page": 525,
+    "important": true,
+    "topic": "Select queries",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What is the common Access select query used for in the slide?",
+    "hint": "Think about choosing the records and their displayed attributes.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose which fields and records to display.",
+        "feedback": "This is the select query definition on the slide."
+      },
+      {
+        "id": "b",
+        "text": "Rewrite the application’s source code.",
+        "feedback": "Queries manipulate or retrieve data."
+      },
+      {
+        "id": "c",
+        "text": "Change a table’s printed font by default.",
+        "feedback": "Presentation settings belong to report design."
+      },
+      {
+        "id": "d",
+        "text": "Create a Windows device driver.",
+        "feedback": "A query operates on database data."
+      }
+    ]
+  },
+  {
+    "id": "c7-s76-1",
+    "chapter": 7,
+    "slide": 76,
+    "page": 526,
+    "important": true,
+    "topic": "Query Design",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide says that after adding the tables in Query Design, you can double-click listed field names to include them in the query.",
+    "hint": "Find the step that follows selecting and showing the source tables.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The creation steps add fields by double-clicking names in the field list."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The creation steps add fields by double-clicking names in the field list."
+      }
+    ]
+  },
+  {
+    "id": "c7-s78-1",
+    "chapter": 7,
+    "slide": 78,
+    "page": 528,
+    "important": false,
+    "topic": "SQL character domains",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match the SQL character types to how they use the length parameter.",
+    "hint": "One restricts to a fixed length and one specifies a maximum.",
+    "pairs": [
+      {
+        "left": "char(n)",
+        "right": "Fixed-length character string",
+        "feedback": "The declared size is the fixed length."
+      },
+      {
+        "left": "varchar(n)",
+        "right": "Variable length up to a maximum of n",
+        "feedback": "The length can vary within the declared limit."
+      }
+    ]
+  },
+  {
+    "id": "c7-s80-1",
+    "chapter": 7,
+    "slide": 80,
+    "page": 530,
+    "important": true,
+    "topic": "SQL environment",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each SQL environment term to what it contains or controls.",
+    "hint": "Identify the scope of an object description versus the group of descriptions and access control.",
+    "pairs": [
+      {
+        "left": "Catalog",
+        "right": "Set of schemas describing a database",
+        "feedback": "The catalog collects multiple schema definitions."
+      },
+      {
+        "left": "Schema",
+        "right": "Description of objects such as tables, views and constraints",
+        "feedback": "The schema records structure for the objects."
+      },
+      {
+        "left": "DCL",
+        "right": "Commands that control database privileges",
+        "feedback": "The slide includes privilege administration under DCL."
+      }
+    ]
+  },
+  {
+    "id": "c7-s89-1",
+    "chapter": 7,
+    "slide": 89,
+    "page": 539,
+    "important": false,
+    "topic": "SQL result duplicates",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which keyword does the slide place after SELECT to remove duplicate results?",
+    "hint": "Look for the word asking for distinct output values.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "DISTINCT",
+        "feedback": "SELECT DISTINCT removes duplicate result rows."
+      },
+      {
+        "id": "b",
+        "text": "WHERE",
+        "feedback": "WHERE filters rows according to a condition."
+      },
+      {
+        "id": "c",
+        "text": "FROM",
+        "feedback": "FROM names the relations used in the query."
+      },
+      {
+        "id": "d",
+        "text": "ASC",
+        "feedback": "ASC requests ascending order."
+      }
+    ]
+  },
+  {
+    "id": "c7-s90-1",
+    "chapter": 7,
+    "slide": 90,
+    "page": 540,
+    "important": false,
+    "topic": "SQL conditions",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The WHERE clause specifies conditions that query results must satisfy.",
+    "hint": "Distinguish filtering rows from naming output columns.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. WHERE expresses the selection predicate."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. WHERE expresses the selection predicate."
+      }
+    ]
+  },
+  {
+    "id": "c7-s94-1",
+    "chapter": 7,
+    "slide": 94,
+    "page": 544,
+    "important": false,
+    "topic": "SQL aliases",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which clause gives an attribute or relation a new name in a query?",
+    "hint": "The example writes the old name, a short keyword, and the new name.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "AS",
+        "feedback": "The lecture illustrates the alias as old-name AS new-name."
+      },
+      {
+        "id": "b",
+        "text": "FROM",
+        "feedback": "FROM introduces source relations."
+      },
+      {
+        "id": "c",
+        "text": "WHERE",
+        "feedback": "WHERE states conditions on rows."
+      },
+      {
+        "id": "d",
+        "text": "ORDER BY",
+        "feedback": "ORDER BY controls output ordering."
+      }
+    ]
+  },
+  {
+    "id": "c7-s96-1",
+    "chapter": 7,
+    "slide": 96,
+    "page": 546,
+    "important": false,
+    "topic": "SQL null values",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "How does the slide check for an unknown or missing salary value in a WHERE clause?",
+    "hint": "Use the dedicated predicate shown for NULL.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "salary IS NULL",
+        "feedback": "IS NULL matches a missing salary value."
+      },
+      {
+        "id": "b",
+        "text": "salary = 0",
+        "feedback": "A salary of zero is a known value."
+      },
+      {
+        "id": "c",
+        "text": "salary > 0",
+        "feedback": "This matches known positive salaries."
+      },
+      {
+        "id": "d",
+        "text": "salary IS NOT NULL",
+        "feedback": "This tests the opposite condition."
+      }
+    ]
+  },
+  {
+    "id": "c7-s97-1",
+    "chapter": 7,
+    "slide": 97,
+    "page": 547,
+    "important": false,
+    "topic": "SQL aggregates",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each SQL aggregate to the result it computes.",
+    "hint": "Separate averaging, counting, totaling, and locating an extreme.",
+    "pairs": [
+      {
+        "left": "AVG",
+        "right": "Arithmetic average",
+        "feedback": "AVG computes the mean."
+      },
+      {
+        "left": "COUNT",
+        "right": "Number of values",
+        "feedback": "COUNT tallies values or rows according to its argument."
+      },
+      {
+        "left": "SUM",
+        "right": "Total of values",
+        "feedback": "SUM adds the values."
+      },
+      {
+        "left": "MAX",
+        "right": "Largest value",
+        "feedback": "MAX selects the maximum."
+      }
+    ]
+  },
+  {
+    "id": "c7-s99-1",
+    "chapter": 7,
+    "slide": 99,
+    "page": 549,
+    "important": false,
+    "topic": "Grouping in SQL",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What does GROUP BY dept_name accomplish in the average-salary example?",
+    "hint": "Focus on the number of separate averages obtained.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Produce one average for each department.",
+        "feedback": "Grouping by department partitions the rows before computing AVG."
+      },
+      {
+        "id": "b",
+        "text": "Produce one overall average before department grouping.",
+        "feedback": "The query computes AVG within each named group."
+      },
+      {
+        "id": "c",
+        "text": "Sort every instructor by salary.",
+        "feedback": "Sorting would require ORDER BY and does not define groups."
+      },
+      {
+        "id": "d",
+        "text": "Delete departments with repeated salaries.",
+        "feedback": "The query returns grouped results and does not modify data."
+      }
+    ]
+  },
+  {
+    "id": "c7-s113-1",
+    "chapter": 7,
+    "slide": 113,
+    "page": 563,
+    "important": false,
+    "topic": "NoSQL categories",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each NoSQL family to the structure described in the lecture.",
+    "hint": "Compare documents, simple key-value associations and networks of connections.",
+    "pairs": [
+      {
+        "left": "Document database",
+        "right": "A key paired with a complex document",
+        "feedback": "Documents group related data together under a key."
+      },
+      {
+        "left": "Key-value store",
+        "right": "An item stored as a key with its value",
+        "feedback": "This is the simple association described on the slide."
+      },
+      {
+        "left": "Graph database",
+        "right": "Connected information such as social relationships",
+        "feedback": "Graph databases represent connections between pieces of data."
+      }
+    ]
+  },
+  {
+    "id": "c7-s114-1",
+    "chapter": 7,
+    "slide": 114,
+    "page": 564,
+    "important": false,
+    "topic": "Database scalability",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Scaling out in the lecture means adding more machines to the cluster.",
+    "hint": "Distinguish adding nodes from enlarging one computer.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide calls this horizontal scaling or scaling out."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide calls this horizontal scaling or scaling out."
+      }
+    ]
+  },
+  {
+    "id": "c7-s55-1",
+    "chapter": 7,
+    "slide": 55,
+    "page": 505,
+    "important": true,
+    "topic": "Default Access table view",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The creation screenshot states that the new blank database opens with a table in Datasheet View.",
+    "hint": "Read the line below the picture of the creation dialog.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The screenshot caption says Access opens a new table in Datasheet View."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The screenshot caption says Access opens a new table in Datasheet View."
+      }
+    ]
+  },
+  {
+    "id": "c7-s61-1",
+    "chapter": 7,
+    "slide": 61,
+    "page": 511,
+    "important": true,
+    "topic": "Table design columns",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which headings appear in the grid of the Access Table Design screenshot?",
+    "hint": "Think of the design metadata rather than the rows of finished records.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Field Name",
+        "feedback": "Each field’s identifier is entered in this column."
+      },
+      {
+        "id": "b",
+        "text": "Data Type",
+        "feedback": "This column sets the kind of data the field holds."
+      },
+      {
+        "id": "c",
+        "text": "Description",
+        "feedback": "The design grid includes a field description column."
+      },
+      {
+        "id": "d",
+        "text": "Report Header",
+        "feedback": "That identifies a report section, not a table design column."
+      }
+    ]
+  },
+  {
+    "id": "c7-s6-1",
+    "chapter": 7,
+    "slide": 6,
+    "page": 456,
+    "important": false,
+    "topic": "Database versus spreadsheet",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which limitation does the lecture’s comparison identify when spreadsheets are used to store database-style information?",
+    "hint": "Focus on data control rather than how the grid looks.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A spreadsheet does not enforce data integrity in the way discussed for databases.",
+        "feedback": "The slide lists lack of data integrity enforcement as a drawback."
+      },
+      {
+        "id": "b",
+        "text": "Data are guaranteed unique regardless of input.",
+        "feedback": "A spreadsheet alone does not impose a primary key constraint."
+      },
+      {
+        "id": "c",
+        "text": "A grid cannot hold any numbers.",
+        "feedback": "Spreadsheets can hold numeric values."
+      },
+      {
+        "id": "d",
+        "text": "Files can never be saved.",
+        "feedback": "A spreadsheet can be stored as a file."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s11-1",
+    "chapter": 7,
+    "slide": 11,
+    "page": 461,
+    "important": false,
+    "topic": "Database applications",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which activities appear as real-world database applications?",
+    "hint": "Look for services that routinely retrieve stored records.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Booking a holiday",
+        "feedback": "The slide includes travel booking."
+      },
+      {
+        "id": "b",
+        "text": "Using a local library",
+        "feedback": "The lecture lists library use."
+      },
+      {
+        "id": "c",
+        "text": "Making a purchase with a credit card",
+        "feedback": "Credit-card purchases are an example."
+      },
+      {
+        "id": "d",
+        "text": "Adjusting a laptop’s screen brightness",
+        "feedback": "That is a system setting action."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c7-s14-2",
+    "chapter": 7,
+    "slide": 14,
+    "page": 464,
+    "important": true,
+    "topic": "Text fields",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture says that digits stored as text are automatically available for arithmetic in the same way as a numeric field.",
+    "hint": "Think about how the database interprets the stored characters.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. The text field may contain digits but the slide distinguishes it from fields used in calculations."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. The text field may contain digits but the slide distinguishes it from fields used in calculations."
+      }
+    ]
+  },
+  {
+    "id": "c7-s15-2",
+    "chapter": 7,
+    "slide": 15,
+    "page": 465,
+    "important": true,
+    "topic": "Computed data",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Where does the course show doing a calculation when the result should be derived from Access data?",
+    "hint": "Use the place where the slide says Access performs calculations.",
+    "options": [
+      {
+        "id": "a",
+        "text": "In a query",
+        "feedback": "The lecture places this calculation in a query."
+      },
+      {
+        "id": "b",
+        "text": "In a hyperlink field",
+        "feedback": "A hyperlink stores a link."
+      },
+      {
+        "id": "c",
+        "text": "In the database file name",
+        "feedback": "The name identifies the database file."
+      },
+      {
+        "id": "d",
+        "text": "In Print Preview itself",
+        "feedback": "Preview changes the display of output, not the calculation."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s16-2",
+    "chapter": 7,
+    "slide": 16,
+    "page": 466,
+    "important": true,
+    "topic": "Date versus text",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "A due date is one of the examples the slides give for the Date field type.",
+    "hint": "Consider when database data represent a calendar value.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The course lists birthdays and due dates under Date fields."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The course lists birthdays and due dates under Date fields."
+      }
+    ]
+  },
+  {
+    "id": "c7-s18-2",
+    "chapter": 7,
+    "slide": 18,
+    "page": 468,
+    "important": true,
+    "topic": "Records and entities",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "All values in one database record typically refer to the same entity instance.",
+    "hint": "Think about one student rather than many students in one row.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The record definition groups related fields for one entity."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The record definition groups related fields for one entity."
+      }
+    ]
+  },
+  {
+    "id": "c7-s20-2",
+    "chapter": 7,
+    "slide": 20,
+    "page": 470,
+    "important": true,
+    "topic": "Uniqueness constraints",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Two students have the same name but different student numbers. Which field best meets the chapter’s primary key rule in that example?",
+    "hint": "Find a stored field whose values uniquely distinguish the students.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Student number",
+        "feedback": "The proposed identifiers differ for the two students."
+      },
+      {
+        "id": "b",
+        "text": "Student name",
+        "feedback": "The example explicitly gives them the same name."
+      },
+      {
+        "id": "c",
+        "text": "A shared class name",
+        "feedback": "Different students can be in the same class."
+      },
+      {
+        "id": "d",
+        "text": "A repeated status value",
+        "feedback": "A repeating value cannot uniquely identify each row."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s22-1",
+    "chapter": 7,
+    "slide": 22,
+    "page": 472,
+    "important": false,
+    "topic": "Database management systems",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which component directly interacts with users, applications and the database itself in the lecture’s definition?",
+    "hint": "Separate the stored collection from the software operating on it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "DBMS",
+        "feedback": "Database management software mediates access and analysis."
+      },
+      {
+        "id": "b",
+        "text": "A data field",
+        "feedback": "A field is one category of data."
+      },
+      {
+        "id": "c",
+        "text": "A primary key",
+        "feedback": "The key identifies a record but is not management software."
+      },
+      {
+        "id": "d",
+        "text": "A printed report",
+        "feedback": "A report is output derived from stored data."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s23-1",
+    "chapter": 7,
+    "slide": 23,
+    "page": 473,
+    "important": false,
+    "topic": "DBMS examples",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which products are identified as database management systems?",
+    "hint": "Select the products from the list of DBMS examples.",
+    "options": [
+      {
+        "id": "a",
+        "text": "MySQL",
+        "feedback": "The slide lists MySQL."
+      },
+      {
+        "id": "b",
+        "text": "Microsoft SQL Server",
+        "feedback": "The slide lists SQL Server."
+      },
+      {
+        "id": "c",
+        "text": "Oracle",
+        "feedback": "Oracle is in the examples."
+      },
+      {
+        "id": "d",
+        "text": "Windows File Explorer",
+        "feedback": "It is a file management interface."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c7-s24-1",
+    "chapter": 7,
+    "slide": 24,
+    "page": 474,
+    "important": false,
+    "topic": "Database environment",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The DBMS environment diagram separates application programs from the underlying data and metadata.",
+    "hint": "Look at the position of the DBMS between the two sides of the figure.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The diagram places applications above the DBMS and data and metadata on the database side."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The diagram places applications above the DBMS and data and metadata on the database side."
+      }
+    ]
+  },
+  {
+    "id": "c7-s28-1",
+    "chapter": 7,
+    "slide": 28,
+    "page": 478,
+    "important": false,
+    "topic": "Data models",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which items does the logical design slide list as parts of a data model?",
+    "hint": "Think of the organization, supported actions, and validity rules.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Data structure",
+        "feedback": "This describes how data are represented and organized."
+      },
+      {
+        "id": "b",
+        "text": "Operations",
+        "feedback": "Operations determine how data can be used."
+      },
+      {
+        "id": "c",
+        "text": "Integrity rules",
+        "feedback": "These express valid data conditions."
+      },
+      {
+        "id": "d",
+        "text": "Printed page margins",
+        "feedback": "Margins are a report layout detail."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c7-s30-1",
+    "chapter": 7,
+    "slide": 30,
+    "page": 480,
+    "important": false,
+    "topic": "Network database model",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture’s network model can include multiple parent and child records.",
+    "hint": "Recall how this record arrangement differs from a simple single-parent hierarchy.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The network model slide explicitly gives multiple parents and children."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The network model slide explicitly gives multiple parents and children."
+      }
+    ]
+  },
+  {
+    "id": "c7-s32-1",
+    "chapter": 7,
+    "slide": 32,
+    "page": 482,
+    "important": false,
+    "topic": "Relational terms",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match the formal relational term to its role.",
+    "hint": "Compare the table object, one record and the values a field can hold.",
+    "pairs": [
+      {
+        "left": "Relation",
+        "right": "Two-dimensional table",
+        "feedback": "Rows and columns make up a relation."
+      },
+      {
+        "left": "Tuple",
+        "right": "Single row",
+        "feedback": "The lecture uses tuple for a record."
+      },
+      {
+        "left": "Domain",
+        "right": "Allowed values for an attribute",
+        "feedback": "A domain defines which values can be stored for an attribute."
+      }
+    ]
+  },
+  {
+    "id": "c7-s33-2",
+    "chapter": 7,
+    "slide": 33,
+    "page": 483,
+    "important": false,
+    "topic": "Integrity rules",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The course calls conditions that records in a relation must satisfy integrity constraints.",
+    "hint": "Think about rules that go beyond just storing field names.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The relational-model slide gives integrity constraints as the name for these conditions."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The relational-model slide gives integrity constraints as the name for these conditions."
+      }
+    ]
+  },
+  {
+    "id": "c7-s34-1",
+    "chapter": 7,
+    "slide": 34,
+    "page": 484,
+    "important": false,
+    "topic": "Supplier relation",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which field is identified as the key in the lecture’s supplier table illustration?",
+    "hint": "Look for the identifying field rather than a descriptive field.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Supplier_Number",
+        "feedback": "The slide explicitly identifies Supplier_Number as the key."
+      },
+      {
+        "id": "b",
+        "text": "Table name",
+        "feedback": "This identifies the relation, not an individual supplier."
+      },
+      {
+        "id": "c",
+        "text": "Supplier category",
+        "feedback": "A category could include multiple suppliers."
+      },
+      {
+        "id": "d",
+        "text": "Report name",
+        "feedback": "A report name is unrelated to the relation’s primary key."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s35-2",
+    "chapter": 7,
+    "slide": 35,
+    "page": 485,
+    "important": true,
+    "topic": "Compound foreign keys",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "A foreign key can consist of a group of columns if it refers to the corresponding key in a related table.",
+    "hint": "Look for whether the lecture limits a reference to one column.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The definition allows a column or group of columns."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The definition allows a column or group of columns."
+      }
+    ]
+  },
+  {
+    "id": "c7-s36-1",
+    "chapter": 7,
+    "slide": 36,
+    "page": 486,
+    "important": false,
+    "topic": "Student schema",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which properties appear in the example Students schema line?",
+    "hint": "Use the names listed inside the schema declaration.",
+    "options": [
+      {
+        "id": "a",
+        "text": "sid",
+        "feedback": "The unique student identifier is named sid."
+      },
+      {
+        "id": "b",
+        "text": "gpa",
+        "feedback": "The schema includes the grade-point average."
+      },
+      {
+        "id": "c",
+        "text": "login",
+        "feedback": "This appears between name and dob."
+      },
+      {
+        "id": "d",
+        "text": "salary",
+        "feedback": "Salary is not a Students attribute in the example."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c7-s37-2",
+    "chapter": 7,
+    "slide": 37,
+    "page": 487,
+    "important": true,
+    "topic": "Relationship application",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Each student can enroll in several courses and each course can contain several students. Which relationship from the slide describes the two entities?",
+    "hint": "Check both directions before selecting the relationship.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Many-to-many",
+        "feedback": "There can be several matches on each side."
+      },
+      {
+        "id": "b",
+        "text": "One-to-one",
+        "feedback": "It restricts each side to one match."
+      },
+      {
+        "id": "c",
+        "text": "One-to-many",
+        "feedback": "Only the second side can have multiple matches in this direction."
+      },
+      {
+        "id": "d",
+        "text": "Many-to-one",
+        "feedback": "Only the first side can have multiple matches in this direction."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s38-2",
+    "chapter": 7,
+    "slide": 38,
+    "page": 488,
+    "important": true,
+    "topic": "One-to-one table output",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The combined output in the population illustration shows both population figures for a location on one row.",
+    "hint": "Consider what the two source population columns become after linking.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. Each output row includes the 1990 and 1997 population for the matching location."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. Each output row includes the 1990 and 1997 population for the matching location."
+      }
+    ]
+  },
+  {
+    "id": "c7-s39-2",
+    "chapter": 7,
+    "slide": 39,
+    "page": 489,
+    "important": true,
+    "topic": "One-to-many join output",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Why does the advisor name Shorter appear more than once in the combined result on the slide?",
+    "hint": "Compare the single advisor list with the associated student list.",
+    "options": [
+      {
+        "id": "a",
+        "text": "More than one student is related to that advisor.",
+        "feedback": "The same adviser’s detail participates in several output rows."
+      },
+      {
+        "id": "b",
+        "text": "The advisor’s source table needs three separate primary keys for that person.",
+        "feedback": "A single key can participate in multiple relationships."
+      },
+      {
+        "id": "c",
+        "text": "The result is necessarily a Cartesian product with no condition.",
+        "feedback": "Here matching is based on advisor name."
+      },
+      {
+        "id": "d",
+        "text": "Access automatically removes duplicate advisor names before display.",
+        "feedback": "The visible joined result has repeated names."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s40-2",
+    "chapter": 7,
+    "slide": 40,
+    "page": 490,
+    "important": true,
+    "topic": "Many-to-one table output",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "Looking from the Site table toward vegetation types, more than one site can reuse the same type code.",
+    "hint": "Use the direction from site records to the vegetation-type lookup.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The diagram shows multiple site rows joining to one vegetation-type record."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The diagram shows multiple site rows joining to one vegetation-type record."
+      }
+    ]
+  },
+  {
+    "id": "c7-s41-1",
+    "chapter": 7,
+    "slide": 41,
+    "page": 491,
+    "important": false,
+    "topic": "Relational algebra",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which names appear among the operations used to pick or combine table data?",
+    "hint": "Consult the operation list in the relational model slide.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Join",
+        "feedback": "Join is in the list of retrieval operations."
+      },
+      {
+        "id": "b",
+        "text": "Union",
+        "feedback": "The lecture includes union."
+      },
+      {
+        "id": "c",
+        "text": "Difference",
+        "feedback": "The lecture lists difference."
+      },
+      {
+        "id": "d",
+        "text": "Firmware update",
+        "feedback": "This is system maintenance, not a relational operation."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c7-s42-2",
+    "chapter": 7,
+    "slide": 42,
+    "page": 492,
+    "important": false,
+    "topic": "Database views and schemas",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each abstraction level to its focus.",
+    "hint": "Separate the database model, storage representation and user-specific perspective.",
+    "pairs": [
+      {
+        "left": "Conceptual schema",
+        "right": "Data described through a data model",
+        "feedback": "The lecture gives the relational model as an example."
+      },
+      {
+        "left": "Physical schema",
+        "right": "How data are stored",
+        "feedback": "The physical level deals with actual storage structures."
+      },
+      {
+        "left": "External schema",
+        "right": "View presented to a user",
+        "feedback": "Each external view can expose a particular part or form of the data."
+      }
+    ]
+  },
+  {
+    "id": "c7-s43-1",
+    "chapter": 7,
+    "slide": 43,
+    "page": 493,
+    "important": false,
+    "topic": "Database views",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The lecture says rows of a view are usually computed as needed rather than stored physically as a separate table.",
+    "hint": "Distinguish the conceptual relation from its storage.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide explicitly describes this normal behavior for views."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide explicitly describes this normal behavior for views."
+      }
+    ]
+  },
+  {
+    "id": "c7-s44-1",
+    "chapter": 7,
+    "slide": 44,
+    "page": 494,
+    "important": false,
+    "topic": "DBMS operations",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which activities appear in the lecture’s four main DBMS operations?",
+    "hint": "Follow data from entry to use and output.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Creating databases and entering data",
+        "feedback": "The lecture lists creation and entry together."
+      },
+      {
+        "id": "b",
+        "text": "Viewing and sorting data",
+        "feedback": "Viewing and sorting are named as another operation."
+      },
+      {
+        "id": "c",
+        "text": "Extracting data",
+        "feedback": "The operations list includes extraction."
+      },
+      {
+        "id": "d",
+        "text": "Installing a graphics device driver",
+        "feedback": "This is separate from database management."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c7-s47-2",
+    "chapter": 7,
+    "slide": 47,
+    "page": 497,
+    "important": true,
+    "topic": "Database definition",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The SQL DDL description includes specification of indexes and physical storage information.",
+    "hint": "Distinguish a structure specification from a query against records.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide includes indices and on-disk storage in its extended DDL scope."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide includes indices and on-disk storage in its extended DDL scope."
+      }
+    ]
+  },
+  {
+    "id": "c7-s48-2",
+    "chapter": 7,
+    "slide": 48,
+    "page": 498,
+    "important": true,
+    "topic": "Host-language database code",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "In the course’s DML definition, what is the host language?",
+    "hint": "The host is wider in scope than the embedded data commands.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A general-purpose programming language containing the embedded DML.",
+        "feedback": "The slide distinguishes embedding DML from the surrounding program."
+      },
+      {
+        "id": "b",
+        "text": "The data type of the primary-key field.",
+        "feedback": "A field type cannot host program statements."
+      },
+      {
+        "id": "c",
+        "text": "The table layout in Design View.",
+        "feedback": "Design View shows field definitions but is not a host language."
+      },
+      {
+        "id": "d",
+        "text": "A field’s default value.",
+        "feedback": "Defaults govern data entry rather than embedding commands."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s50-1",
+    "chapter": 7,
+    "slide": 50,
+    "page": 500,
+    "important": false,
+    "topic": "Data independence",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The advantages slide connects data independence to easier maintenance.",
+    "hint": "Consider how separating storage details from use can affect changes.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. Improved maintenance through data independence is in the course list."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. Improved maintenance through data independence is in the course list."
+      }
+    ]
+  },
+  {
+    "id": "c7-s53-2",
+    "chapter": 7,
+    "slide": 53,
+    "page": 503,
+    "important": true,
+    "topic": "Access database files",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The chapter distinguishes the file containing the database from individual tables inside it.",
+    "hint": "Compare the outer stored file with the objects it contains.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The database file encompasses the database; a table is one collection in it."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The database file encompasses the database; a table is one collection in it."
+      }
+    ]
+  },
+  {
+    "id": "c7-s54-2",
+    "chapter": 7,
+    "slide": 54,
+    "page": 504,
+    "important": true,
+    "topic": "Creating Access files",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which control in the blank database workflow changes where the new Access file will be saved?",
+    "hint": "The setting is separate from the file name field.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The folder icon",
+        "feedback": "The slide uses a folder icon to pick a storage location."
+      },
+      {
+        "id": "b",
+        "text": "Sort Ascending",
+        "feedback": "That orders records in an open object."
+      },
+      {
+        "id": "c",
+        "text": "Form View",
+        "feedback": "That is for viewing or editing form data."
+      },
+      {
+        "id": "d",
+        "text": "Primary Key",
+        "feedback": "That sets an identifier on a specific table."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s62-2",
+    "chapter": 7,
+    "slide": 62,
+    "page": 512,
+    "important": true,
+    "topic": "Compound primary keys",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "If two fields together make the primary key, what must be unique across records?",
+    "hint": "Consider the identifier as a combination.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The combined key values",
+        "feedback": "The pair identifies each record even if one component can recur."
+      },
+      {
+        "id": "b",
+        "text": "Only the first field in every case",
+        "feedback": "A multi-field key checks the combination."
+      },
+      {
+        "id": "c",
+        "text": "The number of columns in the table",
+        "feedback": "That is a structural property, not the row identifier."
+      },
+      {
+        "id": "d",
+        "text": "The table’s name stored in each row",
+        "feedback": "It does not distinguish separate records of one table."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s64-2",
+    "chapter": 7,
+    "slide": 64,
+    "page": 514,
+    "important": true,
+    "topic": "Access data entry",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The table-entry slide says to press Enter when the row is complete.",
+    "hint": "Distinguish moving through cells from finishing the record.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide assigns Tab to the next cell and Enter to the completed row."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide assigns Tab to the next cell and Enter to the completed row."
+      }
+    ]
+  },
+  {
+    "id": "c7-s67-2",
+    "chapter": 7,
+    "slide": 67,
+    "page": 517,
+    "important": true,
+    "topic": "Form controls",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The slide says controls connected to fields can change how the data are shown as well as support data entry.",
+    "hint": "Consider the presentation and input roles of a form control.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture identifies both modifying display and entering data."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture identifies both modifying display and entering data."
+      }
+    ]
+  },
+  {
+    "id": "c7-s69-2",
+    "chapter": 7,
+    "slide": 69,
+    "page": 519,
+    "important": true,
+    "topic": "Form creation",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What should already be open before using the Create tab’s Form command in the example?",
+    "hint": "Identify the form’s data source.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The table or query the form is based on",
+        "feedback": "The slide starts with opening its data source."
+      },
+      {
+        "id": "b",
+        "text": "A report already in Print Preview",
+        "feedback": "A report is not the example’s form source."
+      },
+      {
+        "id": "c",
+        "text": "The file system’s permissions dialog",
+        "feedback": "This has no bearing on which records appear."
+      },
+      {
+        "id": "d",
+        "text": "A pre-existing slide deck",
+        "feedback": "Slides do not supply Access records."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s75-2",
+    "chapter": 7,
+    "slide": 75,
+    "page": 525,
+    "important": true,
+    "topic": "Query reuse",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The lecture says an Access query can supply the records shown in a form or report.",
+    "hint": "Think about whether a table is the only object that can be the source.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The course specifically names forms and reports as possible users of a query’s records."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The course specifically names forms and reports as possible users of a query’s records."
+      }
+    ]
+  },
+  {
+    "id": "c7-s76-2",
+    "chapter": 7,
+    "slide": 76,
+    "page": 526,
+    "important": true,
+    "topic": "Multiple-table Query Design",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "How does the lecture add more than one source table in Query Design?",
+    "hint": "Identify the repeated step before closing the table list.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Select and add each desired table.",
+        "feedback": "Repeat selection and Add for all sources."
+      },
+      {
+        "id": "b",
+        "text": "Click Report once for each source table.",
+        "feedback": "Report is a separate command."
+      },
+      {
+        "id": "c",
+        "text": "Type every record into Form View.",
+        "feedback": "The query works with existing table data."
+      },
+      {
+        "id": "d",
+        "text": "Set a different primary key for each query column.",
+        "feedback": "Adding tables does not require doing that."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s80-2",
+    "chapter": 7,
+    "slide": 80,
+    "page": 530,
+    "important": true,
+    "topic": "SQL schema contents",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which objects are included in the schema description on the SQL environment slide?",
+    "hint": "Choose database objects rather than data values or reports outside SQL.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Base tables",
+        "feedback": "The slide gives base tables as schema objects."
+      },
+      {
+        "id": "b",
+        "text": "Views",
+        "feedback": "The schema also describes views."
+      },
+      {
+        "id": "c",
+        "text": "Constraints",
+        "feedback": "The schema can describe rules governing the tables."
+      },
+      {
+        "id": "d",
+        "text": "Each printed copy of an Access report",
+        "feedback": "The slide is about definitions, not printed copies."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c7-s84-1",
+    "chapter": 7,
+    "slide": 84,
+    "page": 534,
+    "important": false,
+    "topic": "SQL table creation",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each element of the CREATE TABLE example to its meaning.",
+    "hint": "Read the shape CREATE TABLE r (A1 D1, …).",
+    "pairs": [
+      {
+        "left": "r",
+        "right": "Relation name",
+        "feedback": "This names the new table."
+      },
+      {
+        "left": "A1",
+        "right": "First attribute name",
+        "feedback": "This names a column."
+      },
+      {
+        "left": "D1",
+        "right": "Data type for the attribute",
+        "feedback": "This specifies what the field holds."
+      }
+    ]
+  },
+  {
+    "id": "c7-s85-1",
+    "chapter": 7,
+    "slide": 85,
+    "page": 535,
+    "important": false,
+    "topic": "SQL numeric precision",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "In the instructor example, what does the 2 in salary numeric(8,2) describe?",
+    "hint": "Separate total precision from fractional scale.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Digits after the decimal point",
+        "feedback": "The second parameter is the scale."
+      },
+      {
+        "id": "b",
+        "text": "Total digits in the number",
+        "feedback": "The first parameter, 8, is the precision."
+      },
+      {
+        "id": "c",
+        "text": "Number of instructor rows",
+        "feedback": "Numeric type parameters apply to each salary value."
+      },
+      {
+        "id": "d",
+        "text": "Number of primary key fields",
+        "feedback": "The salary type does not declare the key."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s86-1",
+    "chapter": 7,
+    "slide": 86,
+    "page": 536,
+    "important": false,
+    "topic": "SQL constraints",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which integrity constraints are listed for CREATE TABLE?",
+    "hint": "Choose declarations that constrain the contents of columns or links.",
+    "options": [
+      {
+        "id": "a",
+        "text": "NOT NULL",
+        "feedback": "It requires a value."
+      },
+      {
+        "id": "b",
+        "text": "PRIMARY KEY",
+        "feedback": "It defines the table’s identifying column or columns."
+      },
+      {
+        "id": "c",
+        "text": "FOREIGN KEY … REFERENCES",
+        "feedback": "It checks references to another relation."
+      },
+      {
+        "id": "d",
+        "text": "ORDER BY",
+        "feedback": "That controls ordering in query output."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c7-s88-1",
+    "chapter": 7,
+    "slide": 88,
+    "page": 538,
+    "important": false,
+    "topic": "Selecting attributes",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The SQL SELECT clause’s list of attributes corresponds to relational-algebra projection in the lecture.",
+    "hint": "Projection is about which columns the result displays.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide specifies this direct correspondence."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide specifies this direct correspondence."
+      }
+    ]
+  },
+  {
+    "id": "c7-s91-1",
+    "chapter": 7,
+    "slide": 91,
+    "page": 541,
+    "important": false,
+    "topic": "SQL Cartesian product",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "How many rows result from the unfiltered Cartesian product of a three-row table and a four-row table?",
+    "hint": "Combine each row from the first table with each row from the second.",
+    "options": [
+      {
+        "id": "a",
+        "text": "12",
+        "feedback": "There are four pairings for each of three rows."
+      },
+      {
+        "id": "b",
+        "text": "7",
+        "feedback": "Adding the row counts does not count all pairings."
+      },
+      {
+        "id": "c",
+        "text": "4",
+        "feedback": "This is one input table’s count."
+      },
+      {
+        "id": "d",
+        "text": "3",
+        "feedback": "This is the other input table’s count."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s93-1",
+    "chapter": 7,
+    "slide": 93,
+    "page": 543,
+    "important": false,
+    "topic": "SQL join conditions",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What does instructor.ID = teaches.ID do in the course’s SQL example?",
+    "hint": "Think about which row combinations remain after filtering.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keeps instructor and teaching rows with the same ID.",
+        "feedback": "The equality predicate links matching records."
+      },
+      {
+        "id": "b",
+        "text": "Keeps all instructor and course pairs, even with unrelated IDs.",
+        "feedback": "An equality condition filters these pairs out."
+      },
+      {
+        "id": "c",
+        "text": "Sorts teaching rows by course name.",
+        "feedback": "Sorting would require ORDER BY."
+      },
+      {
+        "id": "d",
+        "text": "Assigns new ID values to the teaching table.",
+        "feedback": "The SELECT query reads data rather than modifying IDs."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s95-1",
+    "chapter": 7,
+    "slide": 95,
+    "page": 545,
+    "important": false,
+    "topic": "SQL ordering",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "For the ORDER BY example, ascending is the default if neither ASC nor DESC is specified.",
+    "hint": "Consider what happens when no direction is provided.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide explicitly calls ascending the default."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide explicitly calls ascending the default."
+      }
+    ]
+  },
+  {
+    "id": "c7-s98-1",
+    "chapter": 7,
+    "slide": 98,
+    "page": 548,
+    "important": false,
+    "topic": "Counting distinct IDs",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Why does the course use COUNT(DISTINCT ID) to count instructors from teaching records?",
+    "hint": "An instructor may teach several included classes.",
+    "options": [
+      {
+        "id": "a",
+        "text": "It counts an instructor once even if the ID appears in multiple matching rows.",
+        "feedback": "DISTINCT removes repeated IDs before the count."
+      },
+      {
+        "id": "b",
+        "text": "It counts each class section even when an instructor repeats.",
+        "feedback": "That would count repeated rows, contrary to the goal."
+      },
+      {
+        "id": "c",
+        "text": "It sorts instructors by ID before displaying the count.",
+        "feedback": "No sorting is needed to count distinct IDs."
+      },
+      {
+        "id": "d",
+        "text": "It replaces missing date information.",
+        "feedback": "COUNT does not change stored dates."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s100-1",
+    "chapter": 7,
+    "slide": 100,
+    "page": 550,
+    "important": false,
+    "topic": "SQL modifications",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each operation with the modification it makes.",
+    "hint": "Identify whether the action adds rows, removes rows, or changes values.",
+    "pairs": [
+      {
+        "left": "Insertion",
+        "right": "Adds new tuples",
+        "feedback": "Use this to append new data rows."
+      },
+      {
+        "left": "Deletion",
+        "right": "Removes tuples",
+        "feedback": "Deletion takes existing rows out."
+      },
+      {
+        "left": "Update",
+        "right": "Changes values in existing tuples",
+        "feedback": "The rows remain while selected values change."
+      }
+    ]
+  },
+  {
+    "id": "c7-s101-1",
+    "chapter": 7,
+    "slide": 101,
+    "page": 551,
+    "important": false,
+    "topic": "SQL deletion conditions",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "Adding WHERE dept_name = 'Finance' to the slide’s DELETE statement limits deletion to rows matching that department.",
+    "hint": "Consider the difference between a conditional operation and a table-wide one.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide places this predicate after DELETE FROM instructor to target Finance rows."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide places this predicate after DELETE FROM instructor to target Finance rows."
+      }
+    ]
+  },
+  {
+    "id": "c7-s102-1",
+    "chapter": 7,
+    "slide": 102,
+    "page": 552,
+    "important": false,
+    "topic": "SQL insertion",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The insertion slide shows a statement that explicitly names the target columns before its values.",
+    "hint": "Look for the variant with course_id, title, department and credits.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The example includes a column list followed by VALUES."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The example includes a column list followed by VALUES."
+      }
+    ]
+  },
+  {
+    "id": "c7-s105-1",
+    "chapter": 7,
+    "slide": 105,
+    "page": 555,
+    "important": false,
+    "topic": "Physical data independence",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What consequence of abstraction from the physical layer does the RDBMS slide highlight?",
+    "hint": "Separate what an application requests from how data are physically stored.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Physical storage can change without modifying application code.",
+        "feedback": "Applications specify what data they need, while the physical layout is abstracted."
+      },
+      {
+        "id": "b",
+        "text": "Each change of disk layout requires all queries to be deleted.",
+        "feedback": "This contradicts the purpose of the abstraction."
+      },
+      {
+        "id": "c",
+        "text": "SQL programs must read disk sectors directly.",
+        "feedback": "The architecture hides physical details from applications."
+      },
+      {
+        "id": "d",
+        "text": "An application must move each column into a different file.",
+        "feedback": "The lecture does not impose that storage layout."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s108-1",
+    "chapter": 7,
+    "slide": 108,
+    "page": 558,
+    "important": false,
+    "topic": "NoSQL examples",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each NoSQL research example with the organization named in the lecture.",
+    "hint": "Recall the origin of each system name.",
+    "pairs": [
+      {
+        "left": "BigTable",
+        "right": "Google",
+        "feedback": "The slide associates BigTable with Google."
+      },
+      {
+        "left": "Dynamo",
+        "right": "Amazon",
+        "feedback": "The slide names Dynamo as Amazon’s distributed key-value store."
+      }
+    ]
+  },
+  {
+    "id": "c7-s112-1",
+    "chapter": 7,
+    "slide": 112,
+    "page": 562,
+    "important": false,
+    "topic": "Column stores",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "How does the slide describe arranging data in a sorted ordered column store?",
+    "hint": "The organization follows attributes across many records.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Store values for the same column together.",
+        "feedback": "The lecture contrasts column organization with row organization."
+      },
+      {
+        "id": "b",
+        "text": "Store each row only as a graph edge.",
+        "feedback": "Graphs are another NoSQL category."
+      },
+      {
+        "id": "c",
+        "text": "Require each key to contain a full formatted report.",
+        "feedback": "This is not how the slide defines column storage."
+      },
+      {
+        "id": "d",
+        "text": "Store only a single record in every column.",
+        "feedback": "Large datasets are the intended use in the example."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s46-2",
+    "chapter": 7,
+    "slide": 46,
+    "page": 496,
+    "important": true,
+    "topic": "Database design roles",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which roles does the course name as using the data definition language to specify the database schema?",
+    "hint": "Select the roles involved with designing or administering the database.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Database administrator",
+        "feedback": "The slide names the DBA."
+      },
+      {
+        "id": "b",
+        "text": "Database designer",
+        "feedback": "The slide also names database designers."
+      },
+      {
+        "id": "c",
+        "text": "A person only reading a printed report",
+        "feedback": "Reading the output does not define the schema."
+      },
+      {
+        "id": "d",
+        "text": "A network cable installer",
+        "feedback": "The role does not specify the database schema."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c7-s52-2",
+    "chapter": 7,
+    "slide": 52,
+    "page": 502,
+    "important": true,
+    "topic": "Access design features",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Access is described as having built-in facilities to construct and view data.",
+    "hint": "Check the introductory purpose of its included tools.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide explains that the built-in features assist users with constructing and viewing information."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide explains that the built-in features assist users with constructing and viewing information."
+      }
+    ]
+  },
+  {
+    "id": "c7-s58-2",
+    "chapter": 7,
+    "slide": 58,
+    "page": 508,
+    "important": true,
+    "topic": "One table per topic",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Why is a table for each topic preferred in the Access example?",
+    "hint": "Think about how often the same information needs to be entered and stored.",
+    "options": [
+      {
+        "id": "a",
+        "text": "It supports storing a fact once rather than duplicating it across unrelated records.",
+        "feedback": "The slide uses separate topic tables to reduce duplication."
+      },
+      {
+        "id": "b",
+        "text": "It makes all relationships unnecessary.",
+        "feedback": "Separate tables often need relationships for related data."
+      },
+      {
+        "id": "c",
+        "text": "It prevents users from running queries.",
+        "feedback": "Access can query multiple tables."
+      },
+      {
+        "id": "d",
+        "text": "It changes the storage format of every numeric field.",
+        "feedback": "The organization of topics does not force data types."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c7-s66-2",
+    "chapter": 7,
+    "slide": 66,
+    "page": 516,
+    "important": true,
+    "topic": "Form layout",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide identifies organized presentation as an advantage of Access forms over working directly in a datasheet.",
+    "hint": "Consider the user interface rather than the stored fields.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The text says a form’s layout enhances data entry."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The text says a form’s layout enhances data entry."
+      }
+    ]
+  },
+  {
+    "id": "c7-s70-2",
+    "chapter": 7,
+    "slide": 70,
+    "page": 520,
+    "important": true,
+    "topic": "Access report layout",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The report slide says a designer can control the size and appearance of individual report items.",
+    "hint": "Think about presentation when preparing printed output.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. It describes size and appearance control as benefits of the report format."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. It describes size and appearance control as benefits of the report format."
+      }
+    ]
+  },
+  {
+    "id": "c7-s76-3",
+    "chapter": 7,
+    "slide": 76,
+    "page": 526,
+    "important": true,
+    "topic": "Query Design screen",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The course says the tables added to Query Design appear as boxes with their fields in the upper part of the screen.",
+    "hint": "Remember what appears after the table-selection window closes.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The illustrated instructions describe that layout."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The illustrated instructions describe that layout."
+      }
+    ]
+  }
+]

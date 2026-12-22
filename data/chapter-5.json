@@ -1,0 +1,3763 @@
+[
+  {
+    "id": "c5-s6-1",
+    "chapter": 5,
+    "slide": 6,
+    "page": 217,
+    "important": true,
+    "topic": "Operating systems",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which software makes it possible for people, applications and hardware to interact on a computer?",
+    "hint": "Identify the program spanning all three levels.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Operating system",
+        "feedback": "This is the coordinating program defined on the slide."
+      },
+      {
+        "id": "b",
+        "text": "Web browser",
+        "feedback": "A browser provides access to web content."
+      },
+      {
+        "id": "c",
+        "text": "Device driver",
+        "feedback": "A driver lets the operating system talk to a specific device."
+      },
+      {
+        "id": "d",
+        "text": "Word processor",
+        "feedback": "A word processor performs a particular user task."
+      }
+    ]
+  },
+  {
+    "id": "c5-s7-1",
+    "chapter": 5,
+    "slide": 7,
+    "page": 218,
+    "important": true,
+    "topic": "Operating system roles",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each operating system role to the activity from its definition.",
+    "hint": "Separate activity on disks, installed applications, and background programs.",
+    "pairs": [
+      {
+        "left": "Disk management",
+        "right": "Maintain organized storage devices",
+        "feedback": "This role looks after the storage hardware and its organization."
+      },
+      {
+        "left": "Application management",
+        "right": "Run, configure or remove installed software",
+        "feedback": "This role works with applications installed on the system."
+      },
+      {
+        "left": "Service management",
+        "right": "Run programs automatically in the background",
+        "feedback": "These programs provide services without direct interaction."
+      }
+    ]
+  },
+  {
+    "id": "c5-s8-1",
+    "chapter": 5,
+    "slide": 8,
+    "page": 219,
+    "important": true,
+    "topic": "Operating system roles",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match the operating system role or tool to its function.",
+    "hint": "Separate hardware communication, authorized access, and appearance settings.",
+    "pairs": [
+      {
+        "left": "Device management",
+        "right": "Recognize installed hardware and exchange instructions with it",
+        "feedback": "This role includes managing device drivers."
+      },
+      {
+        "left": "Access control",
+        "right": "Require credentials before sensitive information can be accessed",
+        "feedback": "The OS uses access rules to protect data."
+      },
+      {
+        "left": "Windows Settings app",
+        "right": "Organize settings and customize appearance and behavior",
+        "feedback": "The app provides a configuration interface in Windows 10."
+      }
+    ]
+  },
+  {
+    "id": "c5-s9-1",
+    "chapter": 5,
+    "slide": 9,
+    "page": 220,
+    "important": true,
+    "topic": "Windows maintenance",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The course identifies Windows Update as the feature for keeping Windows up to date.",
+    "hint": "Locate the feature dedicated to system updates.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Windows Update is defined as the Windows feature for maintaining updates."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Windows Update is defined as the Windows feature for maintaining updates."
+      }
+    ]
+  },
+  {
+    "id": "c5-s14-1",
+    "chapter": 5,
+    "slide": 14,
+    "page": 225,
+    "important": false,
+    "topic": "Operating system types",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each item from the overview diagram to its example.",
+    "hint": "Distinguish the OS for phones, a workstation system, embedded instructions and a virtual-machine manager.",
+    "pairs": [
+      {
+        "left": "Mobile device OS",
+        "right": "Android",
+        "feedback": "Android appears on the mobile-system side of the diagram."
+      },
+      {
+        "left": "Workstation OS",
+        "right": "macOS",
+        "feedback": "The diagram lists macOS among workstation systems."
+      },
+      {
+        "left": "Firmware",
+        "right": "Instructions in a television",
+        "feedback": "Televisions appear in the firmware examples."
+      },
+      {
+        "left": "Hypervisor",
+        "right": "Runs multiple virtual machines",
+        "feedback": "The diagram links the hypervisor to hosting VMs."
+      }
+    ]
+  },
+  {
+    "id": "c5-s18-1",
+    "chapter": 5,
+    "slide": 18,
+    "page": 229,
+    "important": true,
+    "topic": "Graphical interfaces",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "A graphical interface can use images or icons to represent folders and system controls.",
+    "hint": "Think about how objects are displayed on screen.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The lecture describes graphical representations of files, folders and controls."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The lecture describes graphical representations of files, folders and controls."
+      }
+    ]
+  },
+  {
+    "id": "c5-s19-1",
+    "chapter": 5,
+    "slide": 19,
+    "page": 230,
+    "important": true,
+    "topic": "Command line interfaces",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which qualities does the lecture associate with the command line interface?",
+    "hint": "Think about input and control, and what the speaker says about learning it.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Accepts keyboard commands",
+        "feedback": "The command line takes text instructions from the keyboard."
+      },
+      {
+        "id": "b",
+        "text": "Gives greater direct control over file and operating systems",
+        "feedback": "The slide names control as a benefit."
+      },
+      {
+        "id": "c",
+        "text": "Has a steeper learning curve",
+        "feedback": "The lecture calls out the added learning effort."
+      },
+      {
+        "id": "d",
+        "text": "Requires a mouse or touchscreen for command input",
+        "feedback": "The slide contrasts command entry with mouse or touch input."
+      }
+    ]
+  },
+  {
+    "id": "c5-s20-1",
+    "chapter": 5,
+    "slide": 20,
+    "page": 231,
+    "important": true,
+    "topic": "Hardware and software interface",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "A program asks a device to perform an operation. What is the operating system’s role in this exchange?",
+    "hint": "Follow the direction of the application request.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Pass software instructions to the hardware for execution",
+        "feedback": "The OS mediates communication in this direction."
+      },
+      {
+        "id": "b",
+        "text": "Store the instruction as a browser cookie",
+        "feedback": "A browser cookie is unrelated to the device operation."
+      },
+      {
+        "id": "c",
+        "text": "Require every instruction to be typed into a CLI",
+        "feedback": "An application can issue instructions without manual CLI input."
+      },
+      {
+        "id": "d",
+        "text": "Use a project management app to communicate the request",
+        "feedback": "That application category manages a different kind of work."
+      }
+    ]
+  },
+  {
+    "id": "c5-s21-1",
+    "chapter": 5,
+    "slide": 21,
+    "page": 232,
+    "important": true,
+    "topic": "Disk organization",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Scattering storage contents can make the computer take longer to retrieve information in the course example.",
+    "hint": "Consider how the organization of a disk can affect retrieval.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Poor organization is described as slowing disk access."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Poor organization is described as slowing disk access."
+      }
+    ]
+  },
+  {
+    "id": "c5-s22-1",
+    "chapter": 5,
+    "slide": 22,
+    "page": 233,
+    "important": true,
+    "topic": "Windows file management",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which interface does the lecture use to open or rename files on local disks and supported network locations?",
+    "hint": "The tool works with files and folders.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "File Explorer",
+        "feedback": "It is the Windows file-management interface in the slide."
+      },
+      {
+        "id": "b",
+        "text": "Task Manager",
+        "feedback": "Task Manager shows process and performance information."
+      },
+      {
+        "id": "c",
+        "text": "Registry Editor",
+        "feedback": "Registry Editor changes settings in the registry."
+      },
+      {
+        "id": "d",
+        "text": "Windows Update",
+        "feedback": "Windows Update maintains operating system updates."
+      }
+    ]
+  },
+  {
+    "id": "c5-s23-1",
+    "chapter": 5,
+    "slide": 23,
+    "page": 234,
+    "important": true,
+    "topic": "Processes and memory",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "A program completes a task but fails to release the RAM it used. What issue does the lecture describe?",
+    "hint": "The problem concerns memory retained after it is needed.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Memory leak",
+        "feedback": "The slide gives failure to release RAM as an example of a leak."
+      },
+      {
+        "id": "b",
+        "text": "File system journaling",
+        "feedback": "This records file system operations for recovery."
+      },
+      {
+        "id": "c",
+        "text": "A browser cache hit",
+        "feedback": "That is reuse of previously saved browser content."
+      },
+      {
+        "id": "d",
+        "text": "Disk partitioning",
+        "feedback": "That divides storage into logical areas."
+      }
+    ]
+  },
+  {
+    "id": "c5-s23-2",
+    "chapter": 5,
+    "slide": 23,
+    "page": 234,
+    "important": true,
+    "topic": "Processes and memory",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which remedies does the slide suggest when the computer cannot handle all desired programs at once?",
+    "hint": "One adds capacity and the other frees existing resources.",
+    "correct": [
+      "a",
+      "b"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Install more system memory",
+        "feedback": "This increases RAM available for running programs."
+      },
+      {
+        "id": "b",
+        "text": "Use the process monitor to end unneeded programs",
+        "feedback": "Ending unneeded programs makes memory available."
+      },
+      {
+        "id": "c",
+        "text": "Rename the programs in File Explorer",
+        "feedback": "Renaming does not free memory used by a running process."
+      },
+      {
+        "id": "d",
+        "text": "Increase the monitor’s display resolution",
+        "feedback": "This does not supply more RAM for the desired processes."
+      }
+    ]
+  },
+  {
+    "id": "c5-s24-1",
+    "chapter": 5,
+    "slide": 24,
+    "page": 235,
+    "important": true,
+    "topic": "Application management",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The operating system’s application management role covers deleting installed applications.",
+    "hint": "Consider what happens at the end of an application’s installed life.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The application management slide lists viewing, configuring and deleting applications."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The application management slide lists viewing, configuring and deleting applications."
+      }
+    ]
+  },
+  {
+    "id": "c5-s25-1",
+    "chapter": 5,
+    "slide": 25,
+    "page": 236,
+    "important": true,
+    "topic": "Background services",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which jobs are examples of services running automatically in the background?",
+    "hint": "Look for recurring maintenance tasks that require little direct interaction.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Indexing files for search",
+        "feedback": "Indexing is listed as a background service."
+      },
+      {
+        "id": "b",
+        "text": "Checking whether software is up to date",
+        "feedback": "The slide lists verification of software updates."
+      },
+      {
+        "id": "c",
+        "text": "Backing up files",
+        "feedback": "File backup is another named service example."
+      },
+      {
+        "id": "d",
+        "text": "Manually choosing text for a presentation",
+        "feedback": "This is a user interaction with application software."
+      }
+    ]
+  },
+  {
+    "id": "c5-s26-1",
+    "chapter": 5,
+    "slide": 26,
+    "page": 237,
+    "important": true,
+    "topic": "Device drivers",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The lecture’s printer example assumes the operating system can always communicate with new hardware without a driver.",
+    "hint": "Ask what the slide installs when the OS does not know how to talk to a printer.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The printer example uses a driver to interpret communication between the OS and the device."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The printer example uses a driver to interpret communication between the OS and the device."
+      }
+    ]
+  },
+  {
+    "id": "c5-s27-1",
+    "chapter": 5,
+    "slide": 27,
+    "page": 238,
+    "important": true,
+    "topic": "Least privilege",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What should determine how much access a user receives under least privilege?",
+    "hint": "Start from the tasks assigned to that user.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Only the permissions needed for the job",
+        "feedback": "Least privilege limits access to the required actions."
+      },
+      {
+        "id": "b",
+        "text": "Every available permission by default",
+        "feedback": "This grants rights beyond those needed."
+      },
+      {
+        "id": "c",
+        "text": "A fixed administrator role for every account",
+        "feedback": "The slide distinguishes standard and administrative accounts."
+      },
+      {
+        "id": "d",
+        "text": "The size of the user’s home directory",
+        "feedback": "Directory size does not establish the rights a job requires."
+      }
+    ]
+  },
+  {
+    "id": "c5-s28-1",
+    "chapter": 5,
+    "slide": 28,
+    "page": 239,
+    "important": true,
+    "topic": "Administrative access",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which account and permission practices does the course recommend?",
+    "hint": "Separate routine tasks from administrative work and use shared job roles.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a standard account for day-to-day work",
+        "feedback": "The slide advises using standard access for routine tasks."
+      },
+      {
+        "id": "b",
+        "text": "Reserve an administrator account for tasks requiring it",
+        "feedback": "The elevated account is used only when its privileges are needed."
+      },
+      {
+        "id": "c",
+        "text": "Assign common permissions to a group",
+        "feedback": "Rights can be assigned to the group and inherited by its members."
+      },
+      {
+        "id": "d",
+        "text": "Give all accounts direct administrative access",
+        "feedback": "This conflicts with the recommended limits."
+      }
+    ]
+  },
+  {
+    "id": "c5-s30-1",
+    "chapter": 5,
+    "slide": 30,
+    "page": 241,
+    "important": false,
+    "topic": "Mobile operating systems",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The mobile operating systems slide includes tablets and smartwatches among its device examples.",
+    "hint": "The examples include more than phones.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Both tablets and smartwatches are named as devices with mobile operating systems."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Both tablets and smartwatches are named as devices with mobile operating systems."
+      }
+    ]
+  },
+  {
+    "id": "c5-s34-1",
+    "chapter": 5,
+    "slide": 34,
+    "page": 245,
+    "important": true,
+    "topic": "Registry structure",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What two things organize the settings in the Windows Registry?",
+    "hint": "Think about the slide’s filing-cabinet analogy.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Keys and values",
+        "feedback": "Keys organize settings, and values contain associated information."
+      },
+      {
+        "id": "b",
+        "text": "Rows and SQL queries",
+        "feedback": "The course uses keys and values for the registry’s structure."
+      },
+      {
+        "id": "c",
+        "text": "Only files with executable code",
+        "feedback": "The stored material is configuration, not a set of executable files."
+      },
+      {
+        "id": "d",
+        "text": "User accounts and passwords alone",
+        "feedback": "The registry contains many different OS and program settings."
+      }
+    ]
+  },
+  {
+    "id": "c5-s35-1",
+    "chapter": 5,
+    "slide": 35,
+    "page": 246,
+    "important": true,
+    "topic": "Registry Editor",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide recommends changing unfamiliar registry keys freely because they cannot affect Windows operation.",
+    "hint": "Consider how central configuration settings can affect the rest of the system.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide warns that changing essential keys can cause a malfunction."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide warns that changing essential keys can cause a malfunction."
+      }
+    ]
+  },
+  {
+    "id": "c5-s36-1",
+    "chapter": 5,
+    "slide": 36,
+    "page": 247,
+    "important": true,
+    "topic": "Registry Editor interface",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which name appears as the Data value for the default cursor entry in the Registry Editor screenshot?",
+    "hint": "Find the row marked (Default) and look at its Data column.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Windows Default",
+        "feedback": "That is the data label on the default cursor row."
+      },
+      {
+        "id": "b",
+        "text": "REG_SZ",
+        "feedback": "This appears under Type for that row."
+      },
+      {
+        "id": "c",
+        "text": "AppStarting",
+        "feedback": "This is another entry under Name."
+      },
+      {
+        "id": "d",
+        "text": "Cursors",
+        "feedback": "This is the selected registry key, not the default entry’s data."
+      }
+    ]
+  },
+  {
+    "id": "c5-s37-1",
+    "chapter": 5,
+    "slide": 37,
+    "page": 248,
+    "important": true,
+    "topic": "Registry example",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What value does the lecture set to 1 in the clock example?",
+    "hint": "Identify the setting name for the seconds display.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "ShowSecondsInSystemClock",
+        "feedback": "The example changes this DWORD value from 0 to 1."
+      },
+      {
+        "id": "b",
+        "text": "HKEY_CURRENT_USER",
+        "feedback": "This is the registry root used in the path."
+      },
+      {
+        "id": "c",
+        "text": "Advanced",
+        "feedback": "This is the selected location for the new value."
+      },
+      {
+        "id": "d",
+        "text": "REG_SZ",
+        "feedback": "This is a data type visible in a different registry example."
+      }
+    ]
+  },
+  {
+    "id": "c5-s43-1",
+    "chapter": 5,
+    "slide": 43,
+    "page": 254,
+    "important": true,
+    "topic": "Utility software",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which examples are classified as utility software in the lecture?",
+    "hint": "Choose tasks that maintain, analyze or protect the computer itself.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Backup software",
+        "feedback": "Backups maintain recoverability."
+      },
+      {
+        "id": "b",
+        "text": "Disk cleaners",
+        "feedback": "Cleanup software supports storage maintenance."
+      },
+      {
+        "id": "c",
+        "text": "Antivirus software",
+        "feedback": "This is listed under utilities for system protection."
+      },
+      {
+        "id": "d",
+        "text": "Presentation software",
+        "feedback": "Presentations are a productivity task for the user."
+      }
+    ]
+  },
+  {
+    "id": "c5-s44-1",
+    "chapter": 5,
+    "slide": 44,
+    "page": 255,
+    "important": true,
+    "topic": "Boot software",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each startup term to its role.",
+    "hint": "Separate initialization, stored settings and the hardware test.",
+    "pairs": [
+      {
+        "left": "BIOS",
+        "right": "Initiates hardware during boot",
+        "feedback": "The slide describes BIOS as boot software associated with the motherboard."
+      },
+      {
+        "left": "CMOS",
+        "right": "Stores BIOS settings in the course model",
+        "feedback": "The CMOS chip is identified as the settings location."
+      },
+      {
+        "left": "POST",
+        "right": "Checks hardware before loading the operating system",
+        "feedback": "The Power-On Self-Test detects problems before OS startup."
+      }
+    ]
+  },
+  {
+    "id": "c5-s45-1",
+    "chapter": 5,
+    "slide": 45,
+    "page": 256,
+    "important": true,
+    "topic": "Virtualization and UEFI",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match the three terms to the distinctions in the slide.",
+    "hint": "Differentiate the boot environment from the process and its product.",
+    "pairs": [
+      {
+        "left": "UEFI",
+        "right": "Firmware interface used at startup",
+        "feedback": "The lecture associates it with faster boot and support for larger drives."
+      },
+      {
+        "left": "Virtualization",
+        "right": "Process of creating a software-based instance",
+        "feedback": "The process creates something represented as software rather than dedicated hardware."
+      },
+      {
+        "left": "Virtual machine",
+        "right": "A computer that exists virtually",
+        "feedback": "The course describes a VM as acting like a computer without being a separate physical computer."
+      }
+    ]
+  },
+  {
+    "id": "c5-s47-1",
+    "chapter": 5,
+    "slide": 47,
+    "page": 258,
+    "important": true,
+    "topic": "Utility software",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "According to the software comparison, utility software supports and maintains the system itself.",
+    "hint": "Look for the difference between maintaining a machine and producing user work.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide contrasts maintaining the system with directly performing an end-user application task."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide contrasts maintaining the system with directly performing an end-user application task."
+      }
+    ]
+  },
+  {
+    "id": "c5-s49-1",
+    "chapter": 5,
+    "slide": 49,
+    "page": 260,
+    "important": true,
+    "topic": "Firmware updates",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The firmware slide says manufacturers never release firmware updates after a device ships.",
+    "hint": "Think about maintenance after hardware is sold.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide says firmware updates can fix bugs or add features."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide says firmware updates can fix bugs or add features."
+      }
+    ]
+  },
+  {
+    "id": "c5-s55-1",
+    "chapter": 5,
+    "slide": 55,
+    "page": 266,
+    "important": true,
+    "topic": "Application categories",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match the software category to its goal.",
+    "hint": "Ask whether the work is an ordinary office task or coordinated work among members of a team.",
+    "pairs": [
+      {
+        "left": "Productivity software",
+        "right": "Perform office tasks such as spreadsheets and presentations",
+        "feedback": "The slide includes tasks an individual can do at home or work."
+      },
+      {
+        "left": "Collaboration software",
+        "right": "Share and manage documents or data with team members",
+        "feedback": "The emphasis is on communication and working together."
+      }
+    ]
+  },
+  {
+    "id": "c5-s56-1",
+    "chapter": 5,
+    "slide": 56,
+    "page": 267,
+    "important": true,
+    "topic": "Netiquette",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which term means the rules of etiquette for communicating over computer networks?",
+    "hint": "The word combines the network setting with the idea of good conduct.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Netiquette",
+        "feedback": "The slide defines it as etiquette observed on networks."
+      },
+      {
+        "id": "b",
+        "text": "Collaboration software",
+        "feedback": "This describes tools for teamwork rather than principles of conduct."
+      },
+      {
+        "id": "c",
+        "text": "Access control",
+        "feedback": "This is the enforcement of permissions."
+      },
+      {
+        "id": "d",
+        "text": "Desktop publishing",
+        "feedback": "This is a specialized business task."
+      }
+    ]
+  },
+  {
+    "id": "c5-s57-1",
+    "chapter": 5,
+    "slide": 57,
+    "page": 268,
+    "important": true,
+    "topic": "Application distribution",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture describes a Windows 10 app as installed and maintained through the Windows Store.",
+    "hint": "Compare the store-delivered example with traditional desktop applications.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Store installation and maintenance are part of the slide’s Windows 10 app definition."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Store installation and maintenance are part of the slide’s Windows 10 app definition."
+      }
+    ]
+  },
+  {
+    "id": "c5-s59-1",
+    "chapter": 5,
+    "slide": 59,
+    "page": 270,
+    "important": true,
+    "topic": "Office suites",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which examples are visible in the office application suites illustration?",
+    "hint": "Look for the suite logos on the slide.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "OpenOffice.org",
+        "feedback": "The illustration names this suite."
+      },
+      {
+        "id": "b",
+        "text": "LibreOffice",
+        "feedback": "The LibreOffice logo is shown."
+      },
+      {
+        "id": "c",
+        "text": "G Suite",
+        "feedback": "The illustration includes G Suite."
+      },
+      {
+        "id": "d",
+        "text": "Task Manager",
+        "feedback": "Task Manager is a Windows tool, not a suite in the illustration."
+      }
+    ]
+  },
+  {
+    "id": "c5-s66-1",
+    "chapter": 5,
+    "slide": 66,
+    "page": 277,
+    "important": true,
+    "topic": "Productivity software",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which tools are grouped under productivity software in the summary slide?",
+    "hint": "Recall the common activities of writing, working with figures, and preparing slides.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Word processors",
+        "feedback": "Word processors are listed in the summary."
+      },
+      {
+        "id": "b",
+        "text": "Spreadsheets",
+        "feedback": "Spreadsheets are listed as a productivity category."
+      },
+      {
+        "id": "c",
+        "text": "Presentation software",
+        "feedback": "Presentations appear in the same list."
+      },
+      {
+        "id": "d",
+        "text": "Device drivers",
+        "feedback": "Drivers are classified with system software."
+      }
+    ]
+  },
+  {
+    "id": "c5-s69-1",
+    "chapter": 5,
+    "slide": 69,
+    "page": 280,
+    "important": true,
+    "topic": "Collaboration tools",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which collaboration method from the illustrated slide lets a colleague see the desktop you are presenting?",
+    "hint": "The method displays the contents of your screen to another participant.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Screen sharing",
+        "feedback": "The slide names screen sharing for displaying the screen to others."
+      },
+      {
+        "id": "b",
+        "text": "Calendaring",
+        "feedback": "Calendaring coordinates schedules."
+      },
+      {
+        "id": "c",
+        "text": "Message board",
+        "feedback": "A message board organizes discussion posts."
+      },
+      {
+        "id": "d",
+        "text": "Database management",
+        "feedback": "A database manages stored records rather than showing a participant’s desktop."
+      }
+    ]
+  },
+  {
+    "id": "c5-s72-1",
+    "chapter": 5,
+    "slide": 72,
+    "page": 283,
+    "important": true,
+    "topic": "Email client examples",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which services are shown in the Webmail column of the slide?",
+    "hint": "Use the column heading to distinguish the pictured examples.",
+    "correct": [
+      "a",
+      "b"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Gmail",
+        "feedback": "The Gmail logo is under Webmail."
+      },
+      {
+        "id": "b",
+        "text": "Yahoo Mail",
+        "feedback": "The Yahoo Mail logo appears in the same column."
+      },
+      {
+        "id": "c",
+        "text": "Microsoft Outlook",
+        "feedback": "The slide places this Outlook example in the Desktop column."
+      },
+      {
+        "id": "d",
+        "text": "IIS",
+        "feedback": "IIS is not shown as a webmail service in the illustration."
+      }
+    ]
+  },
+  {
+    "id": "c5-s74-1",
+    "chapter": 5,
+    "slide": 74,
+    "page": 285,
+    "important": true,
+    "topic": "Collaboration tools",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The collaboration software illustration includes instant messaging.",
+    "hint": "Think about quick conversational messages among colleagues.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Instant messaging is the label used for the chat example."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Instant messaging is the label used for the chat example."
+      }
+    ]
+  },
+  {
+    "id": "c5-s76-1",
+    "chapter": 5,
+    "slide": 76,
+    "page": 287,
+    "important": true,
+    "topic": "Online workspaces",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What kind of tool is illustrated by the collaboration slide showing a document in a shared workspace?",
+    "hint": "Consider the purpose of keeping team documents in a common place.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Online workspace",
+        "feedback": "This is the slide’s label for the collaboration example."
+      },
+      {
+        "id": "b",
+        "text": "File system journal",
+        "feedback": "A journal records disk changes for recovery."
+      },
+      {
+        "id": "c",
+        "text": "Device manager",
+        "feedback": "Device management controls hardware and drivers."
+      },
+      {
+        "id": "d",
+        "text": "Disk partitioner",
+        "feedback": "Partitioning prepares storage rather than sharing a document workspace."
+      }
+    ]
+  },
+  {
+    "id": "c5-s77-1",
+    "chapter": 5,
+    "slide": 77,
+    "page": 288,
+    "important": true,
+    "topic": "Collaboration tools",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which examples appear in the collaboration summary?",
+    "hint": "Choose tools centered on communication or shared work.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Webinars",
+        "feedback": "The collaboration summary includes webinars."
+      },
+      {
+        "id": "b",
+        "text": "Collaborative editing",
+        "feedback": "This lets users work on a common document."
+      },
+      {
+        "id": "c",
+        "text": "Message boards",
+        "feedback": "Message boards are a named example."
+      },
+      {
+        "id": "d",
+        "text": "Firmware",
+        "feedback": "Firmware controls the operation of a device."
+      }
+    ]
+  },
+  {
+    "id": "c5-s81-1",
+    "chapter": 5,
+    "slide": 81,
+    "page": 292,
+    "important": true,
+    "topic": "Business software",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which category in the slide sequence is labelled Customer Relationship Management?",
+    "hint": "Choose the category centered on interactions with customers.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "CRM",
+        "feedback": "CRM is the customer relationship management category."
+      },
+      {
+        "id": "b",
+        "text": "CAD",
+        "feedback": "CAD is computer-aided design and has a separate slide."
+      },
+      {
+        "id": "c",
+        "text": "Accounting",
+        "feedback": "Accounting focuses on financial records and is a separate category."
+      },
+      {
+        "id": "d",
+        "text": "Desktop publishing",
+        "feedback": "This is used for creating publication layouts."
+      }
+    ]
+  },
+  {
+    "id": "c5-s85-1",
+    "chapter": 5,
+    "slide": 85,
+    "page": 296,
+    "important": true,
+    "topic": "Business software",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The computer-aided design example appears in the business software section.",
+    "hint": "Consider whether the course treats technical design as a specialized application.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide presents computer-aided design under specialized business software."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide presents computer-aided design under specialized business software."
+      }
+    ]
+  },
+  {
+    "id": "c5-s86-1",
+    "chapter": 5,
+    "slide": 86,
+    "page": 297,
+    "important": true,
+    "topic": "Business software",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which items are listed in the business software summary?",
+    "hint": "Look for specialized business functions.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Project management",
+        "feedback": "It appears as a specialized business software category."
+      },
+      {
+        "id": "b",
+        "text": "Accounting",
+        "feedback": "Accounting appears in the business software list."
+      },
+      {
+        "id": "c",
+        "text": "Desktop publishing",
+        "feedback": "The course lists desktop publishing under business software."
+      },
+      {
+        "id": "d",
+        "text": "Screen sharing",
+        "feedback": "This appears in the collaboration section."
+      }
+    ]
+  },
+  {
+    "id": "c5-s92-1",
+    "chapter": 5,
+    "slide": 92,
+    "page": 303,
+    "important": false,
+    "topic": "Troubleshooting",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each software problem with the symptom described in the lecture.",
+    "hint": "Distinguish the scope of the failure and whether the system is still responding.",
+    "pairs": [
+      {
+        "left": "Software crash",
+        "right": "An individual program stops and may need reopening",
+        "feedback": "The failure affects the application."
+      },
+      {
+        "left": "System slowness",
+        "right": "Commands are delayed while the system continues running",
+        "feedback": "The issue is reduced responsiveness."
+      },
+      {
+        "left": "System crash",
+        "right": "The whole system fails and may need restarting",
+        "feedback": "A system-wide failure can lead to data loss."
+      }
+    ]
+  },
+  {
+    "id": "c5-s93-1",
+    "chapter": 5,
+    "slide": 93,
+    "page": 304,
+    "important": true,
+    "topic": "Task Manager",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which Windows utility displays system performance and the processes or services currently running?",
+    "hint": "It is useful when investigating what the computer is doing now.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Task Manager",
+        "feedback": "The slide defines it as the tool for process, service and performance information."
+      },
+      {
+        "id": "b",
+        "text": "Registry Editor",
+        "feedback": "It views and changes registry keys."
+      },
+      {
+        "id": "c",
+        "text": "File Explorer",
+        "feedback": "It is the interface for files and folders."
+      },
+      {
+        "id": "d",
+        "text": "Windows Update",
+        "feedback": "It updates the operating system."
+      }
+    ]
+  },
+  {
+    "id": "c5-s99-1",
+    "chapter": 5,
+    "slide": 99,
+    "page": 310,
+    "important": false,
+    "topic": "Technical support",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each support role to the work described in the course.",
+    "hint": "Separate the help-desk contact from an outside organization.",
+    "pairs": [
+      {
+        "left": "Technical support specialist",
+        "right": "Main contact for tickets and basic troubleshooting",
+        "feedback": "The specialist records issues and assists users."
+      },
+      {
+        "left": "Managed service provider",
+        "right": "External technical support organization",
+        "feedback": "A company can hire a third party to handle support."
+      }
+    ]
+  },
+  {
+    "id": "c5-s109-1",
+    "chapter": 5,
+    "slide": 109,
+    "page": 320,
+    "important": true,
+    "topic": "Internet and web",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each Internet term to its meaning in the lecture.",
+    "hint": "Distinguish the infrastructure, the content, the provider, and the numerical label.",
+    "pairs": [
+      {
+        "left": "Internet",
+        "right": "Worldwide collection of connected computers and public networks",
+        "feedback": "This is the underlying infrastructure."
+      },
+      {
+        "left": "Web",
+        "right": "Digital content delivered over the Internet",
+        "feedback": "Users typically access it with a browser."
+      },
+      {
+        "left": "ISP",
+        "right": "Company that supplies Internet access",
+        "feedback": "Internet service providers serve households and businesses."
+      },
+      {
+        "left": "IP address",
+        "right": "Numerical label assigned to a network device",
+        "feedback": "The label supports communication on a network."
+      }
+    ]
+  },
+  {
+    "id": "c5-s110-1",
+    "chapter": 5,
+    "slide": 110,
+    "page": 321,
+    "important": true,
+    "topic": "Web addressing and file transfer",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each term to the purpose described on the slide.",
+    "hint": "One is a rule for content, one transfers files, and one identifies a resource.",
+    "pairs": [
+      {
+        "left": "HTTP",
+        "right": "Rules for transferring web content",
+        "feedback": "The protocol governs web-content transfer."
+      },
+      {
+        "left": "FTP",
+        "right": "Rules for transferring files between computers",
+        "feedback": "The protocol focuses on file transfers."
+      },
+      {
+        "left": "URL",
+        "right": "Reference or address for an Internet resource",
+        "feedback": "A browser can use a URL to identify a resource."
+      }
+    ]
+  },
+  {
+    "id": "c5-s111-1",
+    "chapter": 5,
+    "slide": 111,
+    "page": 322,
+    "important": true,
+    "topic": "Internet technologies",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which technology does the course associate with voice phone calls over digital data lines using TCP/IP?",
+    "hint": "Find the term that puts voice service over a packet network.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "VoIP",
+        "feedback": "Voice over IP transmits voice calls using TCP/IP."
+      },
+      {
+        "id": "b",
+        "text": "HTML",
+        "feedback": "HTML is used to display web content."
+      },
+      {
+        "id": "c",
+        "text": "FTP",
+        "feedback": "FTP is a file-transfer protocol."
+      },
+      {
+        "id": "d",
+        "text": "RSS",
+        "feedback": "RSS distributes a feed of updates."
+      }
+    ]
+  },
+  {
+    "id": "c5-s112-1",
+    "chapter": 5,
+    "slide": 112,
+    "page": 323,
+    "important": false,
+    "topic": "Web applications",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "In the course’s web-application model, the browser can interact with a remote server to complete the task.",
+    "hint": "Think about where a web app’s service is accessed.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The lecture says users access a web application through browser interaction with a remote server."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The lecture says users access a web application through browser interaction with a remote server."
+      }
+    ]
+  },
+  {
+    "id": "c5-s113-1",
+    "chapter": 5,
+    "slide": 113,
+    "page": 324,
+    "important": false,
+    "topic": "Web publishing formats",
+    "difficulty": "easy",
+    "type": "matching",
+    "prompt": "Match each publishing format to its description.",
+    "hint": "Compare a stream of posts with interconnected reference entries.",
+    "pairs": [
+      {
+        "left": "Blog",
+        "right": "A site that publishes posts with text or other media",
+        "feedback": "The course describes blog posts and their conversational style."
+      },
+      {
+        "left": "Wiki",
+        "right": "An online encyclopedia with links between entries",
+        "feedback": "The slide emphasizes interconnected entries."
+      }
+    ]
+  },
+  {
+    "id": "c5-s114-1",
+    "chapter": 5,
+    "slide": 114,
+    "page": 325,
+    "important": false,
+    "topic": "Web subscriptions",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each term to the type of content it delivers.",
+    "hint": "One makes a stream of updates and the other is an episodic audio program.",
+    "pairs": [
+      {
+        "left": "RSS",
+        "right": "A feed of updates on a topic",
+        "feedback": "Programs read simple text files to gather the updates."
+      },
+      {
+        "left": "Podcast",
+        "right": "An on-demand audio program divided into episodes",
+        "feedback": "Listeners can play individual episodes."
+      }
+    ]
+  },
+  {
+    "id": "c5-s124-1",
+    "chapter": 5,
+    "slide": 124,
+    "page": 335,
+    "important": false,
+    "topic": "World Wide Web",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which features are listed in the World Wide Web illustration?",
+    "hint": "Look for the tools and structures that help users find linked content.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertext links",
+        "feedback": "These connect the linked content shown in the overview."
+      },
+      {
+        "id": "b",
+        "text": "Unique URLs",
+        "feedback": "URLs identify resources in the web illustration."
+      },
+      {
+        "id": "c",
+        "text": "Search engines",
+        "feedback": "Search engines are listed as a way to find content."
+      },
+      {
+        "id": "d",
+        "text": "BIOS settings",
+        "feedback": "The BIOS is discussed as system firmware."
+      }
+    ]
+  },
+  {
+    "id": "c5-s125-1",
+    "chapter": 5,
+    "slide": 125,
+    "page": 336,
+    "important": false,
+    "topic": "Web applications",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The Web Apps slide includes webmail as an example.",
+    "hint": "Consider whether email can be accessed in a browser.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Webmail is listed as a web application."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Webmail is listed as a web application."
+      }
+    ]
+  },
+  {
+    "id": "c5-s131-1",
+    "chapter": 5,
+    "slide": 131,
+    "page": 342,
+    "important": true,
+    "topic": "Intranets",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "An intranet is the public Internet simply because it uses Internet technologies.",
+    "hint": "Consider who is allowed to use the network.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. An intranet is described as a private network that uses Internet technologies."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. An intranet is described as a private network that uses Internet technologies."
+      }
+    ]
+  },
+  {
+    "id": "c5-s136-1",
+    "chapter": 5,
+    "slide": 136,
+    "page": 347,
+    "important": true,
+    "topic": "Browser data",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which browser feature helps a website remember items placed in an online shopping cart?",
+    "hint": "The feature stores a small piece of site information on the user’s device.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Cookie",
+        "feedback": "The slide gives a remembered cart as a use of cookies."
+      },
+      {
+        "id": "b",
+        "text": "Proxy server",
+        "feedback": "A proxy mediates application traffic."
+      },
+      {
+        "id": "c",
+        "text": "Browser extension",
+        "feedback": "An extension adds functionality but is not the data mechanism described."
+      },
+      {
+        "id": "d",
+        "text": "Pop-up blocker",
+        "feedback": "A blocker prevents unwanted windows."
+      }
+    ]
+  },
+  {
+    "id": "c5-s137-1",
+    "chapter": 5,
+    "slide": 137,
+    "page": 348,
+    "important": true,
+    "topic": "Browser features",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each browser feature to its definition.",
+    "hint": "Separate optional browser functions, local code execution, reused content and digital identification.",
+    "pairs": [
+      {
+        "left": "Extension",
+        "right": "Software that adds browser functionality",
+        "feedback": "An extension supplements the standard browser."
+      },
+      {
+        "left": "Client-side scripting",
+        "right": "Runs web source code in the browser",
+        "feedback": "The code is transferred from the server and executes on the client."
+      },
+      {
+        "left": "Caching",
+        "right": "Saves resources for redisplay without reloading them",
+        "feedback": "Images, pages and other resources can be retained for reuse."
+      },
+      {
+        "left": "Certificate",
+        "right": "Digital document used for identification and secure communication",
+        "feedback": "The lecture describes certificates in the context of identifying parties and securing communication."
+      }
+    ]
+  },
+  {
+    "id": "c5-s138-1",
+    "chapter": 5,
+    "slide": 138,
+    "page": 349,
+    "important": true,
+    "topic": "Browser traffic and controls",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each browser-related control to what it does.",
+    "hint": "Distinguish an intermediary for traffic and a feature that controls windows.",
+    "pairs": [
+      {
+        "left": "Proxy server",
+        "right": "Intermediary between an application and the Internet",
+        "feedback": "It can apply rules that allow or deny traffic."
+      },
+      {
+        "left": "Pop-up blocker",
+        "right": "Prevents certain windows such as advertisements from opening",
+        "feedback": "It controls windows shown by the browser."
+      }
+    ]
+  },
+  {
+    "id": "c5-s17-1",
+    "chapter": 5,
+    "slide": 17,
+    "page": 228,
+    "important": true,
+    "topic": "Operating system interfaces",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The OS Interfaces overview shows a graphical interface and a command line.",
+    "hint": "Look for the two forms of interaction listed together.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The overview lists Graphical User Interface and Command Line."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The overview lists Graphical User Interface and Command Line."
+      }
+    ]
+  },
+  {
+    "id": "c5-s48-1",
+    "chapter": 5,
+    "slide": 48,
+    "page": 259,
+    "important": true,
+    "topic": "Device drivers",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which system software concept is named in the illustration connecting one computer to several devices?",
+    "hint": "Identify what helps the system work with different hardware.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Device drivers",
+        "feedback": "The figure is labeled Device Drivers."
+      },
+      {
+        "id": "b",
+        "text": "Netiquette",
+        "feedback": "Netiquette is etiquette when using networks."
+      },
+      {
+        "id": "c",
+        "text": "Task Manager",
+        "feedback": "Task Manager monitors active processes and services."
+      },
+      {
+        "id": "d",
+        "text": "Virtual machines",
+        "feedback": "The illustrated category is drivers rather than virtual computers."
+      }
+    ]
+  },
+  {
+    "id": "c5-s50-1",
+    "chapter": 5,
+    "slide": 50,
+    "page": 261,
+    "important": true,
+    "topic": "System software",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which categories appear in the System Software summary?",
+    "hint": "Distinguish system maintenance and hardware control from end-user business tools.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Utility software",
+        "feedback": "Utilities are listed in system software."
+      },
+      {
+        "id": "b",
+        "text": "Device drivers",
+        "feedback": "Drivers are listed in the summary."
+      },
+      {
+        "id": "c",
+        "text": "Firmware",
+        "feedback": "Firmware is the third category named."
+      },
+      {
+        "id": "d",
+        "text": "Customer relationship management",
+        "feedback": "CRM appears under business software."
+      }
+    ]
+  },
+  {
+    "id": "c5-s60-1",
+    "chapter": 5,
+    "slide": 60,
+    "page": 271,
+    "important": true,
+    "topic": "Word processing",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The document editor pictured in the productivity section is labeled Word Processing.",
+    "hint": "Consider the screenshot of a document with paragraphs.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The caption identifies word processing as the activity."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The caption identifies word processing as the activity."
+      }
+    ]
+  },
+  {
+    "id": "c5-s61-1",
+    "chapter": 5,
+    "slide": 61,
+    "page": 272,
+    "important": true,
+    "topic": "Spreadsheets",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which product category is illustrated by the productivity slide showing numeric values in a grid of cells?",
+    "hint": "Choose the tool associated with cell-based office work.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Spreadsheets",
+        "feedback": "The image is labeled Spreadsheets and shows a cell grid."
+      },
+      {
+        "id": "b",
+        "text": "Word processing",
+        "feedback": "The neighboring word processing slide shows an ordinary document."
+      },
+      {
+        "id": "c",
+        "text": "Presentations",
+        "feedback": "The presentation image uses a slide overview."
+      },
+      {
+        "id": "d",
+        "text": "Visual diagramming",
+        "feedback": "This category is illustrated separately later."
+      }
+    ]
+  },
+  {
+    "id": "c5-s62-1",
+    "chapter": 5,
+    "slide": 62,
+    "page": 273,
+    "important": true,
+    "topic": "Presentations",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The productivity slide with the visible slide thumbnails is labeled Desktop Publishing.",
+    "hint": "Look at the type of output in the screenshot.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide is labeled Presentations."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide is labeled Presentations."
+      }
+    ]
+  },
+  {
+    "id": "c5-s63-1",
+    "chapter": 5,
+    "slide": 63,
+    "page": 274,
+    "important": true,
+    "topic": "Web browsers",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The productivity examples include web browsers.",
+    "hint": "Look for the photo captioned with a way to access websites.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide explicitly identifies web browsers as a productivity example."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide explicitly identifies web browsers as a productivity example."
+      }
+    ]
+  },
+  {
+    "id": "c5-s64-1",
+    "chapter": 5,
+    "slide": 64,
+    "page": 275,
+    "important": true,
+    "topic": "Productivity software",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which productivity software category is named in the visual modeling example?",
+    "hint": "Think about making graphical representations of an idea or process.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Visual diagramming",
+        "feedback": "The productivity illustration uses this label."
+      },
+      {
+        "id": "b",
+        "text": "Instant messaging",
+        "feedback": "This is shown in the collaboration section."
+      },
+      {
+        "id": "c",
+        "text": "Project management",
+        "feedback": "This is shown in the business software section."
+      },
+      {
+        "id": "d",
+        "text": "Screen sharing",
+        "feedback": "This is a separate collaboration example."
+      }
+    ]
+  },
+  {
+    "id": "c5-s65-1",
+    "chapter": 5,
+    "slide": 65,
+    "page": 276,
+    "important": true,
+    "topic": "Cloud productivity",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The productivity illustrations include cloud-based options.",
+    "hint": "Recall whether the deck restricts the examples to locally installed software.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. One illustration is specifically labeled Cloud-Based Options."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. One illustration is specifically labeled Cloud-Based Options."
+      }
+    ]
+  },
+  {
+    "id": "c5-s68-1",
+    "chapter": 5,
+    "slide": 68,
+    "page": 279,
+    "important": true,
+    "topic": "Discussion boards",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What collaboration tool is illustrated by a question followed by a series of public replies on the same topic?",
+    "hint": "The responses remain associated with one discussion.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Discussion board",
+        "feedback": "The slide shows a discussion board thread."
+      },
+      {
+        "id": "b",
+        "text": "Calendar",
+        "feedback": "Calendars organize events and dates."
+      },
+      {
+        "id": "c",
+        "text": "Screen sharing",
+        "feedback": "It allows participants to see someone’s screen."
+      },
+      {
+        "id": "d",
+        "text": "A device driver",
+        "feedback": "Drivers let the operating system communicate with hardware."
+      }
+    ]
+  },
+  {
+    "id": "c5-s70-1",
+    "chapter": 5,
+    "slide": 70,
+    "page": 281,
+    "important": true,
+    "topic": "Conferencing software",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The live video conversation pictured is used in the collaboration section as an example of conferencing software.",
+    "hint": "Look for the tool that supports a meeting where participants are remote.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Conferencing Software is the caption of the live video example."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Conferencing Software is the caption of the live video example."
+      }
+    ]
+  },
+  {
+    "id": "c5-s71-1",
+    "chapter": 5,
+    "slide": 71,
+    "page": 282,
+    "important": true,
+    "topic": "Collaboration tools",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which tool is illustrated by the inbox, drafts and sent panes on the collaboration slide?",
+    "hint": "The screenshot organizes messages by their stage of delivery.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Email",
+        "feedback": "The illustration uses an email inbox."
+      },
+      {
+        "id": "b",
+        "text": "Screen sharing",
+        "feedback": "This shows a shared display, not mailbox folders."
+      },
+      {
+        "id": "c",
+        "text": "A discussion board",
+        "feedback": "A board shows a persistent thread rather than inbox and sent panes."
+      },
+      {
+        "id": "d",
+        "text": "A spreadsheet",
+        "feedback": "A spreadsheet uses a grid of cells rather than message folders."
+      }
+    ]
+  },
+  {
+    "id": "c5-s73-1",
+    "chapter": 5,
+    "slide": 73,
+    "page": 284,
+    "important": true,
+    "topic": "Calendaring",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The collaboration software slideshow includes a calendar view for calendaring.",
+    "hint": "Think about scheduling activities with other people.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The calendar screenshot is labeled Calendaring."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The calendar screenshot is labeled Calendaring."
+      }
+    ]
+  },
+  {
+    "id": "c5-s75-1",
+    "chapter": 5,
+    "slide": 75,
+    "page": 286,
+    "important": true,
+    "topic": "Text messaging",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The mobile messaging illustration is classified as a database management tool in the deck.",
+    "hint": "Look at the heading of the pictured slide.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. Text Messaging appears under Collaboration Software."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. Text Messaging appears under Collaboration Software."
+      }
+    ]
+  },
+  {
+    "id": "c5-s79-1",
+    "chapter": 5,
+    "slide": 79,
+    "page": 290,
+    "important": true,
+    "topic": "Database software",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The deck includes databases among the specialized business software examples.",
+    "hint": "Look for the software used for structured data.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The Business Software section has a slide labeled Databases."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The Business Software section has a slide labeled Databases."
+      }
+    ]
+  },
+  {
+    "id": "c5-s80-1",
+    "chapter": 5,
+    "slide": 80,
+    "page": 291,
+    "important": true,
+    "topic": "Project management software",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The Project Management slide places that category under productivity slide editing.",
+    "hint": "Compare the section title with the kind of work carried out there.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide places Project Management under Business Software."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide places Project Management under Business Software."
+      }
+    ]
+  },
+  {
+    "id": "c5-s82-1",
+    "chapter": 5,
+    "slide": 82,
+    "page": 293,
+    "important": true,
+    "topic": "Accounting software",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "Accounting is illustrated in the Business Software section.",
+    "hint": "Think of software for managing a business’s finances.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The accounting slide is part of the business software examples."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The accounting slide is part of the business software examples."
+      }
+    ]
+  },
+  {
+    "id": "c5-s83-1",
+    "chapter": 5,
+    "slide": 83,
+    "page": 294,
+    "important": true,
+    "topic": "Desktop publishing",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which business software category is shown by the magazine-like layout on designer screens?",
+    "hint": "It focuses on arranging finished pages for distribution.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Desktop publishing",
+        "feedback": "The figure is labeled Desktop Publishing."
+      },
+      {
+        "id": "b",
+        "text": "Customer relationship management",
+        "feedback": "This serves customer-facing records and interactions."
+      },
+      {
+        "id": "c",
+        "text": "Accounting",
+        "feedback": "This covers the organization’s finances."
+      },
+      {
+        "id": "d",
+        "text": "Calendaring",
+        "feedback": "This coordinates dates and appointments."
+      }
+    ]
+  },
+  {
+    "id": "c5-s84-1",
+    "chapter": 5,
+    "slide": 84,
+    "page": 295,
+    "important": true,
+    "topic": "Graphic design",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The Graphic Design example is filed under Business Software in the lecture.",
+    "hint": "Consider which of the three application categories is printed above the image.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The illustration appears under Business Software."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The illustration appears under Business Software."
+      }
+    ]
+  },
+  {
+    "id": "c5-s106-1",
+    "chapter": 5,
+    "slide": 106,
+    "page": 317,
+    "important": true,
+    "topic": "Web terminology",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which protocol names appear in the chapter’s first Web key-terms list?",
+    "hint": "Choose the entries that refer to rules for web or Internet communication.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertext Transfer Protocol",
+        "feedback": "HTTP is included in the list."
+      },
+      {
+        "id": "b",
+        "text": "File Transfer Protocol",
+        "feedback": "FTP is also included."
+      },
+      {
+        "id": "c",
+        "text": "Transmission Control Protocol/Internet Protocol",
+        "feedback": "The suite appears as a key term."
+      },
+      {
+        "id": "d",
+        "text": "Power-On Self-Test",
+        "feedback": "POST belongs to the system software terms."
+      }
+    ]
+  },
+  {
+    "id": "c5-s107-1",
+    "chapter": 5,
+    "slide": 107,
+    "page": 318,
+    "important": true,
+    "topic": "Internet technologies",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "Voice over IP appears beside Intranet and Wi-Fi in the chapter’s Internet technologies vocabulary.",
+    "hint": "Recall the technology used for voice over digital networks.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. VoIP, Intranet and Wi-Fi appear in the same key-terms list."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. VoIP, Intranet and Wi-Fi appear in the same key-terms list."
+      }
+    ]
+  },
+  {
+    "id": "c5-s108-1",
+    "chapter": 5,
+    "slide": 108,
+    "page": 319,
+    "important": true,
+    "topic": "Web content vocabulary",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which terms appear in the chapter’s Web Application key-terms group?",
+    "hint": "The slide groups types of web content and application vocabulary.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Blog",
+        "feedback": "The term appears in the Web Application group."
+      },
+      {
+        "id": "b",
+        "text": "Wiki",
+        "feedback": "The term appears with Blog and related terms."
+      },
+      {
+        "id": "c",
+        "text": "Podcast",
+        "feedback": "Podcasts appear in the same group."
+      },
+      {
+        "id": "d",
+        "text": "CMOS",
+        "feedback": "CMOS was covered earlier in the system software group."
+      }
+    ]
+  },
+  {
+    "id": "c5-s134-1",
+    "chapter": 5,
+    "slide": 134,
+    "page": 345,
+    "important": true,
+    "topic": "Browser vocabulary",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The browser key-terms slide pairs browser extensions with client-side scripting as topics.",
+    "hint": "Scan the first set of web browser vocabulary.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Both terms are listed on slide 134."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Both terms are listed on slide 134."
+      }
+    ]
+  },
+  {
+    "id": "c5-s135-1",
+    "chapter": 5,
+    "slide": 135,
+    "page": 346,
+    "important": true,
+    "topic": "Browser vocabulary",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which browser-related terms appear on the second key-terms slide in the Web section?",
+    "hint": "This vocabulary group covers stored content, traffic mediation and pop-ups.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Caching",
+        "feedback": "Caching is in the second list."
+      },
+      {
+        "id": "b",
+        "text": "Proxy server",
+        "feedback": "The list includes proxy server."
+      },
+      {
+        "id": "c",
+        "text": "Pop-up blocker",
+        "feedback": "Pop-up blocker is also listed."
+      },
+      {
+        "id": "d",
+        "text": "Firmware",
+        "feedback": "Firmware is earlier system software vocabulary."
+      }
+    ]
+  },
+  {
+    "id": "c5-s6-2",
+    "chapter": 5,
+    "slide": 6,
+    "page": 217,
+    "important": true,
+    "topic": "Operating system interfaces",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which interface lets a user select an on-screen control by tapping it?",
+    "hint": "Focus on the input device described in the definition.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Graphical user interface",
+        "feedback": "The definition explicitly includes touch input on visual controls."
+      },
+      {
+        "id": "b",
+        "text": "A command line only",
+        "feedback": "The chapter’s CLI example enters commands as text with a keyboard."
+      },
+      {
+        "id": "c",
+        "text": "A disk management service",
+        "feedback": "This is a maintenance role, not the interaction style."
+      },
+      {
+        "id": "d",
+        "text": "Firmware settings stored in CMOS",
+        "feedback": "Stored settings do not provide the interface described."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c5-s8-2",
+    "chapter": 5,
+    "slide": 8,
+    "page": 219,
+    "important": true,
+    "topic": "Windows settings",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The Settings app in Windows 10 can be used to customize both how the computer looks and how it functions.",
+    "hint": "Consider whether its scope is limited to visual appearance.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The course defines it for appearance and behavior settings."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The course defines it for appearance and behavior settings."
+      }
+    ]
+  },
+  {
+    "id": "c5-s9-2",
+    "chapter": 5,
+    "slide": 9,
+    "page": 220,
+    "important": true,
+    "topic": "Windows configuration tools",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match the Windows update or configuration item to its purpose.",
+    "hint": "Separate the update feature, the settings repository and the utility that can edit it.",
+    "pairs": [
+      {
+        "left": "Windows Update",
+        "right": "Keeps the operating system updated",
+        "feedback": "This is the operating-system update feature."
+      },
+      {
+        "left": "Windows Registry",
+        "right": "Stores settings for the OS and other programs",
+        "feedback": "The registry is a configuration database."
+      },
+      {
+        "left": "Registry Editor",
+        "right": "Allows viewing and changing registry keys",
+        "feedback": "The utility operates on the settings in the registry."
+      }
+    ]
+  },
+  {
+    "id": "c5-s13-1",
+    "chapter": 5,
+    "slide": 13,
+    "page": 224,
+    "important": false,
+    "topic": "Operating system functions",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which roles appear on the operating system overview slide?",
+    "hint": "Look for shared responsibilities across programs and hardware.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Process and memory management",
+        "feedback": "These are identified as OS roles."
+      },
+      {
+        "id": "b",
+        "text": "Interface between applications and hardware",
+        "feedback": "The OS mediates that communication."
+      },
+      {
+        "id": "c",
+        "text": "Access control",
+        "feedback": "The slide includes protection and access control."
+      },
+      {
+        "id": "d",
+        "text": "Designing presentation slides for the user",
+        "feedback": "Slide design is an application task."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c5-s20-2",
+    "chapter": 5,
+    "slide": 20,
+    "page": 231,
+    "important": true,
+    "topic": "Hardware and software interface",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The lecture says hardware’s physical signals are passed straight to application software without the operating system mediating.",
+    "hint": "Track how the two sides represent data.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. The OS passes data in a way the software understands and sends application instructions to the hardware."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. The OS passes data in a way the software understands and sends application instructions to the hardware."
+      }
+    ]
+  },
+  {
+    "id": "c5-s22-2",
+    "chapter": 5,
+    "slide": 22,
+    "page": 233,
+    "important": true,
+    "topic": "Windows file management",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which actions are available in the File Explorer example?",
+    "hint": "The interface manages file and folder objects.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Create files and folders",
+        "feedback": "The slide lists creation."
+      },
+      {
+        "id": "b",
+        "text": "Rename files and folders",
+        "feedback": "The slide lists renaming."
+      },
+      {
+        "id": "c",
+        "text": "Delete files and folders",
+        "feedback": "The slide provides deletion among the actions."
+      },
+      {
+        "id": "d",
+        "text": "Change the CPU instruction set",
+        "feedback": "File Explorer does not change processor architecture."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c5-s23-3",
+    "chapter": 5,
+    "slide": 23,
+    "page": 234,
+    "important": true,
+    "topic": "Process scheduling",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "When multiple processes are ready, the operating system makes sure each is sent to the CPU in an orderly way.",
+    "hint": "Consider what mediates the work of several running programs.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide identifies orderly dispatch to the processor as process management."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide identifies orderly dispatch to the processor as process management."
+      }
+    ]
+  },
+  {
+    "id": "c5-s26-2",
+    "chapter": 5,
+    "slide": 26,
+    "page": 237,
+    "important": true,
+    "topic": "Device management",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The device management slide treats hardware communication as bidirectional.",
+    "hint": "Think about both receiving data and issuing commands.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The OS interprets instructions from hardware and sends instructions to it."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The OS interprets instructions from hardware and sends instructions to it."
+      }
+    ]
+  },
+  {
+    "id": "c5-s27-2",
+    "chapter": 5,
+    "slide": 27,
+    "page": 238,
+    "important": true,
+    "topic": "Access control",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "In the course’s least-privilege example, a compromised user account initially exposes whatever permissions that account already has.",
+    "hint": "Focus on why permissions should be limited before a security problem occurs.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture explains that limiting the account’s rights limits access available through that account."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture explains that limiting the account’s rights limits access available through that account."
+      }
+    ]
+  },
+  {
+    "id": "c5-s34-2",
+    "chapter": 5,
+    "slide": 34,
+    "page": 245,
+    "important": true,
+    "topic": "Windows Registry",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture describes changes to settings such as computer power options as an example of what can be recorded in the Windows Registry.",
+    "hint": "Think of persistent operating-system and program settings.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. A power setting is one of the examples in the slide."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. A power setting is one of the examples in the slide."
+      }
+    ]
+  },
+  {
+    "id": "c5-s37-2",
+    "chapter": 5,
+    "slide": 37,
+    "page": 248,
+    "important": true,
+    "topic": "Registry example",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "How does the lecture reverse the clock-seconds example?",
+    "hint": "Find the original disabled value in the procedure.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Set ShowSecondsInSystemClock back to 0 and restart.",
+        "feedback": "The lecture gives this as the way to switch off the change."
+      },
+      {
+        "id": "b",
+        "text": "Rename the value and set it to 1.",
+        "feedback": "One enables the option in the example."
+      },
+      {
+        "id": "c",
+        "text": "Clear all registry keys.",
+        "feedback": "The procedure calls for a particular value only."
+      },
+      {
+        "id": "d",
+        "text": "Move the setting to an optical disc.",
+        "feedback": "No optical storage change is involved."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c5-s41-1",
+    "chapter": 5,
+    "slide": 41,
+    "page": 252,
+    "important": true,
+    "topic": "System settings and software vocabulary",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which terms appear in the key-terms list before this chapter explains boot technologies?",
+    "hint": "The introduction groups system software and two Windows terms.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Windows Settings App",
+        "feedback": "This is in the first Computer Software key-terms list."
+      },
+      {
+        "id": "b",
+        "text": "Windows 10 App",
+        "feedback": "This is listed alongside Windows Settings App."
+      },
+      {
+        "id": "c",
+        "text": "Firmware",
+        "feedback": "Firmware appears with drivers and utilities."
+      },
+      {
+        "id": "d",
+        "text": "DNS",
+        "feedback": "This appears in the Web vocabulary later in the chapter."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c5-s42-1",
+    "chapter": 5,
+    "slide": 42,
+    "page": 253,
+    "important": true,
+    "topic": "Boot and virtualization vocabulary",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "In the key-terms list, what does CMOS stand for?",
+    "hint": "The initials name a semiconductor technology.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complementary metal-oxide-semiconductor",
+        "feedback": "This is the expansion used in the following definition slide."
+      },
+      {
+        "id": "b",
+        "text": "Common motherboard operating system",
+        "feedback": "This is not the expansion of CMOS."
+      },
+      {
+        "id": "c",
+        "text": "Central memory operation supervisor",
+        "feedback": "This wording does not appear in the definition."
+      },
+      {
+        "id": "d",
+        "text": "Computer maintenance optical storage",
+        "feedback": "This is unrelated to the CMOS chip."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c5-s47-2",
+    "chapter": 5,
+    "slide": 47,
+    "page": 258,
+    "important": true,
+    "topic": "Utility software",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each utility to the particular maintenance result the slide describes.",
+    "hint": "Identify which utility copies, shrinks, locates or scans.",
+    "pairs": [
+      {
+        "left": "Backup software",
+        "right": "Copies files to another location",
+        "feedback": "The copy makes restoration possible after storage failure."
+      },
+      {
+        "left": "Compression software",
+        "right": "Reduces the size of files",
+        "feedback": "Smaller files take up less storage and are easier to transfer."
+      },
+      {
+        "left": "Disk cleaner",
+        "right": "Finds unnecessary files",
+        "feedback": "Cleanup helps when the drive is full."
+      },
+      {
+        "left": "Antivirus software",
+        "right": "Scans for malicious code",
+        "feedback": "The course gives this as a utility for system protection."
+      }
+    ]
+  },
+  {
+    "id": "c5-s49-2",
+    "chapter": 5,
+    "slide": 49,
+    "page": 260,
+    "important": true,
+    "topic": "Firmware examples",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which devices are included in the firmware examples?",
+    "hint": "Think beyond desktop and laptop systems.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Game consoles",
+        "feedback": "Consoles are listed."
+      },
+      {
+        "id": "b",
+        "text": "Automobiles",
+        "feedback": "The lecture includes cars among devices with firmware."
+      },
+      {
+        "id": "c",
+        "text": "Printers",
+        "feedback": "Printers are an example of hardware with firmware."
+      },
+      {
+        "id": "d",
+        "text": "Word-processing documents",
+        "feedback": "A document is data, not hardware running firmware."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c5-s52-1",
+    "chapter": 5,
+    "slide": 52,
+    "page": 263,
+    "important": false,
+    "topic": "Desktop application shortcuts",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which Windows locations are given as places to pin applications?",
+    "hint": "Recall the two visible locations in the learning objectives.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Start menu",
+        "feedback": "The overview lists pinning items to Start."
+      },
+      {
+        "id": "b",
+        "text": "Taskbar",
+        "feedback": "It also lists pinning items to the taskbar."
+      },
+      {
+        "id": "c",
+        "text": "Windows Registry root",
+        "feedback": "The skill overview is describing interface shortcuts."
+      },
+      {
+        "id": "d",
+        "text": "An email inbox",
+        "feedback": "Inbox folders are not Windows pinning locations."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c5-s54-1",
+    "chapter": 5,
+    "slide": 54,
+    "page": 265,
+    "important": true,
+    "topic": "Application distribution vocabulary",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which key term refers to a platform for finding and obtaining apps, independent of the type of app selected?",
+    "hint": "Distinguish the distribution channel from the software it offers.",
+    "options": [
+      {
+        "id": "a",
+        "text": "App Store",
+        "feedback": "The application software vocabulary names the distribution platform; the next definitions explain its role."
+      },
+      {
+        "id": "b",
+        "text": "Windows Application",
+        "feedback": "This names a category of program, not a distribution service."
+      },
+      {
+        "id": "c",
+        "text": "Business Software",
+        "feedback": "This names software for specialized business tasks."
+      },
+      {
+        "id": "d",
+        "text": "Netiquette",
+        "feedback": "This is etiquette for network communication."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c5-s55-2",
+    "chapter": 5,
+    "slide": 55,
+    "page": 266,
+    "important": true,
+    "topic": "Application selection",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "A team needs to work on one shared document and discuss changes together. Which software category best fits both needs?",
+    "hint": "Focus on the involvement of several team members, not the file’s format.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Collaboration software",
+        "feedback": "This category supports sharing and working with information among team members."
+      },
+      {
+        "id": "b",
+        "text": "Device management",
+        "feedback": "This handles connected hardware."
+      },
+      {
+        "id": "c",
+        "text": "Firmware",
+        "feedback": "This tells a device how to work."
+      },
+      {
+        "id": "d",
+        "text": "Disk cleanup software",
+        "feedback": "This helps reclaim local storage."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c5-s57-2",
+    "chapter": 5,
+    "slide": 57,
+    "page": 268,
+    "important": true,
+    "topic": "App stores",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The app store definition allows a mix of free and paid downloads.",
+    "hint": "Think about whether the slide limits app stores to one payment model.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide says many apps are free and others must be purchased."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide says many apps are free and others must be purchased."
+      }
+    ]
+  },
+  {
+    "id": "c5-s77-2",
+    "chapter": 5,
+    "slide": 77,
+    "page": 288,
+    "important": true,
+    "topic": "Collaboration methods",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each collaboration method with a task it directly supports.",
+    "hint": "Think about communicating in real time or editing together.",
+    "pairs": [
+      {
+        "left": "Instant messaging",
+        "right": "Exchange short live messages",
+        "feedback": "The collaboration list includes immediate messaging."
+      },
+      {
+        "left": "Collaborative editing",
+        "right": "Revise a shared file together",
+        "feedback": "This supports team updates to content."
+      },
+      {
+        "left": "Webinar",
+        "right": "Attend a remotely delivered presentation",
+        "feedback": "A webinar is an online seminar or presentation."
+      }
+    ]
+  },
+  {
+    "id": "c5-s90-1",
+    "chapter": 5,
+    "slide": 90,
+    "page": 301,
+    "important": false,
+    "topic": "Software troubleshooting",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which Task Manager activities are included in the section’s skill overview?",
+    "hint": "Think about running programs and startup configuration.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Close an unresponsive app",
+        "feedback": "Stopping a program is a named task."
+      },
+      {
+        "id": "b",
+        "text": "View running processes",
+        "feedback": "The overview lists inspecting processes."
+      },
+      {
+        "id": "c",
+        "text": "Prevent apps from running at startup",
+        "feedback": "Startup management appears in the overview."
+      },
+      {
+        "id": "d",
+        "text": "Change display resolution",
+        "feedback": "The relevant control belongs to display settings."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c5-s93-2",
+    "chapter": 5,
+    "slide": 93,
+    "page": 304,
+    "important": true,
+    "topic": "Software troubleshooting",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The troubleshooting definition describes a malicious software infection as an ordinary slowdown that cannot compromise security.",
+    "hint": "Think about why the software is considered malicious.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. The slide describes malicious software as capable of harm and a security compromise."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. The slide describes malicious software as capable of harm and a security compromise."
+      }
+    ]
+  },
+  {
+    "id": "c5-s102-1",
+    "chapter": 5,
+    "slide": 102,
+    "page": 313,
+    "important": false,
+    "topic": "Technical support escalation",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What happens when a level-one support technician cannot resolve the help-desk issue in the slide’s workflow?",
+    "hint": "Decide whether the ticket remains at the same skill level.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Escalate the ticket to a higher level of support.",
+        "feedback": "The course sends unresolved issues to more advanced support."
+      },
+      {
+        "id": "b",
+        "text": "Delete the ticket and its description.",
+        "feedback": "The process preserves the ticket for follow-up."
+      },
+      {
+        "id": "c",
+        "text": "Automatically reinstall all software.",
+        "feedback": "This is not the escalation workflow described."
+      },
+      {
+        "id": "d",
+        "text": "Create a new browser cookie.",
+        "feedback": "Cookies are unrelated to the help-desk workflow."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c5-s110-2",
+    "chapter": 5,
+    "slide": 110,
+    "page": 321,
+    "important": true,
+    "topic": "Domain name resolution",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The DNS definition describes names as a user-friendly way to reference network resources that have numerical IP addresses.",
+    "hint": "Identify why hostnames are useful.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. DNS associates a readable name with an address for accessing the resource."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. DNS associates a readable name with an address for accessing the resource."
+      }
+    ]
+  },
+  {
+    "id": "c5-s111-2",
+    "chapter": 5,
+    "slide": 111,
+    "page": 322,
+    "important": true,
+    "topic": "Intranets",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "A private intranet must have a public Internet connection according to the lecture.",
+    "hint": "Check the relationship between using Internet technologies and being connected to the public network.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. The slide says an intranet may or may not be connected to the Internet."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. The slide says an intranet may or may not be connected to the Internet."
+      }
+    ]
+  },
+  {
+    "id": "c5-s112-2",
+    "chapter": 5,
+    "slide": 112,
+    "page": 323,
+    "important": false,
+    "topic": "Internet of Things",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which connected physical items appear in the IoT definition?",
+    "hint": "Select everyday or environmental devices named in the slide.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Refrigerators",
+        "feedback": "The slide names refrigerators."
+      },
+      {
+        "id": "b",
+        "text": "Streetlights",
+        "feedback": "Connected streetlights are an example."
+      },
+      {
+        "id": "c",
+        "text": "Environmental tracking systems",
+        "feedback": "These appear in the same definition."
+      },
+      {
+        "id": "d",
+        "text": "A podcast episode",
+        "feedback": "An episode is media content rather than a physical sensing device."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c5-s126-1",
+    "chapter": 5,
+    "slide": 126,
+    "page": 337,
+    "important": false,
+    "topic": "Internet and Web",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The visual summary equates the Web with content and the Internet with infrastructure.",
+    "hint": "Think about which one delivers the other.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide explicitly pairs Web with content and Internet with infrastructure."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide explicitly pairs Web with content and Internet with infrastructure."
+      }
+    ]
+  },
+  {
+    "id": "c5-s128-1",
+    "chapter": 5,
+    "slide": 128,
+    "page": 339,
+    "important": false,
+    "topic": "Internet mail clients",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide distinguishes browser-based webmail from desktop mail that does not use the Web.",
+    "hint": "Consider that different services can use the Internet without Web pages.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture shows webmail as using the Web and presents desktop mail as a contrasting example."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture shows webmail as using the Web and presents desktop mail as a contrasting example."
+      }
+    ]
+  },
+  {
+    "id": "c5-s136-2",
+    "chapter": 5,
+    "slide": 136,
+    "page": 347,
+    "important": true,
+    "topic": "Web searches",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which is the example of a web search in the lecture’s glossary?",
+    "hint": "Look for an action that finds web content rather than stores or modifies it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using a search engine in the browser",
+        "feedback": "The definition gives search engine sites as common examples."
+      },
+      {
+        "id": "b",
+        "text": "Saving past web images locally",
+        "feedback": "This describes a type of browser caching."
+      },
+      {
+        "id": "c",
+        "text": "Installing a new browser extension",
+        "feedback": "An extension adds features."
+      },
+      {
+        "id": "d",
+        "text": "Choosing a desktop wallpaper",
+        "feedback": "This is an operating-system appearance task."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c5-s137-2",
+    "chapter": 5,
+    "slide": 137,
+    "page": 348,
+    "important": true,
+    "topic": "Browser caching",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "A browser cache can hold sounds and web pages in addition to images.",
+    "hint": "Recall the range of resources the slide lists.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The caching definition includes images, sounds, web pages and other information."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The caching definition includes images, sounds, web pages and other information."
+      }
+    ]
+  },
+  {
+    "id": "c5-s138-2",
+    "chapter": 5,
+    "slide": 138,
+    "page": 349,
+    "important": true,
+    "topic": "Proxy rules",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The proxy-server definition says the intermediary can apply rules to decide which Internet traffic it allows.",
+    "hint": "Consider whether it simply passes all requests through.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The definition explicitly gives filtering rules as a capability of a proxy."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The definition explicitly gives filtering rules as a capability of a proxy."
+      }
+    ]
+  },
+  {
+    "id": "c5-s23-4",
+    "chapter": 5,
+    "slide": 23,
+    "page": 234,
+    "important": true,
+    "topic": "Memory leak recovery",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The slide says an operating system may stop a malfunctioning process to keep it from continuing to tie up resources.",
+    "hint": "Consider what happens when a process fails to release memory.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. Terminating the process is the protective action described for a memory leak."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. Terminating the process is the protective action described for a memory leak."
+      }
+    ]
+  },
+  {
+    "id": "c5-s28-2",
+    "chapter": 5,
+    "slide": 28,
+    "page": 239,
+    "important": true,
+    "topic": "Permission groups",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Several employees with the same job need identical Windows permissions. Which arrangement fits the lecture recommendation?",
+    "hint": "Think about assigning rights once and adding the appropriate users.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Grant the rights to a group and assign users to that group.",
+        "feedback": "The slide gives group-based assignment as a way to save administrative effort."
+      },
+      {
+        "id": "b",
+        "text": "Give each employee unrestricted administrator access.",
+        "feedback": "This grants unnecessary privileges."
+      },
+      {
+        "id": "c",
+        "text": "Require all staff to share one account.",
+        "feedback": "The slide describes a group of distinct users rather than a shared identity."
+      },
+      {
+        "id": "d",
+        "text": "Put all the needed file names in the SSID.",
+        "feedback": "Changing the wireless name does not assign rights."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c5-s37-3",
+    "chapter": 5,
+    "slide": 37,
+    "page": 248,
+    "important": true,
+    "topic": "Registry example",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The clock example places ShowSecondsInSystemClock under a current-user path rather than the registry root for all Windows machines.",
+    "hint": "Check where the named path begins.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The example begins with HKEY_CURRENT_USER and goes to the Advanced key under Explorer."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The example begins with HKEY_CURRENT_USER and goes to the Advanced key under Explorer."
+      }
+    ]
+  },
+  {
+    "id": "c5-s45-2",
+    "chapter": 5,
+    "slide": 45,
+    "page": 256,
+    "important": true,
+    "topic": "Startup UEFI comparison",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which advantages does the lecture name in its description of UEFI?",
+    "hint": "Choose startup and disk-support improvements mentioned in the definition.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Faster booting",
+        "feedback": "The slide names faster booting."
+      },
+      {
+        "id": "b",
+        "text": "Support for larger hard drives",
+        "feedback": "This is a second stated advantage."
+      },
+      {
+        "id": "c",
+        "text": "More security features",
+        "feedback": "The slide includes this benefit in its description."
+      },
+      {
+        "id": "d",
+        "text": "Automatic repair of all user documents",
+        "feedback": "The UEFI definition does not include document repair."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c5-s56-2",
+    "chapter": 5,
+    "slide": 56,
+    "page": 267,
+    "important": true,
+    "topic": "Business software classification",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Database management and customer relationship management appear as business software examples in the definitions.",
+    "hint": "Identify specialized applications used in organizational work.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide includes database management and CRM in the business software category."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide includes database management and CRM in the business software category."
+      }
+    ]
+  },
+  {
+    "id": "c5-s56-3",
+    "chapter": 5,
+    "slide": 56,
+    "page": 267,
+    "important": true,
+    "topic": "Collaboration conduct",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which activity most directly applies the idea of netiquette in a discussion board?",
+    "hint": "Think about appropriate conduct while communicating online.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Responding to another participant respectfully and staying on topic",
+        "feedback": "Netiquette concerns behavior on computer networks."
+      },
+      {
+        "id": "b",
+        "text": "Adding hardware memory for faster processing",
+        "feedback": "This changes hardware, not conduct online."
+      },
+      {
+        "id": "c",
+        "text": "Scheduling an automated system backup",
+        "feedback": "This is a utility function."
+      },
+      {
+        "id": "d",
+        "text": "Choosing a primary key for a customer table",
+        "feedback": "That is a database structure decision."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c5-s109-2",
+    "chapter": 5,
+    "slide": 109,
+    "page": 320,
+    "important": true,
+    "topic": "ISP roles",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The ISP definition includes providing Internet access both to individuals and to businesses.",
+    "hint": "Check whether this service is limited to one group of users.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slides explicitly include both types of customers."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slides explicitly include both types of customers."
+      }
+    ]
+  }
+]

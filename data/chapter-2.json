@@ -1,0 +1,1643 @@
+[
+  {
+    "id": "c2-s3-1",
+    "chapter": 2,
+    "slide": 3,
+    "page": 29,
+    "important": false,
+    "topic": "Number systems",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The chapter lists binary as the number system used by computers to represent data.",
+    "hint": "Think of the system that uses only two digit values.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Computers represent data in binary."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Computers represent data in binary."
+      }
+    ]
+  },
+  {
+    "id": "c2-s4-1",
+    "chapter": 2,
+    "slide": 4,
+    "page": 30,
+    "important": false,
+    "topic": "Number bases",
+    "difficulty": "easy",
+    "type": "matching",
+    "prompt": "Match each named number system to its base.",
+    "hint": "Count the number of digit values in each system.",
+    "pairs": [
+      {
+        "left": "Binary",
+        "right": "2",
+        "feedback": "Binary uses two values."
+      },
+      {
+        "left": "Octal",
+        "right": "8",
+        "feedback": "Octal has base eight."
+      },
+      {
+        "left": "Decimal",
+        "right": "10",
+        "feedback": "Decimal has base ten."
+      },
+      {
+        "left": "Hexadecimal",
+        "right": "16",
+        "feedback": "Hexadecimal has base sixteen."
+      }
+    ]
+  },
+  {
+    "id": "c2-s5-1",
+    "chapter": 2,
+    "slide": 5,
+    "page": 31,
+    "important": false,
+    "topic": "Binary counting",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which binary numeral corresponds to decimal 7 in the counting table?",
+    "hint": "Use the places of value 4, 2, and 1.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "111",
+        "feedback": "Four plus two plus one equals seven."
+      },
+      {
+        "id": "b",
+        "text": "110",
+        "feedback": "This omits the one and represents six."
+      },
+      {
+        "id": "c",
+        "text": "101",
+        "feedback": "This omits the two and represents five."
+      },
+      {
+        "id": "d",
+        "text": "100",
+        "feedback": "Only the fours position is set."
+      }
+    ]
+  },
+  {
+    "id": "c2-s6-1",
+    "chapter": 2,
+    "slide": 6,
+    "page": 32,
+    "important": false,
+    "topic": "Hexadecimal digits",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which symbols appear as individual hexadecimal digits for values greater than decimal 9?",
+    "hint": "The base extends beyond the ten decimal digits.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A",
+        "feedback": "The table uses A for decimal 10."
+      },
+      {
+        "id": "b",
+        "text": "C",
+        "feedback": "The table uses C for decimal 12."
+      },
+      {
+        "id": "c",
+        "text": "F",
+        "feedback": "The table uses F for decimal 15."
+      },
+      {
+        "id": "d",
+        "text": "G",
+        "feedback": "The digit sequence stops at F."
+      }
+    ]
+  },
+  {
+    "id": "c2-s7-1",
+    "chapter": 2,
+    "slide": 7,
+    "page": 33,
+    "important": false,
+    "topic": "Cross-base notation",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The numeral 20 in octal denotes the same quantity as 20 in decimal.",
+    "hint": "Apply the base-eight weight to the left digit.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. Octal 20 equals two times eight, or decimal 16."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. Octal 20 equals two times eight, or decimal 16."
+      }
+    ]
+  },
+  {
+    "id": "c2-s9-1",
+    "chapter": 2,
+    "slide": 9,
+    "page": 35,
+    "important": false,
+    "topic": "Equivalent representations",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which representations are equivalent to decimal 25 in the slide’s example?",
+    "hint": "Use the quick example to compare the same quantity across bases.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "11001 in binary",
+        "feedback": "Sixteen plus eight plus one equals 25."
+      },
+      {
+        "id": "b",
+        "text": "31 in octal",
+        "feedback": "Three times eight plus one equals 25."
+      },
+      {
+        "id": "c",
+        "text": "19 in hexadecimal",
+        "feedback": "Sixteen plus nine equals 25."
+      },
+      {
+        "id": "d",
+        "text": "25 in octal",
+        "feedback": "Two times eight plus five equals 21."
+      }
+    ]
+  },
+  {
+    "id": "c2-s11-1",
+    "chapter": 2,
+    "slide": 11,
+    "page": 37,
+    "important": false,
+    "topic": "Place value",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "In the decimal numeral 125, what is the contribution of the digit 2?",
+    "hint": "Identify the place occupied by 2.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "20",
+        "feedback": "The digit occupies the tens place, so 2 × 10 is 20."
+      },
+      {
+        "id": "b",
+        "text": "2",
+        "feedback": "That would be the contribution in the ones place."
+      },
+      {
+        "id": "c",
+        "text": "200",
+        "feedback": "That would require 2 to occupy the hundreds place."
+      },
+      {
+        "id": "d",
+        "text": "100",
+        "feedback": "This is the contribution of the digit 1."
+      }
+    ]
+  },
+  {
+    "id": "c2-s13-1",
+    "chapter": 2,
+    "slide": 13,
+    "page": 39,
+    "important": false,
+    "topic": "Binary positional weight",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "When converting binary to decimal, the rightmost bit is multiplied by 2 to the power 1.",
+    "hint": "Check where the position index begins.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The rightmost position is numbered zero, so its multiplier is 2 to the power zero."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The rightmost position is numbered zero, so its multiplier is 2 to the power zero."
+      }
+    ]
+  },
+  {
+    "id": "c2-s14-1",
+    "chapter": 2,
+    "slide": 14,
+    "page": 40,
+    "important": false,
+    "topic": "Binary to decimal",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What is 101011 in decimal?",
+    "hint": "Add only the powers of two under the set bits.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "43",
+        "feedback": "The set bits contribute 32, 8, 2 and 1."
+      },
+      {
+        "id": "b",
+        "text": "42",
+        "feedback": "This ignores the rightmost 1."
+      },
+      {
+        "id": "c",
+        "text": "35",
+        "feedback": "This ignores the 8 represented by the fourth bit from the right."
+      },
+      {
+        "id": "d",
+        "text": "47",
+        "feedback": "This incorrectly adds 4 for a zero bit."
+      }
+    ]
+  },
+  {
+    "id": "c2-s16-1",
+    "chapter": 2,
+    "slide": 16,
+    "page": 42,
+    "important": false,
+    "topic": "Octal positional weight",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "When converting octal digits to decimal, each digit is weighted by a power of 8.",
+    "hint": "Use the base of the original numeral.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The procedure multiplies each digit by 8 raised to that digit’s position."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The procedure multiplies each digit by 8 raised to that digit’s position."
+      }
+    ]
+  },
+  {
+    "id": "c2-s17-1",
+    "chapter": 2,
+    "slide": 17,
+    "page": 43,
+    "important": false,
+    "topic": "Octal to decimal",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What is 724 in base 8 when written in decimal?",
+    "hint": "Expand the numeral using weights 64, 8, and 1.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "468",
+        "feedback": "Seven times 64 plus two times 8 plus four equals 468."
+      },
+      {
+        "id": "b",
+        "text": "464",
+        "feedback": "This omits the 4 in the ones place."
+      },
+      {
+        "id": "c",
+        "text": "448",
+        "feedback": "This includes the contribution of the leading 7 only."
+      },
+      {
+        "id": "d",
+        "text": "724",
+        "feedback": "Reading it as decimal assumes base-ten place values."
+      }
+    ]
+  },
+  {
+    "id": "c2-s20-1",
+    "chapter": 2,
+    "slide": 20,
+    "page": 46,
+    "important": false,
+    "topic": "Hexadecimal to decimal",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What is ABC in hexadecimal when expressed in decimal?",
+    "hint": "Use A = 10, B = 11, and C = 12 with hexadecimal place values.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "2748",
+        "feedback": "Ten times 256 plus eleven times 16 plus twelve equals 2748."
+      },
+      {
+        "id": "b",
+        "text": "2736",
+        "feedback": "This omits the contribution of C."
+      },
+      {
+        "id": "c",
+        "text": "2560",
+        "feedback": "This includes only the leading digit’s contribution."
+      },
+      {
+        "id": "d",
+        "text": "2752",
+        "feedback": "This treats C as 16 rather than 12."
+      }
+    ]
+  },
+  {
+    "id": "c2-s22-1",
+    "chapter": 2,
+    "slide": 22,
+    "page": 48,
+    "important": false,
+    "topic": "Repeated division",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The first remainder when repeatedly dividing a decimal integer by 2 becomes the least-significant binary bit.",
+    "hint": "Think about which end the remainders start building.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The first remainder is bit 0, the least-significant bit."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The first remainder is bit 0, the least-significant bit."
+      }
+    ]
+  },
+  {
+    "id": "c2-s23-1",
+    "chapter": 2,
+    "slide": 23,
+    "page": 49,
+    "important": false,
+    "topic": "Decimal to binary",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What binary numeral represents decimal 125 in the example?",
+    "hint": "The set bits below 128 contribute powers of two.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "1111101",
+        "feedback": "64 + 32 + 16 + 8 + 4 + 1 = 125."
+      },
+      {
+        "id": "b",
+        "text": "1111110",
+        "feedback": "This includes 2 in place of 1, giving 126."
+      },
+      {
+        "id": "c",
+        "text": "1111011",
+        "feedback": "This includes 2 in place of 4, giving 123."
+      },
+      {
+        "id": "d",
+        "text": "1110101",
+        "feedback": "This omits 8, giving 117."
+      }
+    ]
+  },
+  {
+    "id": "c2-s25-1",
+    "chapter": 2,
+    "slide": 25,
+    "page": 51,
+    "important": false,
+    "topic": "Octal to binary groups",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "Each octal digit can be represented by a group of four binary bits in the course’s octal conversion method.",
+    "hint": "Ask how many bits are needed to cover exactly eight possibilities.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The octal conversion uses groups of three bits."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The octal conversion uses groups of three bits."
+      }
+    ]
+  },
+  {
+    "id": "c2-s28-1",
+    "chapter": 2,
+    "slide": 28,
+    "page": 54,
+    "important": false,
+    "topic": "Hexadecimal to binary groups",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "How many bits does the slide assign to each hexadecimal digit during direct conversion?",
+    "hint": "Two to this power equals sixteen.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "4",
+        "feedback": "Four bits provide 16 possible patterns."
+      },
+      {
+        "id": "b",
+        "text": "3",
+        "feedback": "Three bits provide eight patterns, appropriate for octal."
+      },
+      {
+        "id": "c",
+        "text": "2",
+        "feedback": "Two bits provide four patterns."
+      },
+      {
+        "id": "d",
+        "text": "8",
+        "feedback": "Eight bits represent two hex digits, not one."
+      }
+    ]
+  },
+  {
+    "id": "c2-s31-1",
+    "chapter": 2,
+    "slide": 31,
+    "page": 57,
+    "important": false,
+    "topic": "Decimal to octal",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which operation begins each step of the illustrated decimal-to-octal method?",
+    "hint": "The target base determines the divisor.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Divide by 8 and retain the remainder",
+        "feedback": "Octal uses base eight, and the remainders form the output."
+      },
+      {
+        "id": "b",
+        "text": "Divide by 2 and retain the remainder",
+        "feedback": "This constructs a binary result."
+      },
+      {
+        "id": "c",
+        "text": "Divide by 10 and retain the remainder",
+        "feedback": "This extracts decimal digits."
+      },
+      {
+        "id": "d",
+        "text": "Divide by 16 and retain the remainder",
+        "feedback": "This constructs a hexadecimal result."
+      }
+    ]
+  },
+  {
+    "id": "c2-s35-1",
+    "chapter": 2,
+    "slide": 35,
+    "page": 61,
+    "important": false,
+    "topic": "Decimal to hexadecimal",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What is decimal 1234 when expressed in hexadecimal?",
+    "hint": "Consider the remainders 2, 13, and 4 in reverse order.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "4D2",
+        "feedback": "Four times 256 plus thirteen times 16 plus two equals 1234."
+      },
+      {
+        "id": "b",
+        "text": "2D4",
+        "feedback": "The remainders have been read in the wrong order."
+      },
+      {
+        "id": "c",
+        "text": "4C2",
+        "feedback": "C represents twelve, one less in the sixteens place."
+      },
+      {
+        "id": "d",
+        "text": "4D0",
+        "feedback": "This drops the units remainder."
+      }
+    ]
+  },
+  {
+    "id": "c2-s37-1",
+    "chapter": 2,
+    "slide": 37,
+    "page": 63,
+    "important": false,
+    "topic": "Binary to octal",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The binary-to-octal technique groups bits into threes starting at the right.",
+    "hint": "Begin grouping nearest the least-significant bit.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Right-to-left groups of three convert directly to octal digits."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Right-to-left groups of three convert directly to octal digits."
+      }
+    ]
+  },
+  {
+    "id": "c2-s41-1",
+    "chapter": 2,
+    "slide": 41,
+    "page": 67,
+    "important": false,
+    "topic": "Binary to hexadecimal",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which hexadecimal numeral corresponds to 1010111011 in binary?",
+    "hint": "Partition from the right into groups of four.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "2BB",
+        "feedback": "The groups 10, 1011 and 1011 represent 2, B and B."
+      },
+      {
+        "id": "b",
+        "text": "ABB",
+        "feedback": "The left group 10 is 2, not hexadecimal A."
+      },
+      {
+        "id": "c",
+        "text": "2BD",
+        "feedback": "The final group 1011 represents B, not D."
+      },
+      {
+        "id": "d",
+        "text": "BB2",
+        "feedback": "This reverses the group order."
+      }
+    ]
+  },
+  {
+    "id": "c2-s43-1",
+    "chapter": 2,
+    "slide": 43,
+    "page": 69,
+    "important": false,
+    "topic": "Conversion between octal and hexadecimal",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide recommends using binary as the intermediary when converting octal to hexadecimal.",
+    "hint": "Consider which number base supports direct groups for both systems.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Octal digits can be expanded into bits and those bits regrouped for hexadecimal."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Octal digits can be expanded into bits and those bits regrouped for hexadecimal."
+      }
+    ]
+  },
+  {
+    "id": "c2-s52-1",
+    "chapter": 2,
+    "slide": 52,
+    "page": 78,
+    "important": false,
+    "topic": "Decimal prefixes",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each decimal prefix with its base-ten power.",
+    "hint": "The decimal prefix slide uses powers of 10.",
+    "pairs": [
+      {
+        "left": "milli",
+        "right": "10⁻³",
+        "feedback": "Milli represents one thousandth."
+      },
+      {
+        "left": "micro",
+        "right": "10⁻⁶",
+        "feedback": "Micro represents one millionth."
+      },
+      {
+        "left": "kilo",
+        "right": "10³",
+        "feedback": "Kilo represents one thousand."
+      },
+      {
+        "left": "mega",
+        "right": "10⁶",
+        "feedback": "Mega represents one million."
+      }
+    ]
+  },
+  {
+    "id": "c2-s53-1",
+    "chapter": 2,
+    "slide": 53,
+    "page": 79,
+    "important": false,
+    "topic": "Binary prefixes",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "In the chapter’s base-2 table, what value does kilo represent?",
+    "hint": "Distinguish the binary table from the base-10 table.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "1,024",
+        "feedback": "The table gives kilo as 2¹⁰."
+      },
+      {
+        "id": "b",
+        "text": "1,000",
+        "feedback": "This is 10³, the base-ten kilo value."
+      },
+      {
+        "id": "c",
+        "text": "1,048,576",
+        "feedback": "This is 2²⁰, the table’s base-two mega value."
+      },
+      {
+        "id": "d",
+        "text": "512",
+        "feedback": "This is 2⁹, one power below 2¹⁰."
+      }
+    ]
+  },
+  {
+    "id": "c2-s56-1",
+    "chapter": 2,
+    "slide": 56,
+    "page": 82,
+    "important": false,
+    "topic": "ASCII",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "Standard seven-bit ASCII has 256 possible character codes.",
+    "hint": "The number of codes doubles for each bit.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. Seven bits give 2⁷, or 128, possible codes."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. Seven bits give 2⁷, or 128, possible codes."
+      }
+    ]
+  },
+  {
+    "id": "c2-s57-1",
+    "chapter": 2,
+    "slide": 57,
+    "page": 83,
+    "important": false,
+    "topic": "ASCII letters",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which decimal code range does the slide give for uppercase A–Z in ASCII?",
+    "hint": "Find the first and last values listed for capital letters.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "65–90",
+        "feedback": "These are the ASCII bounds for uppercase A–Z."
+      },
+      {
+        "id": "b",
+        "text": "48–57",
+        "feedback": "This is the digit range, not uppercase letters."
+      },
+      {
+        "id": "c",
+        "text": "97–122",
+        "feedback": "This is the lowercase letter range."
+      },
+      {
+        "id": "d",
+        "text": "0–127",
+        "feedback": "This is the full seven-bit code space."
+      }
+    ]
+  },
+  {
+    "id": "c2-s59-1",
+    "chapter": 2,
+    "slide": 59,
+    "page": 85,
+    "important": false,
+    "topic": "Decoding ASCII",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each binary group to the character shown in the ASCII example.",
+    "hint": "Convert the bit groups to decimal codes first.",
+    "pairs": [
+      {
+        "left": "0110110",
+        "right": "6",
+        "feedback": "The decimal value is 54, the code for the character 6."
+      },
+      {
+        "left": "1001101",
+        "right": "M",
+        "feedback": "The decimal value is 77, the code for uppercase M."
+      },
+      {
+        "left": "1111000",
+        "right": "x",
+        "feedback": "The decimal value is 120, the code for lowercase x."
+      }
+    ]
+  },
+  {
+    "id": "c2-s2-1",
+    "chapter": 2,
+    "slide": 2,
+    "page": 28,
+    "important": false,
+    "topic": "Number systems",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "What purpose does the introduction assign to a numbering system?",
+    "hint": "The illustration uses a quantity of students.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Representing quantities with a set of values",
+        "feedback": "The system supplies a common representation for quantities."
+      },
+      {
+        "id": "b",
+        "text": "Changing how folders are organized",
+        "feedback": "This is a file system task."
+      },
+      {
+        "id": "c",
+        "text": "Assigning database fields to a report",
+        "feedback": "This belongs to database design."
+      },
+      {
+        "id": "d",
+        "text": "Sending packets to a host",
+        "feedback": "This uses networking addresses."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s3-2",
+    "chapter": 2,
+    "slide": 3,
+    "page": 29,
+    "important": false,
+    "topic": "Number system applications",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The introductory slide lists octal and hexadecimal as additional number systems used in computing.",
+    "hint": "Think beyond the two systems discussed in the previous bullets.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide explicitly names both octal and hexadecimal as also used in computer systems."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide explicitly names both octal and hexadecimal as also used in computer systems."
+      }
+    ]
+  },
+  {
+    "id": "c2-s4-2",
+    "chapter": 2,
+    "slide": 4,
+    "page": 30,
+    "important": false,
+    "topic": "Base notation",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which digit would make the representation 5728 invalid if all four characters are intended as octal digits?",
+    "hint": "Find the largest allowed digit in base eight.",
+    "options": [
+      {
+        "id": "a",
+        "text": "8",
+        "feedback": "Octal permits digits 0 through 7."
+      },
+      {
+        "id": "b",
+        "text": "7",
+        "feedback": "Seven is the largest valid octal digit."
+      },
+      {
+        "id": "c",
+        "text": "5",
+        "feedback": "Five is valid in base eight."
+      },
+      {
+        "id": "d",
+        "text": "2",
+        "feedback": "Two is valid in base eight."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s6-2",
+    "chapter": 2,
+    "slide": 6,
+    "page": 32,
+    "important": false,
+    "topic": "Radix rollover",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "In two different bases, what comes immediately after octal 17 and hexadecimal F respectively?",
+    "hint": "Look for when each numeral must carry to another position.",
+    "options": [
+      {
+        "id": "a",
+        "text": "20 and 10",
+        "feedback": "The octal units digit carries after 7, and hexadecimal carries after F."
+      },
+      {
+        "id": "b",
+        "text": "18 and 10",
+        "feedback": "8 is not an octal digit."
+      },
+      {
+        "id": "c",
+        "text": "20 and G",
+        "feedback": "Hexadecimal digits end at F."
+      },
+      {
+        "id": "d",
+        "text": "21 and 11",
+        "feedback": "Both skip the first quantity after the carry."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s7-2",
+    "chapter": 2,
+    "slide": 7,
+    "page": 33,
+    "important": false,
+    "topic": "Cross-base counting",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which entries from the table represent decimal 19?",
+    "hint": "Compare the row for a single quantity across columns.",
+    "options": [
+      {
+        "id": "a",
+        "text": "10011 in binary",
+        "feedback": "16 + 2 + 1 gives 19."
+      },
+      {
+        "id": "b",
+        "text": "23 in octal",
+        "feedback": "2 × 8 + 3 gives 19."
+      },
+      {
+        "id": "c",
+        "text": "13 in hexadecimal",
+        "feedback": "1 × 16 + 3 gives 19."
+      },
+      {
+        "id": "d",
+        "text": "19 in hexadecimal",
+        "feedback": "1 × 16 + 9 gives 25."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c2-s19-1",
+    "chapter": 2,
+    "slide": 19,
+    "page": 45,
+    "important": false,
+    "topic": "Hexadecimal positional weight",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each position in a three-digit hexadecimal numeral to its weight.",
+    "hint": "The rightmost position is counted as position zero.",
+    "pairs": [
+      {
+        "left": "Left position",
+        "right": "256",
+        "feedback": "16 squared gives 256."
+      },
+      {
+        "left": "Middle position",
+        "right": "16",
+        "feedback": "16 to the first power gives 16."
+      },
+      {
+        "left": "Right position",
+        "right": "1",
+        "feedback": "16 to the zero power gives 1."
+      }
+    ]
+  },
+  {
+    "id": "c2-s26-1",
+    "chapter": 2,
+    "slide": 26,
+    "page": 52,
+    "important": false,
+    "topic": "Octal to binary",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "How is the zero in the middle of octal 705 represented when expanding each digit into bits?",
+    "hint": "It still occupies a complete octal digit position.",
+    "options": [
+      {
+        "id": "a",
+        "text": "As the full group 000",
+        "feedback": "Each octal digit must occupy three bit positions, including a middle zero."
+      },
+      {
+        "id": "b",
+        "text": "It is deleted.",
+        "feedback": "Deleting it would shift the value of the preceding 7."
+      },
+      {
+        "id": "c",
+        "text": "As 00",
+        "feedback": "Two bits would misalign the three-bit grouping."
+      },
+      {
+        "id": "d",
+        "text": "As 100",
+        "feedback": "This bit group represents octal 4."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s29-1",
+    "chapter": 2,
+    "slide": 29,
+    "page": 55,
+    "important": false,
+    "topic": "Hexadecimal to binary",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which grouped binary result represents hexadecimal 10AF?",
+    "hint": "Write four bits for each hex digit, including the internal zero.",
+    "options": [
+      {
+        "id": "a",
+        "text": "0001 0000 1010 1111",
+        "feedback": "The groups encode 1, 0, 10 and 15."
+      },
+      {
+        "id": "b",
+        "text": "0001 0000 1111 1010",
+        "feedback": "The A and F groups are swapped."
+      },
+      {
+        "id": "c",
+        "text": "0001 0000 1011 1110",
+        "feedback": "The last groups are B and E."
+      },
+      {
+        "id": "d",
+        "text": "0000 0001 1010 1111",
+        "feedback": "The two leading digits are transposed."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s32-1",
+    "chapter": 2,
+    "slide": 32,
+    "page": 58,
+    "important": false,
+    "topic": "Decimal to octal",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "When the decimal 1234 example produces successive remainders 2, 2, 3, and 2, what is the resulting octal number?",
+    "hint": "The first remainder goes on the right.",
+    "options": [
+      {
+        "id": "a",
+        "text": "2322",
+        "feedback": "Read the remainders from the last one back to the first."
+      },
+      {
+        "id": "b",
+        "text": "2232",
+        "feedback": "That is the original remainder order."
+      },
+      {
+        "id": "c",
+        "text": "2320",
+        "feedback": "The first remainder was 2, not zero."
+      },
+      {
+        "id": "d",
+        "text": "3222",
+        "feedback": "The last remainder becomes the leading 2."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s38-1",
+    "chapter": 2,
+    "slide": 38,
+    "page": 64,
+    "important": false,
+    "topic": "Binary to octal",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which octal result follows from binary groups 1, 011, 010 and 111?",
+    "hint": "Translate each group separately from the left after grouping from the right.",
+    "options": [
+      {
+        "id": "a",
+        "text": "1327",
+        "feedback": "The four groups are 1, 3, 2 and 7."
+      },
+      {
+        "id": "b",
+        "text": "1273",
+        "feedback": "This changes the ordering of three groups."
+      },
+      {
+        "id": "c",
+        "text": "1357",
+        "feedback": "010 represents 2, not 5."
+      },
+      {
+        "id": "d",
+        "text": "0327",
+        "feedback": "The leading binary 1 represents 1."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s44-1",
+    "chapter": 2,
+    "slide": 44,
+    "page": 70,
+    "important": false,
+    "topic": "Octal to hexadecimal",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What is octal 1076 in hexadecimal after the binary groups are regrouped into fours?",
+    "hint": "Keep the zero group while expanding the octal digits.",
+    "options": [
+      {
+        "id": "a",
+        "text": "23E",
+        "feedback": "The 3-bit groups form 001 000 111 110, which become 0010 0011 1110."
+      },
+      {
+        "id": "b",
+        "text": "236",
+        "feedback": "The final group 1110 represents E, not 6."
+      },
+      {
+        "id": "c",
+        "text": "32E",
+        "feedback": "The first two hexadecimal groups are reversed."
+      },
+      {
+        "id": "d",
+        "text": "1076",
+        "feedback": "Retaining the printed digits changes the value in base sixteen."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s48-1",
+    "chapter": 2,
+    "slide": 48,
+    "page": 74,
+    "important": false,
+    "topic": "Hexadecimal to octal",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What two operations convert a hexadecimal numeral to octal through binary?",
+    "hint": "Track the group sizes for the source and target bases.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expand hex digits into four bits, then regroup in threes from the right.",
+        "feedback": "Hex uses four bits per digit and octal uses three."
+      },
+      {
+        "id": "b",
+        "text": "Expand into three bits, then regroup in fours.",
+        "feedback": "This reverses the source and target group sizes."
+      },
+      {
+        "id": "c",
+        "text": "Expand into four bits and keep four-bit groups.",
+        "feedback": "That returns the hexadecimal grouping."
+      },
+      {
+        "id": "d",
+        "text": "Regroup the hexadecimal digits themselves in threes.",
+        "feedback": "The regrouping acts on binary bits."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s49-1",
+    "chapter": 2,
+    "slide": 49,
+    "page": 75,
+    "important": false,
+    "topic": "Hexadecimal to octal",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which octal numeral results from grouping the bits of hexadecimal 1F0C?",
+    "hint": "Work from the right and preserve the internal zero bits.",
+    "options": [
+      {
+        "id": "a",
+        "text": "17414",
+        "feedback": "The bit groups are 1, 111, 100, 001 and 100."
+      },
+      {
+        "id": "b",
+        "text": "17404",
+        "feedback": "The fourth group is 001, not 000."
+      },
+      {
+        "id": "c",
+        "text": "17412",
+        "feedback": "The last group is 100, not 010."
+      },
+      {
+        "id": "d",
+        "text": "14714",
+        "feedback": "The two middle groups are reversed."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s51-1",
+    "chapter": 2,
+    "slide": 51,
+    "page": 77,
+    "important": false,
+    "topic": "Checking conversions",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which values correspond to hexadecimal 1AF in the completed exercise?",
+    "hint": "Use the exercise’s decimal or binary column to check the others.",
+    "options": [
+      {
+        "id": "a",
+        "text": "431 in decimal",
+        "feedback": "256 + 160 + 15 = 431."
+      },
+      {
+        "id": "b",
+        "text": "110101111 in binary",
+        "feedback": "The groups 1, 1010 and 1111 encode 1AF."
+      },
+      {
+        "id": "c",
+        "text": "657 in octal",
+        "feedback": "6 × 64 + 5 × 8 + 7 is 431."
+      },
+      {
+        "id": "d",
+        "text": "451 in decimal",
+        "feedback": "This belongs to the separate 1C3 row."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c2-s52-2",
+    "chapter": 2,
+    "slide": 52,
+    "page": 78,
+    "important": false,
+    "topic": "Decimal prefixes",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match these base-ten quantity prefixes to their magnitudes.",
+    "hint": "Separate small fractional units from large multiples.",
+    "pairs": [
+      {
+        "left": "pico",
+        "right": "10⁻¹²",
+        "feedback": "Pico is one trillionth."
+      },
+      {
+        "left": "nano",
+        "right": "10⁻⁹",
+        "feedback": "Nano is one billionth."
+      },
+      {
+        "left": "giga",
+        "right": "10⁹",
+        "feedback": "Giga is one billion."
+      },
+      {
+        "left": "tera",
+        "right": "10¹²",
+        "feedback": "Tera is one trillion."
+      }
+    ]
+  },
+  {
+    "id": "c2-s53-2",
+    "chapter": 2,
+    "slide": 53,
+    "page": 79,
+    "important": false,
+    "topic": "Binary prefixes",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "According to the binary-prefix table, how many base-two kilo units are in one base-two mega unit?",
+    "hint": "Divide the two tabulated powers of two.",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,024",
+        "feedback": "2²⁰ divided by 2¹⁰ is 2¹⁰, or 1,024."
+      },
+      {
+        "id": "b",
+        "text": "1,000",
+        "feedback": "That ratio uses powers of ten."
+      },
+      {
+        "id": "c",
+        "text": "1,048,576",
+        "feedback": "That is the number of base units in one binary mega."
+      },
+      {
+        "id": "d",
+        "text": "512",
+        "feedback": "This is 2⁹, one power too small."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s56-2",
+    "chapter": 2,
+    "slide": 56,
+    "page": 82,
+    "important": false,
+    "topic": "Character codes",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which classes of symbols are discussed as representable in the ASCII set?",
+    "hint": "ASCII codes represent written characters as well as some nonprinting codes.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uppercase English letters",
+        "feedback": "The slide names upper-case letters."
+      },
+      {
+        "id": "b",
+        "text": "Lowercase English letters",
+        "feedback": "The slide also names lower-case letters."
+      },
+      {
+        "id": "c",
+        "text": "Numbers written as characters",
+        "feedback": "Digit characters are among the examples."
+      },
+      {
+        "id": "d",
+        "text": "Recorded speech samples",
+        "feedback": "ASCII represents characters, not encoded audio."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c2-s58-1",
+    "chapter": 2,
+    "slide": 58,
+    "page": 84,
+    "important": false,
+    "topic": "Decoding ASCII",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The illustrated lookup sequence goes from binary to a decimal code and then to the ASCII character.",
+    "hint": "Follow the order shown in the conversion diagram.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide labels the three stages Binary, Decimal, and ASCII in that order."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide labels the three stages Binary, Decimal, and ASCII in that order."
+      }
+    ]
+  },
+  {
+    "id": "c2-s22-2",
+    "chapter": 2,
+    "slide": 22,
+    "page": 48,
+    "important": false,
+    "topic": "Repeated-division reasoning",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What does the first remainder tell you about an integer before you finish converting it to binary?",
+    "hint": "The first remainder becomes bit 0 and can be zero or one.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether the original integer is even or odd.",
+        "feedback": "Remainder 0 means even, and remainder 1 means odd."
+      },
+      {
+        "id": "b",
+        "text": "The number of bits in the final answer.",
+        "feedback": "This also depends on the integer’s magnitude."
+      },
+      {
+        "id": "c",
+        "text": "The most significant bit of the result.",
+        "feedback": "The first remainder belongs to the least significant position."
+      },
+      {
+        "id": "d",
+        "text": "Whether the number can contain hexadecimal digits.",
+        "feedback": "This calculation concerns an integer’s binary representation."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s45-1",
+    "chapter": 2,
+    "slide": 45,
+    "page": 71,
+    "important": false,
+    "topic": "Intermediate binary groups",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which intermediate bit sequence is printed for the octal digits 1, 5, 7, and 6?",
+    "hint": "Write each of the four octal digits as a group of three.",
+    "options": [
+      {
+        "id": "a",
+        "text": "001 101 111 110",
+        "feedback": "These are the three-bit equivalents of the digits in order."
+      },
+      {
+        "id": "b",
+        "text": "001 101 110 111",
+        "feedback": "This places the last two digits in reverse order."
+      },
+      {
+        "id": "c",
+        "text": "001 110 111 101",
+        "feedback": "The encodings for 5 and 6 are swapped."
+      },
+      {
+        "id": "d",
+        "text": "0001 0101 0111 0110",
+        "feedback": "This gives four bits per digit and would not directly form the slide’s intermediary."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s46-1",
+    "chapter": 2,
+    "slide": 46,
+    "page": 72,
+    "important": false,
+    "topic": "Hexadecimal to octal exercise",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Convert hexadecimal 2D1A to octal by using the binary sequence printed on the midterm example slide.",
+    "hint": "Group the bit sequence into groups of three from the right.",
+    "options": [
+      {
+        "id": "a",
+        "text": "26432",
+        "feedback": "The groups are 010, 110, 100, 011 and 010 after removing extra leading zeros."
+      },
+      {
+        "id": "b",
+        "text": "26423",
+        "feedback": "This reverses the final two group values."
+      },
+      {
+        "id": "c",
+        "text": "26431",
+        "feedback": "The final group 010 is 2."
+      },
+      {
+        "id": "d",
+        "text": "26032",
+        "feedback": "The middle group 100 is 4."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c2-s51-2",
+    "chapter": 2,
+    "slide": 51,
+    "page": 77,
+    "important": false,
+    "topic": "Cross-base exercise",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The completed table pairs decimal 117 with hexadecimal 75.",
+    "hint": "Use the value of the leading digit in base sixteen.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. 7 × 16 + 5 gives decimal 117."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. 7 × 16 + 5 gives decimal 117."
+      }
+    ]
+  }
+]

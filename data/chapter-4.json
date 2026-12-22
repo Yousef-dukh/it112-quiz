@@ -1,0 +1,2000 @@
+[
+  {
+    "id": "c4-s4-1",
+    "chapter": 4,
+    "slide": 4,
+    "page": 161,
+    "important": true,
+    "topic": "Memory and storage",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The chapter describes memory as faster at accessing data than storage.",
+    "hint": "Compare temporary work with persistent data retention.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The memory slide states that memory accesses data faster than storage."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The memory slide states that memory accesses data faster than storage."
+      }
+    ]
+  },
+  {
+    "id": "c4-s5-1",
+    "chapter": 4,
+    "slide": 5,
+    "page": 162,
+    "important": true,
+    "topic": "Storage purpose",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The chapter limits physical storage devices to temporary data only.",
+    "hint": "Physical storage can be useful even after a computer is turned off.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide says data can be stored both temporarily and permanently."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide says data can be stored both temporarily and permanently."
+      }
+    ]
+  },
+  {
+    "id": "c4-s8-1",
+    "chapter": 4,
+    "slide": 8,
+    "page": 165,
+    "important": true,
+    "topic": "Internal memory classification",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each classification to the distinction made for internal memory.",
+    "hint": "The state of the data after losing power separates the categories.",
+    "pairs": [
+      {
+        "left": "Volatile memory",
+        "right": "Needs power to retain its data",
+        "feedback": "Volatile describes data lost when power is removed."
+      },
+      {
+        "left": "Non-volatile memory",
+        "right": "Retains data after power is removed",
+        "feedback": "Its contents do not depend on continuous power."
+      }
+    ]
+  },
+  {
+    "id": "c4-s9-1",
+    "chapter": 4,
+    "slide": 9,
+    "page": 166,
+    "important": true,
+    "topic": "Volatile memory examples",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which conclusion follows if the only copy of unsaved work is held in volatile memory?",
+    "hint": "Imagine the computer suddenly loses power.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The copy is lost when power is removed.",
+        "feedback": "Volatile hardware cannot retain its contents without power."
+      },
+      {
+        "id": "b",
+        "text": "It remains available after a complete power loss.",
+        "feedback": "This assumes non-volatile storage."
+      },
+      {
+        "id": "c",
+        "text": "It is automatically written to ROM.",
+        "feedback": "The slide does not describe such a write step."
+      },
+      {
+        "id": "d",
+        "text": "It is guaranteed to be available on a NAS.",
+        "feedback": "The scenario specifies no network or backup copy."
+      }
+    ]
+  },
+  {
+    "id": "c4-s10-1",
+    "chapter": 4,
+    "slide": 10,
+    "page": 167,
+    "important": true,
+    "topic": "RAM terminology",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "What other name does the chapter give to RAM based on how its contents can be accessed?",
+    "hint": "The name captures two operations on data.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Read-write memory",
+        "feedback": "The RAM definition gives read-write memory as another name."
+      },
+      {
+        "id": "b",
+        "text": "Read-only memory",
+        "feedback": "ROM is the non-volatile example discussed separately."
+      },
+      {
+        "id": "c",
+        "text": "Network-attached memory",
+        "feedback": "This phrase is not the RAM term used in the chapter."
+      },
+      {
+        "id": "d",
+        "text": "Optical memory",
+        "feedback": "Optical refers to laser-based data storage."
+      }
+    ]
+  },
+  {
+    "id": "c4-s11-1",
+    "chapter": 4,
+    "slide": 11,
+    "page": 168,
+    "important": true,
+    "topic": "Static RAM",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The Static in SRAM means that its stored data can survive loss of power.",
+    "hint": "Static and non-volatile describe different properties.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. SRAM remains volatile and loses stored data when power is cut."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. SRAM remains volatile and loses stored data when power is cut."
+      }
+    ]
+  },
+  {
+    "id": "c4-s12-1",
+    "chapter": 4,
+    "slide": 12,
+    "page": 169,
+    "important": true,
+    "topic": "Dynamic RAM",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each DRAM concept to the description on the slide.",
+    "hint": "Separate data encoding from the form factors of the modules.",
+    "pairs": [
+      {
+        "left": "DRAM bit cell",
+        "right": "Stores a bit as an electrical charge",
+        "feedback": "A single cell holds a charge representing a bit."
+      },
+      {
+        "left": "DIMM",
+        "right": "Common desktop memory module",
+        "feedback": "DIMM stands for dual inline memory module."
+      },
+      {
+        "left": "SODIMM",
+        "right": "Common laptop memory module",
+        "feedback": "A SODIMM is the smaller module associated with laptops."
+      }
+    ]
+  },
+  {
+    "id": "c4-s13-1",
+    "chapter": 4,
+    "slide": 13,
+    "page": 170,
+    "important": true,
+    "topic": "ROM",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which example does the slide identify under non-volatile internal memory?",
+    "hint": "The example’s label indicates how its stored contents are ordinarily used.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "ROM",
+        "feedback": "Read Only Memory retains information after power is shut down."
+      },
+      {
+        "id": "b",
+        "text": "SRAM",
+        "feedback": "Static RAM is described as volatile earlier in the chapter."
+      },
+      {
+        "id": "c",
+        "text": "DRAM",
+        "feedback": "Dynamic RAM is the volatile type that stores a bit as a charge."
+      },
+      {
+        "id": "d",
+        "text": "CPU registers",
+        "feedback": "The lecture gives ROM as the example in this classification."
+      }
+    ]
+  },
+  {
+    "id": "c4-s15-1",
+    "chapter": 4,
+    "slide": 15,
+    "page": 172,
+    "important": false,
+    "topic": "Mass storage",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The mass storage device definition covers hardware that can store and move large amounts of data across systems.",
+    "hint": "Think about the scale and portability in the definition.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. This is the purpose stated for an MSD."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. This is the purpose stated for an MSD."
+      }
+    ]
+  },
+  {
+    "id": "c4-s20-1",
+    "chapter": 4,
+    "slide": 20,
+    "page": 177,
+    "important": false,
+    "topic": "Hybrid drives",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What is combined in the chapter’s example of a solid-state hybrid drive?",
+    "hint": "The design pairs speed with capacity.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Faster solid-state media and a higher-capacity hard disk",
+        "feedback": "Both appear in the slide’s definition of SSHD."
+      },
+      {
+        "id": "b",
+        "text": "Two identical optical discs",
+        "feedback": "Optical drives are a separate category."
+      },
+      {
+        "id": "c",
+        "text": "ROM and a CPU register",
+        "feedback": "Neither pair is the hybrid mass storage design."
+      },
+      {
+        "id": "d",
+        "text": "Two separate cloud server accounts",
+        "feedback": "Cloud service accounts do not form the described drive."
+      }
+    ]
+  },
+  {
+    "id": "c4-s24-1",
+    "chapter": 4,
+    "slide": 24,
+    "page": 181,
+    "important": false,
+    "topic": "Network-attached storage",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The NAS definition restricts storage access to authorized network users and clients.",
+    "hint": "Check whether being connected is the only stated requirement.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The definition specifies centralized data access for authorized users and clients."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The definition specifies centralized data access for authorized users and clients."
+      }
+    ]
+  },
+  {
+    "id": "c4-s26-1",
+    "chapter": 4,
+    "slide": 26,
+    "page": 183,
+    "important": false,
+    "topic": "Cloud storage architecture",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which traits are included in the cloud storage model described on the slide?",
+    "hint": "Consider the logical view, physical layout and operator.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Digital data in logical pools",
+        "feedback": "The data is described as being stored in logical pools."
+      },
+      {
+        "id": "b",
+        "text": "Physical storage spanning multiple servers",
+        "feedback": "The slide distinguishes it from a single drive model."
+      },
+      {
+        "id": "c",
+        "text": "Physical environment typically managed by a hosting company",
+        "feedback": "The slide describes the usual owner and operator."
+      },
+      {
+        "id": "d",
+        "text": "A mandatory drive physically inside each client",
+        "feedback": "The course describes a remotely provided storage environment."
+      }
+    ]
+  },
+  {
+    "id": "c4-s28-1",
+    "chapter": 4,
+    "slide": 28,
+    "page": 185,
+    "important": true,
+    "topic": "Partitioning and formatting",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each disk preparation action to its purpose.",
+    "hint": "Separate the act of dividing the drive from organizing files on it.",
+    "pairs": [
+      {
+        "left": "Partitioning",
+        "right": "Divide a drive into logical storage areas",
+        "feedback": "The slide defines partitions as logically separate areas."
+      },
+      {
+        "left": "Formatting",
+        "right": "Apply a file system that the OS can read and write",
+        "feedback": "A partition is formatted with a file system."
+      }
+    ]
+  },
+  {
+    "id": "c4-s29-1",
+    "chapter": 4,
+    "slide": 29,
+    "page": 186,
+    "important": true,
+    "topic": "Windows drive letters",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which drive letter does the chapter say is usually assigned to the Windows boot partition?",
+    "hint": "This is the familiar letter displayed for the main Windows volume.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "C",
+        "feedback": "The boot partition is usually assigned C in the course examples."
+      },
+      {
+        "id": "b",
+        "text": "A",
+        "feedback": "The range begins at A, but that is not the stated usual boot letter."
+      },
+      {
+        "id": "c",
+        "text": "Z",
+        "feedback": "Z is in the range of letters but is not the typical boot assignment."
+      },
+      {
+        "id": "d",
+        "text": "D",
+        "feedback": "D is possible for another formatted partition but is not the default described."
+      }
+    ]
+  },
+  {
+    "id": "c4-s30-1",
+    "chapter": 4,
+    "slide": 30,
+    "page": 187,
+    "important": true,
+    "topic": "FAT compatibility",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture says FAT is preserved in Windows for compatibility with older versions.",
+    "hint": "Think of how a current system can still read an older format.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Compatibility is the reason given for retaining FAT support."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Compatibility is the reason given for retaining FAT support."
+      }
+    ]
+  },
+  {
+    "id": "c4-s31-1",
+    "chapter": 4,
+    "slide": 31,
+    "page": 188,
+    "important": true,
+    "topic": "NTFS features",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which features does the course attribute to NTFS extended attributes?",
+    "hint": "Find the three capabilities listed with those attributes.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "File-level security permissions",
+        "feedback": "NTFS can record file permissions."
+      },
+      {
+        "id": "b",
+        "text": "File compression",
+        "feedback": "Compression appears in the NTFS description."
+      },
+      {
+        "id": "c",
+        "text": "File encryption",
+        "feedback": "Encryption appears among the features."
+      },
+      {
+        "id": "d",
+        "text": "Assigning Bluetooth device classes",
+        "feedback": "This is unrelated to the file system."
+      }
+    ]
+  },
+  {
+    "id": "c4-s32-1",
+    "chapter": 4,
+    "slide": 32,
+    "page": 189,
+    "important": true,
+    "topic": "File system families",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which file system family does the slide associate with most Linux distributions?",
+    "hint": "Look for the family that includes a journaling version called ext3.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "ext",
+        "feedback": "The lecture states that most Linux distributions use a version of ext."
+      },
+      {
+        "id": "b",
+        "text": "NTFS",
+        "feedback": "The Windows section associates this with Windows."
+      },
+      {
+        "id": "c",
+        "text": "FAT",
+        "feedback": "The lecture discusses FAT under Windows compatibility."
+      },
+      {
+        "id": "d",
+        "text": "HFS",
+        "feedback": "The slide discusses the extended Hierarchical File System under Apple Mac."
+      }
+    ]
+  },
+  {
+    "id": "c4-s33-1",
+    "chapter": 4,
+    "slide": 33,
+    "page": 190,
+    "important": true,
+    "topic": "File system features",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each file system feature to what it does.",
+    "hint": "Decide whether the goal is space, protected contents, or allowed users.",
+    "pairs": [
+      {
+        "left": "Compression",
+        "right": "Stores data more efficiently without discarding information",
+        "feedback": "The file system uses a lossless algorithm."
+      },
+      {
+        "left": "Encryption",
+        "right": "Protects file data when it is saved",
+        "feedback": "The file system can automatically encrypt it."
+      },
+      {
+        "left": "Permissions",
+        "right": "Records allowed users and actions in an ACL",
+        "feedback": "The access control list specifies who can read, write or control an object."
+      }
+    ]
+  },
+  {
+    "id": "c4-s34-1",
+    "chapter": 4,
+    "slide": 34,
+    "page": 191,
+    "important": true,
+    "topic": "Journaling",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Power fails halfway through a disk write. Which feature records changes or intended changes to support recovery?",
+    "hint": "The feature maintains a log that can be checked after interruption.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Journaling",
+        "feedback": "The journal records changes or intended changes and can help restore the file system."
+      },
+      {
+        "id": "b",
+        "text": "Compression",
+        "feedback": "Compression changes the representation to use less space."
+      },
+      {
+        "id": "c",
+        "text": "Permissions",
+        "feedback": "Permissions describe allowed access; they are not a write history."
+      },
+      {
+        "id": "d",
+        "text": "Naming rules",
+        "feedback": "Naming rules constrain the file name, not recovery after an interruption."
+      }
+    ]
+  },
+  {
+    "id": "c4-s36-1",
+    "chapter": 4,
+    "slide": 36,
+    "page": 193,
+    "important": false,
+    "topic": "Windows system folders",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each Windows system folder to the items covered by the lecture.",
+    "hint": "Identify the system files, installed programs and user data.",
+    "pairs": [
+      {
+        "left": "Windows",
+        "right": "Drivers, logs and registry files",
+        "feedback": "The lecture describes these as system-root contents."
+      },
+      {
+        "left": "Program Files",
+        "right": "Installed application subfolders",
+        "feedback": "Installed applications typically have subfolders here."
+      },
+      {
+        "left": "Users",
+        "right": "User profile settings and data",
+        "feedback": "The Users folder stores individual user profiles."
+      }
+    ]
+  },
+  {
+    "id": "c4-s37-1",
+    "chapter": 4,
+    "slide": 37,
+    "page": 194,
+    "important": false,
+    "topic": "Linux directory structure",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which symbol represents the Linux root directory and separates directory names?",
+    "hint": "Think of the character at the start of an absolute Linux path.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "/",
+        "feedback": "The forward slash serves both roles in the slide."
+      },
+      {
+        "id": "b",
+        "text": "Backslash",
+        "feedback": "This is not the delimiter used in the Linux example."
+      },
+      {
+        "id": "c",
+        "text": "Colon",
+        "feedback": "The slide specifically contrasts Linux with drive letters."
+      },
+      {
+        "id": "d",
+        "text": "Period",
+        "feedback": "Periods may appear in names, but the forward slash delimits directories."
+      }
+    ]
+  },
+  {
+    "id": "c4-s38-1",
+    "chapter": 4,
+    "slide": 38,
+    "page": 195,
+    "important": false,
+    "topic": "Windows profiles",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The public profile allows users of one PC to share files with one another.",
+    "hint": "Distinguish an individual profile from the shared profile.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The public profile is created for sharing between users."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The public profile is created for sharing between users."
+      }
+    ]
+  },
+  {
+    "id": "c4-s40-1",
+    "chapter": 4,
+    "slide": 40,
+    "page": 197,
+    "important": true,
+    "topic": "File attributes",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which metadata values does the file-attribute slide list?",
+    "hint": "An attribute may describe a name, size or time.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Date created",
+        "feedback": "The creation date is one listed date attribute."
+      },
+      {
+        "id": "b",
+        "text": "Date last modified",
+        "feedback": "The modification date is another listed attribute."
+      },
+      {
+        "id": "c",
+        "text": "File size",
+        "feedback": "Size is listed along with name and description."
+      },
+      {
+        "id": "d",
+        "text": "The Wi-Fi network password",
+        "feedback": "This is not metadata that describes a file."
+      }
+    ]
+  },
+  {
+    "id": "c4-s41-1",
+    "chapter": 4,
+    "slide": 41,
+    "page": 198,
+    "important": true,
+    "topic": "Custom permissions",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Where does the lecture say to configure custom permissions for a Windows file or folder?",
+    "hint": "Open the specific object’s Properties dialog.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Security tab",
+        "feedback": "The course directs users to the object’s Security tab."
+      },
+      {
+        "id": "b",
+        "text": "View tab of File Explorer Options",
+        "feedback": "That controls how Explorer displays files."
+      },
+      {
+        "id": "c",
+        "text": "Start settings",
+        "feedback": "These settings customize the Start interface."
+      },
+      {
+        "id": "d",
+        "text": "Windows Update",
+        "feedback": "This handles system updates rather than item permissions."
+      }
+    ]
+  },
+  {
+    "id": "c4-s42-1",
+    "chapter": 4,
+    "slide": 42,
+    "page": 199,
+    "important": true,
+    "topic": "Windows permission levels",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each permission with the description in the lecture.",
+    "hint": "Consider access, content changes, and control of ownership.",
+    "pairs": [
+      {
+        "left": "Full control",
+        "right": "Can change permissions and ownership",
+        "feedback": "This is the broadest listed permission."
+      },
+      {
+        "left": "Modify",
+        "right": "Can perform most operations without changing permissions or ownership",
+        "feedback": "Modify lacks those administrative abilities."
+      },
+      {
+        "left": "Read/list/execute",
+        "right": "Can view contents or start a program",
+        "feedback": "This level allows viewing, listing and running."
+      },
+      {
+        "left": "Write",
+        "right": "Can edit or create a file without permission to delete it",
+        "feedback": "The slide contrasts writing with deletion."
+      }
+    ]
+  },
+  {
+    "id": "c4-s43-1",
+    "chapter": 4,
+    "slide": 43,
+    "page": 200,
+    "important": false,
+    "topic": "Explorer filtering",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Filtering in File Explorer limits the display to files matching the selected criteria.",
+    "hint": "Consider whether filtering rearranges the display or hides nonmatching entries.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide describes filtering as showing only matching files."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide describes filtering as showing only matching files."
+      }
+    ]
+  },
+  {
+    "id": "c4-s47-1",
+    "chapter": 4,
+    "slide": 47,
+    "page": 204,
+    "important": false,
+    "topic": "Image file formats",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which lossless full-color format does the lecture say was designed to replace GIF?",
+    "hint": "Look for Portable Network Graphics.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "PNG",
+        "feedback": "PNG is the replacement-oriented full-color lossless format in the slide."
+      },
+      {
+        "id": "b",
+        "text": "JPEG",
+        "feedback": "The JPEG discussion describes lossy photographic compression."
+      },
+      {
+        "id": "c",
+        "text": "TIFF",
+        "feedback": "TIFF is identified as an image interchange format with different compression choices."
+      },
+      {
+        "id": "d",
+        "text": "GIF",
+        "feedback": "GIF is the older format named in the replacement comparison."
+      }
+    ]
+  },
+  {
+    "id": "c4-s51-1",
+    "chapter": 4,
+    "slide": 51,
+    "page": 208,
+    "important": false,
+    "topic": "Audio compression",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "FLAC achieves compression by discarding original audio data.",
+    "hint": "Determine what Lossless means in the expanded name.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide says FLAC compresses without discarding audio data."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide says FLAC compresses without discarding audio data."
+      }
+    ]
+  },
+  {
+    "id": "c4-s52-1",
+    "chapter": 4,
+    "slide": 52,
+    "page": 209,
+    "important": false,
+    "topic": "Installer formats",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which extension identifies the Windows Installer file used to install and uninstall applications?",
+    "hint": "Think about the specific package type, not every executable.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "msi",
+        "feedback": "The slide assigns this role to Windows Installer files."
+      },
+      {
+        "id": "b",
+        "text": "exe",
+        "feedback": "This is the basic Windows program file type in the lecture."
+      },
+      {
+        "id": "c",
+        "text": "app",
+        "feedback": "The slide associates app with applications on Mac."
+      },
+      {
+        "id": "d",
+        "text": "zip",
+        "feedback": "This is described as an archive format."
+      }
+    ]
+  },
+  {
+    "id": "c4-s54-1",
+    "chapter": 4,
+    "slide": 54,
+    "page": 211,
+    "important": false,
+    "topic": "Disc image formats",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide says many operating systems can mount an ISO image to read its contents.",
+    "hint": "Think about accessing an optical image as a mounted file system.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. ISO is described as an optical media image format which many operating systems can mount."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. ISO is described as an optical media image format which many operating systems can mount."
+      }
+    ]
+  },
+  {
+    "id": "c4-s35-1",
+    "chapter": 4,
+    "slide": 35,
+    "page": 192,
+    "important": true,
+    "topic": "File system comparison",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "In the feature comparison table, which file system lacks support for file permissions and journaling?",
+    "hint": "Look for the column with No in both rows.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "FAT32",
+        "feedback": "The table marks both feature entries No for FAT32."
+      },
+      {
+        "id": "b",
+        "text": "NTFS",
+        "feedback": "The table marks both entries Yes for NTFS."
+      },
+      {
+        "id": "c",
+        "text": "HFS+",
+        "feedback": "The table shows support for permissions and journaling for HFS+."
+      },
+      {
+        "id": "d",
+        "text": "ext4",
+        "feedback": "The table marks both entries Yes for ext4."
+      }
+    ]
+  },
+  {
+    "id": "c4-s35-2",
+    "chapter": 4,
+    "slide": 35,
+    "page": 192,
+    "important": true,
+    "topic": "File system comparison",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The comparison table marks ext4 as supporting filesystem compression in the Compression row.",
+    "hint": "Check the column headed by the Linux filesystem.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The comparison table marks ext4 No on the Compression row."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The comparison table marks ext4 No on the Compression row."
+      }
+    ]
+  },
+  {
+    "id": "c4-s6-1",
+    "chapter": 4,
+    "slide": 6,
+    "page": 163,
+    "important": false,
+    "topic": "Computer memory classification",
+    "difficulty": "easy",
+    "type": "matching",
+    "prompt": "Match each major memory category to its name or role in the chapter’s broad classification.",
+    "hint": "Look for the primary category and the category used for storage devices.",
+    "pairs": [
+      {
+        "left": "Internal memory",
+        "right": "Main or primary memory",
+        "feedback": "It supplies quickly accessible working data."
+      },
+      {
+        "left": "External memory",
+        "right": "Secondary storage",
+        "feedback": "The chapter discusses devices such as hard drives under external memory."
+      }
+    ]
+  },
+  {
+    "id": "c4-s10-2",
+    "chapter": 4,
+    "slide": 10,
+    "page": 167,
+    "important": true,
+    "topic": "Memory access",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The RAM discussed on the slide holds the programs and data the processor needs while they are executing.",
+    "hint": "Think of CPU access during the task.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide describes RAM as the working location for running instructions and data."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide describes RAM as the working location for running instructions and data."
+      }
+    ]
+  },
+  {
+    "id": "c4-s11-2",
+    "chapter": 4,
+    "slide": 11,
+    "page": 168,
+    "important": true,
+    "topic": "SRAM uses",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which applications of SRAM does the lecture list?",
+    "hint": "Look for computing and electronic contexts named for static RAM.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Microprocessors",
+        "feedback": "The slide identifies microprocessors as a use."
+      },
+      {
+        "id": "b",
+        "text": "General computing applications",
+        "feedback": "This is a second application mentioned."
+      },
+      {
+        "id": "c",
+        "text": "Electronic devices",
+        "feedback": "These are included in the description."
+      },
+      {
+        "id": "d",
+        "text": "Permanent storage after complete loss of power",
+        "feedback": "The slide classifies SRAM as volatile."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c4-s14-1",
+    "chapter": 4,
+    "slide": 14,
+    "page": 171,
+    "important": false,
+    "topic": "Storage devices",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The chapter’s external-memory classification can include storage hardware installed internally in a computer.",
+    "hint": "Separate the classification of memory from where hardware is mounted.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide explicitly says physical storage devices may be internal or external to a computer."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide explicitly says physical storage devices may be internal or external to a computer."
+      }
+    ]
+  },
+  {
+    "id": "c4-s17-1",
+    "chapter": 4,
+    "slide": 17,
+    "page": 174,
+    "important": false,
+    "topic": "Hard drive connections",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Where is the internal hard drive attached in the slide’s example?",
+    "hint": "Identify the part of the system that controls disk transfers.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The motherboard’s disk controller",
+        "feedback": "The slide gives this as the usual attachment for an internal HDD."
+      },
+      {
+        "id": "b",
+        "text": "An HDMI display port",
+        "feedback": "This is for a display connection."
+      },
+      {
+        "id": "c",
+        "text": "The operating system’s Print Preview window",
+        "feedback": "This is an application view, not a hardware connection."
+      },
+      {
+        "id": "d",
+        "text": "The microphone input",
+        "feedback": "That port is for analog audio input."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c4-s19-1",
+    "chapter": 4,
+    "slide": 19,
+    "page": 176,
+    "important": false,
+    "topic": "SSD technology",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The chapter describes SSDs as transistor-based storage designed to replicate or supplement a hard drive’s function.",
+    "hint": "Consider the technology and the role of the device separately.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide presents SSDs as transistor-based devices serving a storage role."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide presents SSDs as transistor-based devices serving a storage role."
+      }
+    ]
+  },
+  {
+    "id": "c4-s21-1",
+    "chapter": 4,
+    "slide": 21,
+    "page": 178,
+    "important": false,
+    "topic": "Optical drives",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The optical drive example can use lasers for writing as well as reading.",
+    "hint": "Think about both directions of data transfer.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The chapter describes an optical drive as reading and writing on optical media through laser technology."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The chapter describes an optical drive as reading and writing on optical media through laser technology."
+      }
+    ]
+  },
+  {
+    "id": "c4-s22-1",
+    "chapter": 4,
+    "slide": 22,
+    "page": 179,
+    "important": false,
+    "topic": "Flash drive terminology",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which names does the chapter give for a portable USB flash drive?",
+    "hint": "Choose terms for the small plug-in storage device.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thumb drive",
+        "feedback": "This is one of the alternate names listed."
+      },
+      {
+        "id": "b",
+        "text": "Pen drive",
+        "feedback": "The lecture includes it as a synonym."
+      },
+      {
+        "id": "c",
+        "text": "Jump drive",
+        "feedback": "This is also given on the slide."
+      },
+      {
+        "id": "d",
+        "text": "Solid-state hybrid drive",
+        "feedback": "An SSHD combines different storage media."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c4-s23-1",
+    "chapter": 4,
+    "slide": 23,
+    "page": 180,
+    "important": false,
+    "topic": "Network storage benefits",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "What does the lecture say a single shared network storage location can make easier?",
+    "hint": "Think about work done when several devices access the same data.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sharing files across devices",
+        "feedback": "Clients can use a common storage location."
+      },
+      {
+        "id": "b",
+        "text": "Creating backups",
+        "feedback": "Centralized storage can simplify backup."
+      },
+      {
+        "id": "c",
+        "text": "Restoring data",
+        "feedback": "The slide lists restoration as a benefit."
+      },
+      {
+        "id": "d",
+        "text": "Making the CPU execute instructions faster",
+        "feedback": "Local processor speed is unrelated to the shared storage location."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c4-s27-1",
+    "chapter": 4,
+    "slide": 27,
+    "page": 184,
+    "important": false,
+    "topic": "Cloud access",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The chapter presents buying or leasing capacity from a cloud provider as an option for organizations.",
+    "hint": "Consider how a business obtains the physical storage it accesses remotely.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture says users and organizations may buy or lease capacity from the provider."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture says users and organizations may buy or lease capacity from the provider."
+      }
+    ]
+  },
+  {
+    "id": "c4-s28-2",
+    "chapter": 4,
+    "slide": 28,
+    "page": 185,
+    "important": true,
+    "topic": "Logical storage areas",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "Creating two partitions requires two physical hard disks.",
+    "hint": "Think about whether partitioning works within an existing drive.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. One physical drive can be divided into multiple logical storage areas."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. One physical drive can be divided into multiple logical storage areas."
+      }
+    ]
+  },
+  {
+    "id": "c4-s29-2",
+    "chapter": 4,
+    "slide": 29,
+    "page": 186,
+    "important": true,
+    "topic": "Windows drive letters",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The chapter says removable disks can also receive drive letters in Windows.",
+    "hint": "Do letters identify only the boot partition?",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide specifically states that removable disks can receive drive letters."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide specifically states that removable disks can receive drive letters."
+      }
+    ]
+  },
+  {
+    "id": "c4-s32-2",
+    "chapter": 4,
+    "slide": 32,
+    "page": 189,
+    "important": true,
+    "topic": "File system families",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide names journaling among the features supported by ext3.",
+    "hint": "Consider whether the Linux example keeps a log of file-system changes.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide describes ext3 as having journaling support."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide describes ext3 as having journaling support."
+      }
+    ]
+  },
+  {
+    "id": "c4-s34-2",
+    "chapter": 4,
+    "slide": 34,
+    "page": 191,
+    "important": true,
+    "topic": "File naming",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does the lecture’s older 8.3 naming example permit?",
+    "hint": "Interpret the two parts as the name and extension.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Up to eight characters for the name and three for the extension",
+        "feedback": "The slide uses this as an example of early naming limits."
+      },
+      {
+        "id": "b",
+        "text": "Eight directories and three drives",
+        "feedback": "Those are unrelated to the parts of one file name."
+      },
+      {
+        "id": "c",
+        "text": "An eight-character extension and a three-character name",
+        "feedback": "That reverses the two components."
+      },
+      {
+        "id": "d",
+        "text": "Only eight files and three folders",
+        "feedback": "The rule is about each file name, not the number of objects."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c4-s36-2",
+    "chapter": 4,
+    "slide": 36,
+    "page": 193,
+    "important": false,
+    "topic": "Windows application folders",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Where does the lecture say 32-bit applications go on a 64-bit Windows installation?",
+    "hint": "Look for the folder name that distinguishes the 32-bit application path.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Program Files (x86)",
+        "feedback": "The slide contrasts it with Program Files for 64-bit software."
+      },
+      {
+        "id": "b",
+        "text": "Windows",
+        "feedback": "This is the system root for drivers and registry files."
+      },
+      {
+        "id": "c",
+        "text": "Users",
+        "feedback": "This stores profiles and data."
+      },
+      {
+        "id": "d",
+        "text": "Program Files without x86",
+        "feedback": "The slide assigns that folder to 64-bit applications."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c4-s37-2",
+    "chapter": 4,
+    "slide": 37,
+    "page": 194,
+    "important": false,
+    "topic": "Linux mount points",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What operation attaches a file system on a device partition to a directory in Linux?",
+    "hint": "The unified tree uses a directory position instead of a drive letter.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mounting",
+        "feedback": "The slide gives the mount command to attach the file system to a directory."
+      },
+      {
+        "id": "b",
+        "text": "Renaming",
+        "feedback": "Renaming changes a label, not the attachment point in the file-system tree."
+      },
+      {
+        "id": "c",
+        "text": "Journaling",
+        "feedback": "Journaling logs changes for recovery."
+      },
+      {
+        "id": "d",
+        "text": "Defragmenting",
+        "feedback": "That addresses file layout on storage."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c4-s39-1",
+    "chapter": 4,
+    "slide": 39,
+    "page": 196,
+    "important": false,
+    "topic": "File Explorer options",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which display settings does the slide give as examples under File Explorer Options?",
+    "hint": "Look for properties of how entries are displayed, not who owns them.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Show hidden files",
+        "feedback": "The View tab controls this."
+      },
+      {
+        "id": "b",
+        "text": "Show file extensions",
+        "feedback": "This is another example from the View tab."
+      },
+      {
+        "id": "c",
+        "text": "Change the Windows administrator password",
+        "feedback": "This is an account action."
+      },
+      {
+        "id": "d",
+        "text": "Assign ownership of a file",
+        "feedback": "This is a permission and ownership action."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c4-s41-2",
+    "chapter": 4,
+    "slide": 41,
+    "page": 198,
+    "important": true,
+    "topic": "Standard user permissions",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The standard-user example says standard accounts can generally view and modify any administrator’s private profile files.",
+    "hint": "Consider which profiles the slide lists for ordinary access.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. Ordinary access is generally limited to the user’s profile and the public profile."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. Ordinary access is generally limited to the user’s profile and the public profile."
+      }
+    ]
+  },
+  {
+    "id": "c4-s43-2",
+    "chapter": 4,
+    "slide": 43,
+    "page": 200,
+    "important": false,
+    "topic": "File Explorer grouping",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which option separates displayed items into groups with dividers, without selecting only items matching a criterion?",
+    "hint": "Distinguish reorganizing the view from restricting which entries appear.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Group",
+        "feedback": "Grouping organizes visible items into sections."
+      },
+      {
+        "id": "b",
+        "text": "Filter",
+        "feedback": "Filtering shows only matches."
+      },
+      {
+        "id": "c",
+        "text": "Write permission",
+        "feedback": "This sets allowed access rather than grouping the view."
+      },
+      {
+        "id": "d",
+        "text": "Journaling",
+        "feedback": "This records file-system changes."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c4-s44-1",
+    "chapter": 4,
+    "slide": 44,
+    "page": 201,
+    "important": false,
+    "topic": "Text file formats",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each text format with its description on the slide.",
+    "hint": "Compare unformatted storage with portable formatting.",
+    "pairs": [
+      {
+        "left": "TXT",
+        "right": "Plain text without layout formatting",
+        "feedback": "The slide explains that it does not store formatting or layout information."
+      },
+      {
+        "left": "RTF",
+        "right": "Generic formatted documents",
+        "feedback": "The slide describes basic font and paragraph formatting."
+      }
+    ]
+  },
+  {
+    "id": "c4-s45-1",
+    "chapter": 4,
+    "slide": 45,
+    "page": 202,
+    "important": false,
+    "topic": "Document formats",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which document-format descriptions agree with the lecture?",
+    "hint": "Check the descriptions of Open Document Format and modern Word files.",
+    "options": [
+      {
+        "id": "a",
+        "text": "ODF is XML-based.",
+        "feedback": "The slide describes an XML-based Open Document specification."
+      },
+      {
+        "id": "b",
+        "text": "DOCX is the XML-based Word format described.",
+        "feedback": "The slide contrasts it with older DOC."
+      },
+      {
+        "id": "c",
+        "text": "All word processors store their documents only as TXT.",
+        "feedback": "The lecture lists several formats."
+      },
+      {
+        "id": "d",
+        "text": "DOCX is an audio container format.",
+        "feedback": "It is a document file format."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c4-s46-1",
+    "chapter": 4,
+    "slide": 46,
+    "page": 203,
+    "important": false,
+    "topic": "Image compression",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The JPEG photographic example is presented as a lossy compression format.",
+    "hint": "Think about whether all original image information is guaranteed to be kept.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide explicitly classifies the common JPEG photographic format as lossy."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide explicitly classifies the common JPEG photographic format as lossy."
+      }
+    ]
+  },
+  {
+    "id": "c4-s48-1",
+    "chapter": 4,
+    "slide": 48,
+    "page": 205,
+    "important": false,
+    "topic": "Media containers",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which audiovisual format in the slide acts as an MPEG-4 container for audio and video streams?",
+    "hint": "Look for the listed extension connected with MPEG-4.",
+    "options": [
+      {
+        "id": "a",
+        "text": "MP4",
+        "feedback": "The slide describes it as a container for both streams."
+      },
+      {
+        "id": "b",
+        "text": "MP3",
+        "feedback": "The chapter discusses MP3 as an audio format."
+      },
+      {
+        "id": "c",
+        "text": "MSI",
+        "feedback": "This is a Windows Installer file."
+      },
+      {
+        "id": "d",
+        "text": "FLAC",
+        "feedback": "This is a lossless audio format."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c4-s49-1",
+    "chapter": 4,
+    "slide": 49,
+    "page": 206,
+    "important": false,
+    "topic": "Media formats",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture identifies WMV as a Microsoft-developed format and AVI as a legacy format.",
+    "hint": "Distinguish the two highlighted chapter examples.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. Slide 49 presents both descriptions."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. Slide 49 presents both descriptions."
+      }
+    ]
+  },
+  {
+    "id": "c4-s50-1",
+    "chapter": 4,
+    "slide": 50,
+    "page": 207,
+    "important": false,
+    "topic": "Audio compression",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What is the main drawback of the MP3 compression mentioned in the lecture?",
+    "hint": "Consider what happens to some original audio information.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Some audio information is discarded.",
+        "feedback": "MP3 is described as lossy."
+      },
+      {
+        "id": "b",
+        "text": "It has zero application support.",
+        "feedback": "The slide says it is widely supported."
+      },
+      {
+        "id": "c",
+        "text": "It cannot be used for music.",
+        "feedback": "Distributed music is the slide’s main example."
+      },
+      {
+        "id": "d",
+        "text": "It stores only text.",
+        "feedback": "The format encodes audio."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c4-s53-1",
+    "chapter": 4,
+    "slide": 53,
+    "page": 210,
+    "important": false,
+    "topic": "Compression archives",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide says the operating system can create and extract ZIP archives without a third-party utility.",
+    "hint": "Focus on the support described for ZIP in this example.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide describes integrated ZIP creation and extraction."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide describes integrated ZIP creation and extraction."
+      }
+    ]
+  },
+  {
+    "id": "c4-s15-2",
+    "chapter": 4,
+    "slide": 15,
+    "page": 172,
+    "important": false,
+    "topic": "Mass storage interfaces",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "A mass storage device can connect through an interface such as USB rather than being permanently installed in the computer.",
+    "hint": "Think about how the storage device transfers data to the host.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The mass storage slide lists data transfer interfaces including USB."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The mass storage slide lists data transfer interfaces including USB."
+      }
+    ]
+  },
+  {
+    "id": "c4-s16-1",
+    "chapter": 4,
+    "slide": 16,
+    "page": 173,
+    "important": false,
+    "topic": "Mass storage examples",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which media are included among the chapter’s mass storage examples?",
+    "hint": "Select devices designed to hold substantial data rather than working processor state.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tape drive",
+        "feedback": "The slide lists tape among common mass storage devices."
+      },
+      {
+        "id": "b",
+        "text": "Optical drive",
+        "feedback": "Optical drives are included."
+      },
+      {
+        "id": "c",
+        "text": "External hard drive",
+        "feedback": "The slide includes external drives."
+      },
+      {
+        "id": "d",
+        "text": "Processor register",
+        "feedback": "A register stores a small working value rather than mass data."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c4-s25-1",
+    "chapter": 4,
+    "slide": 25,
+    "page": 182,
+    "important": false,
+    "topic": "Shared file server",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture describes a file server as a networked computer that workstations can access for shared disk storage.",
+    "hint": "Consider where users find the shared data.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide defines the file server in terms of shared access to computer files."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide defines the file server in terms of shared access to computer files."
+      }
+    ]
+  },
+  {
+    "id": "c4-s34-3",
+    "chapter": 4,
+    "slide": 34,
+    "page": 191,
+    "important": true,
+    "topic": "File system limits",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The file-system comparison includes both maximum capacity and the maximum size of an individual file.",
+    "hint": "Separate the size of the volume from the size limit for one item.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture lists these as distinct limitations."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture lists these as distinct limitations."
+      }
+    ]
+  },
+  {
+    "id": "c4-s35-3",
+    "chapter": 4,
+    "slide": 35,
+    "page": 192,
+    "important": true,
+    "topic": "File system comparison",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "In the feature matrix, NTFS supports journaling and HFS+ also supports journaling.",
+    "hint": "Compare the cells for the two file systems in just the journaling row.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The illustrated matrix marks journaling Yes for both columns."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The illustrated matrix marks journaling Yes for both columns."
+      }
+    ]
+  }
+]

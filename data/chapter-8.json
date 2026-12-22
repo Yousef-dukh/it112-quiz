@@ -1,0 +1,2917 @@
+[
+  {
+    "id": "c8-s3-1",
+    "chapter": 8,
+    "slide": 3,
+    "page": 569,
+    "important": false,
+    "topic": "Programmers",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The lecture describes programmers as people who write code using one or more programming languages.",
+    "hint": "Think about the source of the instructions behind applications.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide defines programmers or coders by their use of programming languages to create code."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide defines programmers or coders by their use of programming languages to create code."
+      }
+    ]
+  },
+  {
+    "id": "c8-s5-1",
+    "chapter": 8,
+    "slide": 5,
+    "page": 571,
+    "important": false,
+    "topic": "Program steps",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each action in the program example to its data-flow category.",
+    "hint": "Follow the values from the user to the screen.",
+    "pairs": [
+      {
+        "left": "Ask for a number",
+        "right": "Input",
+        "feedback": "The program receives a value supplied by the user."
+      },
+      {
+        "left": "Add the two stored numbers",
+        "right": "Processing",
+        "feedback": "The program performs the calculation."
+      },
+      {
+        "left": "Display the sum",
+        "right": "Output",
+        "feedback": "The program presents the resulting value to the user."
+      }
+    ]
+  },
+  {
+    "id": "c8-s6-1",
+    "chapter": 8,
+    "slide": 6,
+    "page": 572,
+    "important": false,
+    "topic": "Flowcharts",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which tool does the lecture use to visualize the sequence of a program?",
+    "hint": "Look for a visual way to show how control moves through steps.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Flowchart",
+        "feedback": "The slide uses a graphical sequence to make the process easier to follow."
+      },
+      {
+        "id": "b",
+        "text": "Source compiler",
+        "feedback": "This converts code to machine code."
+      },
+      {
+        "id": "c",
+        "text": "Text field",
+        "feedback": "This stores descriptive data in a database."
+      },
+      {
+        "id": "d",
+        "text": "Registry key",
+        "feedback": "A registry key organizes configuration values."
+      }
+    ]
+  },
+  {
+    "id": "c8-s7-1",
+    "chapter": 8,
+    "slide": 7,
+    "page": 573,
+    "important": false,
+    "topic": "Subroutines",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "In the example, after a subroutine finishes, control can return to the point in the main routine that called it.",
+    "hint": "Track where program execution should resume.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide says the main routine continues at the calling point after the subroutine completes."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide says the main routine continues at the calling point after the subroutine completes."
+      }
+    ]
+  },
+  {
+    "id": "c8-s11-1",
+    "chapter": 8,
+    "slide": 11,
+    "page": 577,
+    "important": false,
+    "topic": "Language selection",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide presents choosing a programming language as independent of the program’s purpose and operating environment.",
+    "hint": "Think about why more than one programming language exists.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The lecture says the selection depends on factors such as the type of program and its target."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The lecture says the selection depends on factors such as the type of program and its target."
+      }
+    ]
+  },
+  {
+    "id": "c8-s13-1",
+    "chapter": 8,
+    "slide": 13,
+    "page": 579,
+    "important": true,
+    "topic": "Programming language categories",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which broad language categories appear on the programming overview slide?",
+    "hint": "Choose categories based on how the code runs or what it does with data.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Compiled",
+        "feedback": "The slide lists compiled languages."
+      },
+      {
+        "id": "b",
+        "text": "Interpreted",
+        "feedback": "The slide lists interpreted languages."
+      },
+      {
+        "id": "c",
+        "text": "Query languages",
+        "feedback": "The slide includes query languages."
+      },
+      {
+        "id": "d",
+        "text": "File systems",
+        "feedback": "File systems organize storage rather than categorizing source languages."
+      }
+    ]
+  },
+  {
+    "id": "c8-s14-1",
+    "chapter": 8,
+    "slide": 14,
+    "page": 580,
+    "important": true,
+    "topic": "Compiled programs",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does a compiler produce from source code in the lecture’s model?",
+    "hint": "Think about the instructions the processor can execute.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Executable machine code",
+        "feedback": "Compilation converts source into binary CPU instructions before the program runs."
+      },
+      {
+        "id": "b",
+        "text": "Only pseudocode",
+        "feedback": "Pseudocode expresses logic without being an executable output."
+      },
+      {
+        "id": "c",
+        "text": "A website’s style sheet",
+        "feedback": "A stylesheet controls presentation, not the machine-code translation."
+      },
+      {
+        "id": "d",
+        "text": "A database record",
+        "feedback": "Compilation does not produce a row of stored application data."
+      }
+    ]
+  },
+  {
+    "id": "c8-s14-2",
+    "chapter": 8,
+    "slide": 14,
+    "page": 580,
+    "important": true,
+    "topic": "Platform-specific machine code",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide says compiled source may have to be recompiled for a new platform.",
+    "hint": "Consider the relation between compiled instructions and the target CPU.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The lecture describes the compiled program as typically platform-specific."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The lecture describes the compiled program as typically platform-specific."
+      }
+    ]
+  },
+  {
+    "id": "c8-s15-1",
+    "chapter": 8,
+    "slide": 15,
+    "page": 581,
+    "important": true,
+    "topic": "Interpreted programs",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "In the lecture’s simplified model, an interpreted program must first be delivered as a separately compiled executable binary.",
+    "hint": "Think about when the interpreter converts the code.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The interpreter performs the conversion at runtime in the course model."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The interpreter performs the conversion at runtime in the course model."
+      }
+    ]
+  },
+  {
+    "id": "c8-s15-2",
+    "chapter": 8,
+    "slide": 15,
+    "page": 581,
+    "important": true,
+    "topic": "Interpreted language examples",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which examples are listed as interpreted on the slide?",
+    "hint": "Recall the languages grouped with scripting in the lecture.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "JavaScript",
+        "feedback": "The slide lists JavaScript as an example."
+      },
+      {
+        "id": "b",
+        "text": "Perl",
+        "feedback": "Perl is named in the interpreted group."
+      },
+      {
+        "id": "c",
+        "text": "Python",
+        "feedback": "Python appears in the group."
+      },
+      {
+        "id": "d",
+        "text": "COBOL",
+        "feedback": "The earlier compiled-language slide lists COBOL."
+      }
+    ]
+  },
+  {
+    "id": "c8-s16-1",
+    "chapter": 8,
+    "slide": 16,
+    "page": 582,
+    "important": true,
+    "topic": "Query languages",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What practical task does the course use to explain SQL as a query language?",
+    "hint": "Focus on a request made to a dataset.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Retrieve specific records.",
+        "feedback": "The slide uses SQL to describe data requested from a dataset."
+      },
+      {
+        "id": "b",
+        "text": "Write a graphical document heading.",
+        "feedback": "Markup describes web document structure."
+      },
+      {
+        "id": "c",
+        "text": "Translate native CPU instructions into symbols.",
+        "feedback": "Assembly language represents such instructions."
+      },
+      {
+        "id": "d",
+        "text": "Define touchscreen input behavior for an OS driver.",
+        "feedback": "A query language requests or manipulates data rather than operating a driver."
+      }
+    ]
+  },
+  {
+    "id": "c8-s17-1",
+    "chapter": 8,
+    "slide": 17,
+    "page": 583,
+    "important": true,
+    "topic": "Assembly language",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Assembly language is usually specific to a particular hardware architecture.",
+    "hint": "Consider the close relationship between assembly and processor instructions.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Assembly expresses machine instructions in readable text and depends on the architecture."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Assembly expresses machine instructions in readable text and depends on the architecture."
+      }
+    ]
+  },
+  {
+    "id": "c8-s18-1",
+    "chapter": 8,
+    "slide": 18,
+    "page": 584,
+    "important": true,
+    "topic": "Markup languages",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture groups HTML and XML as compiled programming languages.",
+    "hint": "Think about whether their tags execute algorithms or describe data.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. They are examples of markup that expose structure and data to a client program."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. They are examples of markup that expose structure and data to a client program."
+      }
+    ]
+  },
+  {
+    "id": "c8-s19-1",
+    "chapter": 8,
+    "slide": 19,
+    "page": 585,
+    "important": true,
+    "topic": "HTML structure",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each HTML element to its use in the lecture example.",
+    "hint": "Identify the document root, displayed content, heading, paragraph and link.",
+    "pairs": [
+      {
+        "left": "html",
+        "right": "Top-level element",
+        "feedback": "Other elements are nested inside it."
+      },
+      {
+        "left": "body",
+        "right": "Main content displayed to the user",
+        "feedback": "The body marks what is shown as the page content."
+      },
+      {
+        "left": "h1",
+        "right": "Heading",
+        "feedback": "The slide gives it as a heading element."
+      },
+      {
+        "left": "p",
+        "right": "Paragraph-level block",
+        "feedback": "This wraps paragraph content."
+      },
+      {
+        "left": "a",
+        "right": "Link to another resource",
+        "feedback": "An anchor links to another location or resource."
+      }
+    ]
+  },
+  {
+    "id": "c8-s20-1",
+    "chapter": 8,
+    "slide": 20,
+    "page": 586,
+    "important": true,
+    "topic": "Programming syntax",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The slide says understanding a language’s structure and syntax is needed to write a program in that language.",
+    "hint": "Languages share ideas while still having their own writing rules.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The lecture explicitly says to understand those rules before using the language."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The lecture explicitly says to understand those rules before using the language."
+      }
+    ]
+  },
+  {
+    "id": "c8-s21-1",
+    "chapter": 8,
+    "slide": 21,
+    "page": 587,
+    "important": true,
+    "topic": "Identifiers",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which items can be referred to by identifiers according to the lecture?",
+    "hint": "An identifier is a label for an element of a program.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A stored value",
+        "feedback": "An identifier can name a stored variable or constant."
+      },
+      {
+        "id": "b",
+        "text": "A class",
+        "feedback": "Class names are identifiers."
+      },
+      {
+        "id": "c",
+        "text": "A method",
+        "feedback": "Method names identify executable behavior."
+      },
+      {
+        "id": "d",
+        "text": "Only the source file’s filename",
+        "feedback": "The definition includes many elements inside a file."
+      }
+    ]
+  },
+  {
+    "id": "c8-s22-1",
+    "chapter": 8,
+    "slide": 22,
+    "page": 588,
+    "important": true,
+    "topic": "Variables",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "A variable’s value can change as the program executes.",
+    "hint": "Consider the example that replaces an initially stored name.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The value can be initialized and then changed later."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The value can be initialized and then changed later."
+      }
+    ]
+  },
+  {
+    "id": "c8-s23-1",
+    "chapter": 8,
+    "slide": 23,
+    "page": 589,
+    "important": true,
+    "topic": "Constants",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Which construct fits a fixed value that the program should not change after it is defined?",
+    "hint": "Separate a stored value that may vary from a fixed program setting.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Constant",
+        "feedback": "The slide defines a constant as holding a value that cannot be changed within the program."
+      },
+      {
+        "id": "b",
+        "text": "Variable",
+        "feedback": "A variable can change while the program runs."
+      },
+      {
+        "id": "c",
+        "text": "Loop",
+        "feedback": "A loop repeats work and does not define whether a stored value can change."
+      },
+      {
+        "id": "d",
+        "text": "Branch",
+        "feedback": "A branch changes control flow rather than making a value fixed."
+      }
+    ]
+  },
+  {
+    "id": "c8-s24-1",
+    "chapter": 8,
+    "slide": 24,
+    "page": 590,
+    "important": true,
+    "topic": "One-dimensional arrays",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "How many positions are available in the slide’s zero-based Logons(9) declaration?",
+    "hint": "The first valid index is zero and the last is nine.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "10",
+        "feedback": "Indices 0 through 9 provide 10 positions."
+      },
+      {
+        "id": "b",
+        "text": "9",
+        "feedback": "Counting this way omits position zero."
+      },
+      {
+        "id": "c",
+        "text": "8",
+        "feedback": "This would require a shorter maximum index of 7."
+      },
+      {
+        "id": "d",
+        "text": "11",
+        "feedback": "Index 10 lies outside the range in the example."
+      }
+    ]
+  },
+  {
+    "id": "c8-s25-1",
+    "chapter": 8,
+    "slide": 25,
+    "page": 591,
+    "important": true,
+    "topic": "Two-dimensional arrays",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "In the zero-indexed Logons table, which expression refers to the third user’s logon time in the second column?",
+    "hint": "Translate the row and column separately into zero-based indices.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Logons(2,1)",
+        "feedback": "The third row has index 2 and the second column has index 1."
+      },
+      {
+        "id": "b",
+        "text": "Logons(3,1)",
+        "feedback": "Index 3 selects the fourth row."
+      },
+      {
+        "id": "c",
+        "text": "Logons(2,2)",
+        "feedback": "Index 2 is a third column; the example has only two columns."
+      },
+      {
+        "id": "d",
+        "text": "Logons(1,2)",
+        "feedback": "This selects the second row and asks for an out-of-range third column."
+      }
+    ]
+  },
+  {
+    "id": "c8-s25-2",
+    "chapter": 8,
+    "slide": 25,
+    "page": 591,
+    "important": true,
+    "topic": "Resizable containers",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide contrasts fixed-size arrays with vectors that can grow or shrink.",
+    "hint": "Consider adding more values after the container has been created.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Vectors are the resizable alternative in the lecture."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Vectors are the resizable alternative in the lecture."
+      }
+    ]
+  },
+  {
+    "id": "c8-s26-1",
+    "chapter": 8,
+    "slide": 26,
+    "page": 592,
+    "important": true,
+    "topic": "Conditional branches",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "In the slide’s IF test, what happens to Count when DisplayNumber is exactly 25?",
+    "hint": "Check whether the comparison includes equality.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Count stays the same.",
+        "feedback": "The comparison is strictly greater than 25, so the addition does not run."
+      },
+      {
+        "id": "b",
+        "text": "Count increases by one.",
+        "feedback": "This would require a value above 25 or a comparison that included equality."
+      },
+      {
+        "id": "c",
+        "text": "Count is set to 25.",
+        "feedback": "The code never assigns DisplayNumber to Count."
+      },
+      {
+        "id": "d",
+        "text": "Count is set to zero.",
+        "feedback": "The code does not reset Count in this case."
+      }
+    ]
+  },
+  {
+    "id": "c8-s27-1",
+    "chapter": 8,
+    "slide": 27,
+    "page": 593,
+    "important": true,
+    "topic": "Loops",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "How many times does the slide’s For i = 1 to 5 loop print i?",
+    "hint": "Include both the start and end values.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Five",
+        "feedback": "The loop prints 1, 2, 3, 4 and 5."
+      },
+      {
+        "id": "b",
+        "text": "Four",
+        "feedback": "This would exclude one endpoint."
+      },
+      {
+        "id": "c",
+        "text": "Six",
+        "feedback": "This would require one value outside the range."
+      },
+      {
+        "id": "d",
+        "text": "One",
+        "feedback": "The print statement runs each iteration, not just when the loop finishes."
+      }
+    ]
+  },
+  {
+    "id": "c8-s28-1",
+    "chapter": 8,
+    "slide": 28,
+    "page": 594,
+    "important": true,
+    "topic": "Boolean logic",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each logical operator to the case that makes it true.",
+    "hint": "Consider whether one input, both inputs or the negation matters.",
+    "pairs": [
+      {
+        "left": "AND",
+        "right": "Both conditions are true",
+        "feedback": "AND needs both inputs true."
+      },
+      {
+        "left": "OR",
+        "right": "At least one condition is true",
+        "feedback": "OR includes the case where both are true."
+      },
+      {
+        "left": "XOR",
+        "right": "Exactly one condition is true",
+        "feedback": "XOR excludes the case in which both are true."
+      },
+      {
+        "left": "NOT",
+        "right": "The original condition is false",
+        "feedback": "Negation reverses the truth value of a single input."
+      }
+    ]
+  },
+  {
+    "id": "c8-s28-2",
+    "chapter": 8,
+    "slide": 28,
+    "page": 594,
+    "important": true,
+    "topic": "Comparison operators",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What comparison tests whether two values are different in the notation shown in the lecture?",
+    "hint": "Look for inequality rather than relational ordering.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "!=",
+        "feedback": "This returns true if the values are unequal."
+      },
+      {
+        "id": "b",
+        "text": "==",
+        "feedback": "This checks equality."
+      },
+      {
+        "id": "c",
+        "text": "<",
+        "feedback": "This asserts that the left value is smaller."
+      },
+      {
+        "id": "d",
+        "text": ">=",
+        "feedback": "This checks whether the left value is greater than or equal to the right."
+      }
+    ]
+  },
+  {
+    "id": "c8-s29-1",
+    "chapter": 8,
+    "slide": 29,
+    "page": 595,
+    "important": true,
+    "topic": "Procedures and functions",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The course distinguishes a function from a procedure by its ability to return a value to the caller.",
+    "hint": "Think about the example returning the IsNumber variable.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. In the lecture’s distinction, a function can return a result and a procedure cannot."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. In the lecture’s distinction, a function can return a result and a procedure cannot."
+      }
+    ]
+  },
+  {
+    "id": "c8-s30-1",
+    "chapter": 8,
+    "slide": 30,
+    "page": 596,
+    "important": true,
+    "topic": "Source code comments",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which delimiters are given as examples for introducing comments in different languages?",
+    "hint": "Focus on the markers named on the comment slide.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Double forward slash (//)",
+        "feedback": "The slide gives this marker in some languages."
+      },
+      {
+        "id": "b",
+        "text": "Hash (#)",
+        "feedback": "The hash is another example."
+      },
+      {
+        "id": "c",
+        "text": "Apostrophe (')",
+        "feedback": "An apostrophe is a marker in some source languages."
+      },
+      {
+        "id": "d",
+        "text": "Equality comparison (==)",
+        "feedback": "This is a comparison operator, not a comment marker in the slide."
+      }
+    ]
+  },
+  {
+    "id": "c8-s33-1",
+    "chapter": 8,
+    "slide": 33,
+    "page": 599,
+    "important": true,
+    "topic": "Classes and objects",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each OOP term to the role described in the course.",
+    "hint": "Separate the reusable design from a specific example built from it.",
+    "pairs": [
+      {
+        "left": "Class",
+        "right": "Template for objects",
+        "feedback": "The class defines the properties or behavior that objects can have."
+      },
+      {
+        "left": "Object",
+        "right": "Individual instance built from the class",
+        "feedback": "A specific object is constructed from the template."
+      }
+    ]
+  },
+  {
+    "id": "c8-s34-1",
+    "chapter": 8,
+    "slide": 34,
+    "page": 600,
+    "important": true,
+    "topic": "Object features",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which characteristics of objects are listed together in the lecture?",
+    "hint": "Think about state, access to state and behavior.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Attributes or fields",
+        "feedback": "These describe the object’s data."
+      },
+      {
+        "id": "b",
+        "text": "Properties",
+        "feedback": "Properties can expose controlled access to values."
+      },
+      {
+        "id": "c",
+        "text": "Methods",
+        "feedback": "Methods describe actions the object can perform."
+      },
+      {
+        "id": "d",
+        "text": "Drive letters",
+        "feedback": "Drive letters identify storage volumes, not object features."
+      }
+    ]
+  },
+  {
+    "id": "c8-s35-1",
+    "chapter": 8,
+    "slide": 35,
+    "page": 601,
+    "important": true,
+    "topic": "Encapsulation",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "In the lecture’s object model, any outside program can directly change the object’s private fields.",
+    "hint": "Consider why a field is described as private.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide explains that other code must use the exposed interface, such as a method."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide explains that other code must use the exposed interface, such as a method."
+      }
+    ]
+  },
+  {
+    "id": "c8-s36-1",
+    "chapter": 8,
+    "slide": 36,
+    "page": 602,
+    "important": true,
+    "topic": "Object methods",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What does the example Customer object do when its ChangeAddress method receives a string?",
+    "hint": "Consider why the object owns the update rather than exposing its field directly.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Validate the string and update the Address field.",
+        "feedback": "The method checks that the value can be used as an address before updating."
+      },
+      {
+        "id": "b",
+        "text": "Run the PrintAddress behavior without updating anything.",
+        "feedback": "Printing is a different method in the example."
+      },
+      {
+        "id": "c",
+        "text": "Replace the Customer class definition with the string.",
+        "feedback": "The operation changes the state of one object."
+      },
+      {
+        "id": "d",
+        "text": "Set the method name to the new address.",
+        "feedback": "The string is input data, not a change to the method identifier."
+      }
+    ]
+  },
+  {
+    "id": "c8-s37-1",
+    "chapter": 8,
+    "slide": 37,
+    "page": 603,
+    "important": true,
+    "topic": "Object properties",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture describes properties as a public way for external code to ask an object to show or change field values.",
+    "hint": "Think about providing a controlled alternative to direct manipulation.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Properties can offer an exposed interface to the fields."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Properties can offer an exposed interface to the fields."
+      }
+    ]
+  },
+  {
+    "id": "c8-s39-1",
+    "chapter": 8,
+    "slide": 39,
+    "page": 605,
+    "important": false,
+    "topic": "Scripting",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "How does the slide characterize a script when compared with a larger program?",
+    "hint": "Think about the scope and purpose of one small automation.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A smaller piece of code typically targeted at a specific task",
+        "feedback": "The lecture emphasizes scripts for tasks such as repetitive administration."
+      },
+      {
+        "id": "b",
+        "text": "A physical replacement for the operating system",
+        "feedback": "A script is code that runs in an environment."
+      },
+      {
+        "id": "c",
+        "text": "A collection of unrelated files stored in a database",
+        "feedback": "That does not define a script."
+      },
+      {
+        "id": "d",
+        "text": "Only a graphical diagram of source instructions",
+        "feedback": "A script is executable code, not a diagram."
+      }
+    ]
+  },
+  {
+    "id": "c8-s40-1",
+    "chapter": 8,
+    "slide": 40,
+    "page": 606,
+    "important": false,
+    "topic": "Batch files",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture uses a .CMD file to store a collection of Windows command-line instructions.",
+    "hint": "Recall how the commands are packaged for re-use.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide describes Windows batch files as command-line instructions stored in a .CMD file."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide describes Windows batch files as command-line instructions stored in a .CMD file."
+      }
+    ]
+  },
+  {
+    "id": "c8-s42-1",
+    "chapter": 8,
+    "slide": 42,
+    "page": 608,
+    "important": false,
+    "topic": "VBScript hosts",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which host environments does the Windows 10 lecture list for VBScript?",
+    "hint": "Choose the software listed for actually running the script.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Windows Script Host",
+        "feedback": "The slide names WSH as one host."
+      },
+      {
+        "id": "b",
+        "text": "Internet Explorer",
+        "feedback": "The Windows 10 slide includes it as a host example."
+      },
+      {
+        "id": "c",
+        "text": "IIS",
+        "feedback": "The slide includes Internet Information Services."
+      },
+      {
+        "id": "d",
+        "text": "The SQL catalog",
+        "feedback": "A catalog groups schemas, not VBScript host environments."
+      }
+    ]
+  },
+  {
+    "id": "c8-s43-1",
+    "chapter": 8,
+    "slide": 43,
+    "page": 609,
+    "important": false,
+    "topic": "VBScript example",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The VBScript example shows a loop that iterates only once.",
+    "hint": "Look for the starting and ending numbers in the pictured For line.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The example’s For i = 1 to 10 line expresses ten iterations."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The example’s For i = 1 to 10 line expresses ten iterations."
+      }
+    ]
+  },
+  {
+    "id": "c8-s46-1",
+    "chapter": 8,
+    "slide": 46,
+    "page": 612,
+    "important": true,
+    "topic": "Application packaging",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The deployment slide says tested code may be packaged as an executable or a script for the hosts that will run it.",
+    "hint": "Think about delivering code after development and testing.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. Both executable and script packaging are named for deploying the application."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. Both executable and script packaging are named for deploying the application."
+      }
+    ]
+  },
+  {
+    "id": "c8-s47-1",
+    "chapter": 8,
+    "slide": 47,
+    "page": 613,
+    "important": true,
+    "topic": "Single-platform software",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does a single-platform application target in the course model?",
+    "hint": "Consider the operating environment chosen before development.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A particular operating system or set of its versions",
+        "feedback": "The code is written and built for a chosen target environment."
+      },
+      {
+        "id": "b",
+        "text": "Any OS without a compatible build",
+        "feedback": "Broader compatibility is associated with other delivery models."
+      },
+      {
+        "id": "c",
+        "text": "Only a single user account",
+        "feedback": "The term describes the platform, not the number of users."
+      },
+      {
+        "id": "d",
+        "text": "An application that must be a webpage",
+        "feedback": "Single-platform software can be compiled and installed for its target OS."
+      }
+    ]
+  },
+  {
+    "id": "c8-s48-1",
+    "chapter": 8,
+    "slide": 48,
+    "page": 614,
+    "important": true,
+    "topic": "Single-platform trade-offs",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which trade-offs does the course identify for single-platform software?",
+    "hint": "Think about optimizing for a target and later moving to another environment.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "It may perform better on the target platform.",
+        "feedback": "Target-specific optimization can improve performance."
+      },
+      {
+        "id": "b",
+        "text": "It can be simpler to check for errors.",
+        "feedback": "Testing one target can simplify error checking."
+      },
+      {
+        "id": "c",
+        "text": "Porting to another platform can be difficult.",
+        "feedback": "The slide gives this as the drawback."
+      },
+      {
+        "id": "d",
+        "text": "It guarantees the same executable runs unchanged on Android and Windows.",
+        "feedback": "That contradicts the platform-specific nature of the development model."
+      }
+    ]
+  },
+  {
+    "id": "c8-s50-1",
+    "chapter": 8,
+    "slide": 50,
+    "page": 616,
+    "important": true,
+    "topic": "Cross-platform interoperability",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Creating a document on a PC and viewing it on a smartphone is the chapter’s example of interoperability.",
+    "hint": "Think about working with the same file across desktop and mobile systems.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The example lets a document move from the PC to a phone for viewing."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The example lets a document move from the PC to a phone for viewing."
+      }
+    ]
+  },
+  {
+    "id": "c8-s51-1",
+    "chapter": 8,
+    "slide": 51,
+    "page": 617,
+    "important": true,
+    "topic": "Browser-based delivery",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "In the web application model, what does the slide say is usually the only client required?",
+    "hint": "Identify the software that accesses a web server.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A compatible web browser",
+        "feedback": "A browser can access a web application on different client systems."
+      },
+      {
+        "id": "b",
+        "text": "A local compiler",
+        "feedback": "Users do not need to build the web application locally."
+      },
+      {
+        "id": "c",
+        "text": "A separate source-code editor",
+        "feedback": "Editing the program is not the client’s purpose."
+      },
+      {
+        "id": "d",
+        "text": "A copy of the server operating system",
+        "feedback": "Different client platforms can access the same service."
+      }
+    ]
+  },
+  {
+    "id": "c8-s52-1",
+    "chapter": 8,
+    "slide": 52,
+    "page": 618,
+    "important": true,
+    "topic": "Cross-platform compatibility",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which issues does the lecture identify as challenging for cross-platform design?",
+    "hint": "Look for variation among clients and the cost of a shared runtime.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Different display resolutions or orientations",
+        "feedback": "Visual layouts must accommodate differing screens."
+      },
+      {
+        "id": "b",
+        "text": "Different interpretations of standards by browsers",
+        "feedback": "Browser behavior can vary with product and version."
+      },
+      {
+        "id": "c",
+        "text": "Performance overhead in platform-independent environments",
+        "feedback": "The slide mentions challenges versus native execution."
+      },
+      {
+        "id": "d",
+        "text": "A requirement that every desktop use the same hardware",
+        "feedback": "The lesson highlights actual variation, not that requirement."
+      }
+    ]
+  },
+  {
+    "id": "c8-s53-1",
+    "chapter": 8,
+    "slide": 53,
+    "page": 619,
+    "important": true,
+    "topic": "Local application delivery",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "In the traditional local-install model, the application is executed by the local CPU.",
+    "hint": "Ask where the application runs after installation.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The application enters local memory and the local processor executes it."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The application enters local memory and the local processor executes it."
+      }
+    ]
+  },
+  {
+    "id": "c8-s54-1",
+    "chapter": 8,
+    "slide": 54,
+    "page": 620,
+    "important": true,
+    "topic": "Network application delivery",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "A client loses access to the local network. What happens in the server-executed delivery model on the slide?",
+    "hint": "Remember where the program is actually running.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The client cannot use the server application until connectivity returns.",
+        "feedback": "The client depends on the network path to the program."
+      },
+      {
+        "id": "b",
+        "text": "The application automatically runs on the disconnected client.",
+        "feedback": "The slide places execution on the server."
+      },
+      {
+        "id": "c",
+        "text": "The only effect is lower sound volume.",
+        "feedback": "The loss interrupts access to the running software."
+      },
+      {
+        "id": "d",
+        "text": "It keeps working if the user clears the browser cache.",
+        "feedback": "The problem is network access, not cached browser resources."
+      }
+    ]
+  },
+  {
+    "id": "c8-s55-1",
+    "chapter": 8,
+    "slide": 55,
+    "page": 621,
+    "important": true,
+    "topic": "Integrated development environments",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which components does the course list as common in an IDE?",
+    "hint": "Choose tools involved in writing, building or inspecting a program.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Code editor",
+        "feedback": "An editor is listed among the integrated tools."
+      },
+      {
+        "id": "b",
+        "text": "Compiler",
+        "feedback": "The compiler builds the program for an execution target."
+      },
+      {
+        "id": "c",
+        "text": "Debugger",
+        "feedback": "The debugger helps inspect and diagnose code behavior."
+      },
+      {
+        "id": "d",
+        "text": "An optical disc tray",
+        "feedback": "That is hardware, not an IDE component."
+      }
+    ]
+  },
+  {
+    "id": "c8-s56-1",
+    "chapter": 8,
+    "slide": 56,
+    "page": 622,
+    "important": true,
+    "topic": "IDE example",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The IDE illustration combines an editor and terminal access in the same interface.",
+    "hint": "Notice the editor area and Terminal label at the top.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The IDE screenshot shows the editor alongside interface controls for programmer tools such as the terminal."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The IDE screenshot shows the editor alongside interface controls for programmer tools such as the terminal."
+      }
+    ]
+  },
+  {
+    "id": "c8-s57-1",
+    "chapter": 8,
+    "slide": 57,
+    "page": 623,
+    "important": true,
+    "topic": "Application programming interfaces",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "What does API stand for in the programming lecture?",
+    "hint": "The last word describes a means for software to communicate.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Application Programming Interface",
+        "feedback": "This is the expansion given on the slide."
+      },
+      {
+        "id": "b",
+        "text": "Automated Program Installer",
+        "feedback": "The lecture does not use API to describe installing software."
+      },
+      {
+        "id": "c",
+        "text": "Application Process Interpreter",
+        "feedback": "An interpreter and an API serve different purposes."
+      },
+      {
+        "id": "d",
+        "text": "Advanced Peripheral Integration",
+        "feedback": "This is not the stated expansion."
+      }
+    ]
+  },
+  {
+    "id": "c8-s58-1",
+    "chapter": 8,
+    "slide": 58,
+    "page": 624,
+    "important": true,
+    "topic": "API connections",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The API diagram presents APIs as tools programmers can use to communicate with other services.",
+    "hint": "Follow the relation between the programmer and external components.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The figure describes APIs as a way to connect or communicate."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The figure describes APIs as a way to connect or communicate."
+      }
+    ]
+  },
+  {
+    "id": "c8-s59-1",
+    "chapter": 8,
+    "slide": 59,
+    "page": 625,
+    "important": true,
+    "topic": "OS APIs",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What solution does the lecture propose when a phone application needs to take a photo?",
+    "hint": "The underlying operating system already exposes the capability.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Use the operating system’s camera API.",
+        "feedback": "The API allows the app to call an existing device capability."
+      },
+      {
+        "id": "b",
+        "text": "Build a complete replacement operating system.",
+        "feedback": "The existing API avoids having to reimplement the capability."
+      },
+      {
+        "id": "c",
+        "text": "Use a SQL aggregate to capture the image.",
+        "feedback": "Aggregates summarize database values."
+      },
+      {
+        "id": "d",
+        "text": "Place the camera’s image data in source code before installation.",
+        "feedback": "That would not allow the user to take a new photo."
+      }
+    ]
+  },
+  {
+    "id": "c8-s49-1",
+    "chapter": 8,
+    "slide": 49,
+    "page": 615,
+    "important": true,
+    "topic": "Single-platform illustration",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The single-platform software slide shows editing a document in the Windows desktop edition of Microsoft Office.",
+    "hint": "Look for the desktop environment named under the screenshot.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The caption identifies the pictured edition as Microsoft Office for Windows desktop."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The pictured edition is the Windows desktop edition, as stated in the caption."
+      }
+    ]
+  },
+  {
+    "id": "c8-s4-1",
+    "chapter": 8,
+    "slide": 4,
+    "page": 570,
+    "important": false,
+    "topic": "Program sequence",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The introductory example describes a program as an ordered sequence the computer performs.",
+    "hint": "Think about whether execution is a set of unrelated actions.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide defines a program as a sequence of instructions."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide defines a program as a sequence of instructions."
+      }
+    ]
+  },
+  {
+    "id": "c8-s5-2",
+    "chapter": 8,
+    "slide": 5,
+    "page": 571,
+    "important": false,
+    "topic": "Input validation",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does the lecture’s sample program do if the user enters a value that is not a number?",
+    "hint": "Follow the invalid branch before either number is stored.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remind the user of the valid range and prompt again.",
+        "feedback": "The input verification loop requests a new value."
+      },
+      {
+        "id": "b",
+        "text": "Add the invalid value to the sum immediately.",
+        "feedback": "The example validates first."
+      },
+      {
+        "id": "c",
+        "text": "Skip the second input and finish.",
+        "feedback": "The program asks again rather than finishing."
+      },
+      {
+        "id": "d",
+        "text": "Treat the invalid input as an automatic zero.",
+        "feedback": "The lecture gives prompting again as the response."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s7-2",
+    "chapter": 8,
+    "slide": 7,
+    "page": 573,
+    "important": false,
+    "topic": "Routine boundaries",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The example’s End Routine prevents execution from falling into the first subroutine after the main routine completes.",
+    "hint": "Think about why a routine needs an explicit ending.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The explanation says the main routine closes at its ending."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The explanation says the main routine closes at its ending."
+      }
+    ]
+  },
+  {
+    "id": "c8-s8-1",
+    "chapter": 8,
+    "slide": 8,
+    "page": 574,
+    "important": false,
+    "topic": "Built-in functions",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Why does the programming example assume it does not need to implement addition or display output from scratch?",
+    "hint": "Identify the feature the example provides before user code.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The language already provides functions such as sum and write.",
+        "feedback": "The program can call provided functionality."
+      },
+      {
+        "id": "b",
+        "text": "End Routine automatically performs addition.",
+        "feedback": "It terminates the routine."
+      },
+      {
+        "id": "c",
+        "text": "Comments produce the calculation when interpreted.",
+        "feedback": "Comments are not executed."
+      },
+      {
+        "id": "d",
+        "text": "An array computes the result by existing.",
+        "feedback": "An array stores values rather than automatically adding them."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s9-1",
+    "chapter": 8,
+    "slide": 9,
+    "page": 575,
+    "important": false,
+    "topic": "Pseudocode",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What can describe program logic in plain English without using any one language’s exact syntax?",
+    "hint": "The discussion question compares structure with specific syntax.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pseudocode",
+        "feedback": "Pseudocode expresses the steps without requiring syntax valid in a particular language."
+      },
+      {
+        "id": "b",
+        "text": "Executable machine code",
+        "feedback": "Machine code must conform to the processor instruction format."
+      },
+      {
+        "id": "c",
+        "text": "A compiled binary",
+        "feedback": "A binary is a platform-targeted output of compilation."
+      },
+      {
+        "id": "d",
+        "text": "A SQL data type declaration",
+        "feedback": "That is written in the syntax of a particular query language."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s11-2",
+    "chapter": 8,
+    "slide": 11,
+    "page": 577,
+    "important": false,
+    "topic": "Choosing a language",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which factors does the course give for choosing a programming language after designing the logic?",
+    "hint": "Look for the intended application and who or what will run it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The type of program you are writing",
+        "feedback": "The language should fit the task."
+      },
+      {
+        "id": "b",
+        "text": "The target environment or platform",
+        "feedback": "The environment affects what can run."
+      },
+      {
+        "id": "c",
+        "text": "The page number of the lecture document",
+        "feedback": "This has no bearing on the program requirements."
+      },
+      {
+        "id": "d",
+        "text": "How many browser tabs are open while writing the code",
+        "feedback": "This does not determine the chosen language."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c8-s14-3",
+    "chapter": 8,
+    "slide": 14,
+    "page": 580,
+    "important": true,
+    "topic": "Compiled code examples",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which examples does the slide classify as compiled languages?",
+    "hint": "Use the examples under the compiled-language heading.",
+    "options": [
+      {
+        "id": "a",
+        "text": "C++",
+        "feedback": "The slide lists C++."
+      },
+      {
+        "id": "b",
+        "text": "COBOL",
+        "feedback": "It also names COBOL."
+      },
+      {
+        "id": "c",
+        "text": "Pascal",
+        "feedback": "Pascal is part of the same list."
+      },
+      {
+        "id": "d",
+        "text": "Python",
+        "feedback": "The following slide presents Python as interpreted."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c8-s15-3",
+    "chapter": 8,
+    "slide": 15,
+    "page": 581,
+    "important": true,
+    "topic": "Interpreter portability",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What is the condition for running the same interpreted program on another platform in the lecture’s model?",
+    "hint": "Think about what must translate the program at runtime on that platform.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A compatible interpreter must be available.",
+        "feedback": "The slide says portability depends on having the interpreter."
+      },
+      {
+        "id": "b",
+        "text": "The original executable must be copied without its source.",
+        "feedback": "The model runs the source in an interpreter."
+      },
+      {
+        "id": "c",
+        "text": "The programmer must install the original machine’s CPU.",
+        "feedback": "A new platform can use its own interpreter."
+      },
+      {
+        "id": "d",
+        "text": "An SQL result must contain the program’s code.",
+        "feedback": "The interpreter model does not require a query result."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s17-2",
+    "chapter": 8,
+    "slide": 17,
+    "page": 583,
+    "important": true,
+    "topic": "Assembly representation",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Assembly is described as human-readable text corresponding to machine instructions.",
+    "hint": "Separate the human-readable form from the binary encoding.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture uses this description for assembly language."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture uses this description for assembly language."
+      }
+    ]
+  },
+  {
+    "id": "c8-s18-2",
+    "chapter": 8,
+    "slide": 18,
+    "page": 584,
+    "important": true,
+    "topic": "Markup nesting",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Why does the lecture describe HTML and XML tags as nested?",
+    "hint": "Think about the parent–child arrangement of document elements.",
+    "options": [
+      {
+        "id": "a",
+        "text": "An element can contain other elements that describe parts of its content.",
+        "feedback": "Nested tags give the document a hierarchy."
+      },
+      {
+        "id": "b",
+        "text": "Tags must all be placed beside each other at one level.",
+        "feedback": "Nesting makes more than one level possible."
+      },
+      {
+        "id": "c",
+        "text": "Every tag performs an arithmetic instruction.",
+        "feedback": "Tags describe structure and data."
+      },
+      {
+        "id": "d",
+        "text": "Tags are the memory addresses executed by the CPU.",
+        "feedback": "Markup is used to express document structure."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s19-2",
+    "chapter": 8,
+    "slide": 19,
+    "page": 585,
+    "important": true,
+    "topic": "HTML document areas",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The head section can contain information that is not shown as the page’s main display.",
+    "hint": "Compare the head and body roles in the lecture’s HTML example.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide distinguishes the non-displayed head from the body content shown to the user."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide distinguishes the non-displayed head from the body content shown to the user."
+      }
+    ]
+  },
+  {
+    "id": "c8-s22-2",
+    "chapter": 8,
+    "slide": 22,
+    "page": 588,
+    "important": true,
+    "topic": "Variables",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which examples of data can a variable hold in the programming lecture?",
+    "hint": "The type depends on what is stored.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A text string",
+        "feedback": "The slide initializes a name variable with a string."
+      },
+      {
+        "id": "b",
+        "text": "A number",
+        "feedback": "The slide also lists numeric values."
+      },
+      {
+        "id": "c",
+        "text": "Only the label of a procedure",
+        "feedback": "The definition is about stored values in general."
+      },
+      {
+        "id": "d",
+        "text": "Only a fixed value that must never change",
+        "feedback": "The lecture distinguishes constants from variables."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c8-s24-2",
+    "chapter": 8,
+    "slide": 24,
+    "page": 590,
+    "important": true,
+    "topic": "Array indexing",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "Logons(0) identifies the first element in the lecture’s one-dimensional example.",
+    "hint": "Remember where counting begins in the example.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide uses zero-based indexing and assigns the first value to index 0."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide uses zero-based indexing and assigns the first value to index 0."
+      }
+    ]
+  },
+  {
+    "id": "c8-s25-3",
+    "chapter": 8,
+    "slide": 25,
+    "page": 591,
+    "important": true,
+    "topic": "Array layout",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "How many string elements does declare Logons(9,1) allow in the lecture’s zero-based example?",
+    "hint": "Count the valid rows and columns separately and multiply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "20",
+        "feedback": "Ten rows and two columns give 20 elements."
+      },
+      {
+        "id": "b",
+        "text": "9",
+        "feedback": "Nine is the largest first index, not the capacity."
+      },
+      {
+        "id": "c",
+        "text": "10",
+        "feedback": "Ten is the number of rows only."
+      },
+      {
+        "id": "d",
+        "text": "18",
+        "feedback": "This omits the zero-indexed row when counting."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s25-4",
+    "chapter": 8,
+    "slide": 25,
+    "page": 591,
+    "important": true,
+    "topic": "Array data types",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The multidimensional example describes every array element as using the same data type.",
+    "hint": "Consider the declaration at the end of the line.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide states that the logged names and displayed times are stored as strings in this example."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide states that the logged names and displayed times are stored as strings in this example."
+      }
+    ]
+  },
+  {
+    "id": "c8-s26-2",
+    "chapter": 8,
+    "slide": 26,
+    "page": 592,
+    "important": true,
+    "topic": "Conditional logic",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "A programmer wants an action to run once if a numeric comparison succeeds and to skip it otherwise. Which structure from the slide fits?",
+    "hint": "The action only needs a choice, not repeated execution.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A conditional branch",
+        "feedback": "A conditional branch selects an execution path based on a test."
+      },
+      {
+        "id": "b",
+        "text": "A loop that runs indefinitely",
+        "feedback": "The stated requirement has no repetition."
+      },
+      {
+        "id": "c",
+        "text": "An array declaration",
+        "feedback": "That defines storage, not a choice."
+      },
+      {
+        "id": "d",
+        "text": "A constant",
+        "feedback": "That fixes a value rather than controlling the path."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s27-2",
+    "chapter": 8,
+    "slide": 27,
+    "page": 593,
+    "important": true,
+    "topic": "While loop tracing",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "In the slide’s Do While i <= 100 example, if i is 100 at the top of the loop, what value is printed on that iteration?",
+    "hint": "Read whether i changes before or after the print statement.",
+    "options": [
+      {
+        "id": "a",
+        "text": "101",
+        "feedback": "The condition is true at 100; the body increments i before printing."
+      },
+      {
+        "id": "b",
+        "text": "100",
+        "feedback": "This ignores the increment before print."
+      },
+      {
+        "id": "c",
+        "text": "Nothing",
+        "feedback": "The condition includes equality, so the body runs."
+      },
+      {
+        "id": "d",
+        "text": "99",
+        "feedback": "The example adds one rather than subtracting one."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s28-3",
+    "chapter": 8,
+    "slide": 28,
+    "page": 594,
+    "important": true,
+    "topic": "Boolean evaluation",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "If both inputs are true, which operator from the slide returns false for that pair?",
+    "hint": "Compare whether the operation allows both inputs to succeed.",
+    "options": [
+      {
+        "id": "a",
+        "text": "XOR",
+        "feedback": "Exclusive OR succeeds only when exactly one is true."
+      },
+      {
+        "id": "b",
+        "text": "AND",
+        "feedback": "Both true satisfies AND."
+      },
+      {
+        "id": "c",
+        "text": "OR",
+        "feedback": "OR accepts one or both as true."
+      },
+      {
+        "id": "d",
+        "text": "==",
+        "feedback": "Two equal Boolean values pass equality."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s28-4",
+    "chapter": 8,
+    "slide": 28,
+    "page": 594,
+    "important": true,
+    "topic": "Comparison operators",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each comparison with the condition it tests.",
+    "hint": "Watch which operators include the boundary value.",
+    "pairs": [
+      {
+        "left": "<",
+        "right": "Strictly smaller",
+        "feedback": "Equality does not satisfy this test."
+      },
+      {
+        "left": "<=",
+        "right": "Smaller or equal",
+        "feedback": "The boundary passes."
+      },
+      {
+        "left": ">=",
+        "right": "Greater or equal",
+        "feedback": "The condition includes the boundary on the other side."
+      }
+    ]
+  },
+  {
+    "id": "c8-s29-2",
+    "chapter": 8,
+    "slide": 29,
+    "page": 595,
+    "important": true,
+    "topic": "Procedures and functions",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Why can the caller use the Verify function’s result in another conditional check?",
+    "hint": "Look for the extra value sent back to the main program.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The function returns a Boolean IsNumber value.",
+        "feedback": "The caller can use true or false for its own control flow."
+      },
+      {
+        "id": "b",
+        "text": "Procedures always store all outcomes in global memory automatically.",
+        "feedback": "The example contrasts procedures and returning a value."
+      },
+      {
+        "id": "c",
+        "text": "The function changes the source text of the caller.",
+        "feedback": "It returns data instead."
+      },
+      {
+        "id": "d",
+        "text": "A comment turns into a conditional expression when executed.",
+        "feedback": "Comments are ignored during execution."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s30-2",
+    "chapter": 8,
+    "slide": 30,
+    "page": 596,
+    "important": true,
+    "topic": "Comments",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "A developer can add an explanatory comment without making the compiler execute that text as an instruction.",
+    "hint": "Consider the different audiences for a comment and a program statement.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide says the compiler or interpreter ignores comment lines."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide says the compiler or interpreter ignores comment lines."
+      }
+    ]
+  },
+  {
+    "id": "c8-s31-1",
+    "chapter": 8,
+    "slide": 31,
+    "page": 597,
+    "important": true,
+    "topic": "Language and program structure review",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each pattern in the discussion review to the concept it illustrates.",
+    "hint": "Distinguish executable instructions, document structure and translation timing.",
+    "pairs": [
+      {
+        "left": "A binary is built before the program runs",
+        "right": "Compiled language",
+        "feedback": "Compilation produces machine code before the example executes."
+      },
+      {
+        "left": "A runtime tool processes the source when it runs",
+        "right": "Interpreted language",
+        "feedback": "The lecture uses an interpreter at runtime."
+      },
+      {
+        "left": "Nested tags describe the pieces of a document",
+        "right": "Markup language",
+        "feedback": "Tags describe data and structure for a client."
+      }
+    ]
+  },
+  {
+    "id": "c8-s33-2",
+    "chapter": 8,
+    "slide": 33,
+    "page": 599,
+    "important": true,
+    "topic": "Object instances",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "Two objects can be built from the same class template while maintaining separate field values.",
+    "hint": "Consider the difference between a template and the instances made from it.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide defines objects as individual instances with their own values."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide defines objects as individual instances with their own values."
+      }
+    ]
+  },
+  {
+    "id": "c8-s36-2",
+    "chapter": 8,
+    "slide": 36,
+    "page": 602,
+    "important": true,
+    "topic": "Object methods",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The example PrintAddress method lets a caller find out the value of the Address field without directly manipulating it.",
+    "hint": "Think about what behavior the object exposes.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide gives PrintAddress as a way for other program code to obtain the current field value."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide gives PrintAddress as a way for other program code to obtain the current field value."
+      }
+    ]
+  },
+  {
+    "id": "c8-s38-1",
+    "chapter": 8,
+    "slide": 38,
+    "page": 604,
+    "important": false,
+    "topic": "Scripting language categories",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match a scripting example with the scope described in the slide.",
+    "hint": "Distinguish general-purpose scripts from tools connected to one operating environment.",
+    "pairs": [
+      {
+        "left": "JavaScript or Perl",
+        "right": "General-purpose scripting",
+        "feedback": "These are the examples given in this group."
+      },
+      {
+        "left": "Windows Command Script",
+        "right": "Platform-interlinked scripting",
+        "feedback": "The slide gives Windows Command Script as tied to a specific platform."
+      }
+    ]
+  },
+  {
+    "id": "c8-s40-2",
+    "chapter": 8,
+    "slide": 40,
+    "page": 606,
+    "important": false,
+    "topic": "Windows batch execution",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which ways does the slide give to run a saved batch file?",
+    "hint": "Think of the text and graphical interfaces.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Call its name from the command line",
+        "feedback": "The slide describes launching it by name."
+      },
+      {
+        "id": "b",
+        "text": "Double-click it in File Explorer",
+        "feedback": "The slide includes this graphical option."
+      },
+      {
+        "id": "c",
+        "text": "Define it as a database index",
+        "feedback": "That is unrelated to running a script."
+      },
+      {
+        "id": "d",
+        "text": "Install it as computer firmware",
+        "feedback": "The slide does not require firmware changes."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c8-s42-2",
+    "chapter": 8,
+    "slide": 42,
+    "page": 608,
+    "important": false,
+    "topic": "VBScript execution",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture says VBScript can be run from either the command line or the Windows graphical interface in a host environment.",
+    "hint": "Think of the two entry points the slide lists.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide describes both methods but still requires a script host."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide describes both methods but still requires a script host."
+      }
+    ]
+  },
+  {
+    "id": "c8-s46-2",
+    "chapter": 8,
+    "slide": 46,
+    "page": 612,
+    "important": true,
+    "topic": "Software deployment",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each software delivery term to its role in the lecture’s sequence.",
+    "hint": "Follow what happens after the developer writes and tests the program.",
+    "pairs": [
+      {
+        "left": "Packaging",
+        "right": "Put code into an executable or script form",
+        "feedback": "This prepares the program for deployment."
+      },
+      {
+        "left": "Deployment host",
+        "right": "The target machine that runs the software",
+        "feedback": "The packaged program is delivered to hosts where it executes."
+      }
+    ]
+  },
+  {
+    "id": "c8-s48-2",
+    "chapter": 8,
+    "slide": 48,
+    "page": 614,
+    "important": true,
+    "topic": "Cross-platform porting",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "A team optimized an application for one desktop OS and now wants it on a mobile OS. What work does the slide warn may be difficult?",
+    "hint": "Compare tuning for a target with supporting a different one.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porting the application to the new platform",
+        "feedback": "The single-platform slide highlights difficulty moving to another environment."
+      },
+      {
+        "id": "b",
+        "text": "Calculating the number of users with a database aggregate",
+        "feedback": "This is unrelated to OS compatibility."
+      },
+      {
+        "id": "c",
+        "text": "Changing the website’s address only",
+        "feedback": "A URL change does not port native software."
+      },
+      {
+        "id": "d",
+        "text": "Renaming the executable extension",
+        "feedback": "Compatibility depends on more than its name."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s51-2",
+    "chapter": 8,
+    "slide": 51,
+    "page": 617,
+    "important": true,
+    "topic": "Input across platforms",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The chapter warns that controls designed for a mouse and keyboard may be awkward on a phone touchscreen.",
+    "hint": "Consider how the input hardware differs.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The web-based delivery slide calls this a cross-platform design challenge."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The web-based delivery slide calls this a cross-platform design challenge."
+      }
+    ]
+  },
+  {
+    "id": "c8-s53-2",
+    "chapter": 8,
+    "slide": 53,
+    "page": 619,
+    "important": true,
+    "topic": "Local execution and connectivity",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "A locally installed application needs an Internet connection for every launch even when it uses no network features in the lecture’s model.",
+    "hint": "Separate where the software executes from features that require connectivity.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. The slide says local execution itself needs no network unless the app uses network features."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. The slide says local execution itself needs no network unless the app uses network features."
+      }
+    ]
+  },
+  {
+    "id": "c8-s54-2",
+    "chapter": 8,
+    "slide": 54,
+    "page": 620,
+    "important": true,
+    "topic": "Server application delivery",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which properties does the lecture give for software executed on a network server?",
+    "hint": "Identify the client’s role, where the data lives and the connection requirements.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Client access can use a remote terminal.",
+        "feedback": "The slide names a remote terminal or viewer."
+      },
+      {
+        "id": "b",
+        "text": "Centralizing data can make backups easier.",
+        "feedback": "The slide describes this as an advantage."
+      },
+      {
+        "id": "c",
+        "text": "The model can operate without client Internet access on a local network.",
+        "feedback": "The slide distinguishes the local network from public Internet access."
+      },
+      {
+        "id": "d",
+        "text": "The application executes on each disconnected client.",
+        "feedback": "The server runs the application in this model."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c8-s55-2",
+    "chapter": 8,
+    "slide": 55,
+    "page": 621,
+    "important": true,
+    "topic": "IDE functions",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each development tool in the IDE list to the role it can serve.",
+    "hint": "Separate changing code, building it and diagnosing problems.",
+    "pairs": [
+      {
+        "left": "Code editor",
+        "right": "Write and edit the source",
+        "feedback": "The editor handles the source text."
+      },
+      {
+        "left": "Compiler",
+        "right": "Transform the source into executable form where applicable",
+        "feedback": "The compiler builds the code."
+      },
+      {
+        "left": "Debugger",
+        "right": "Inspect the program to help diagnose problems",
+        "feedback": "A debugger is used to understand execution behavior."
+      }
+    ]
+  },
+  {
+    "id": "c8-s57-2",
+    "chapter": 8,
+    "slide": 57,
+    "page": 623,
+    "important": true,
+    "topic": "API protocols and tools",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The API definition mentions both protocols and tools for building applications.",
+    "hint": "Think about more than just a single method name.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. Both protocols and tools are explicitly part of the slide’s definition."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. Both protocols and tools are explicitly part of the slide’s definition."
+      }
+    ]
+  },
+  {
+    "id": "c8-s58-2",
+    "chapter": 8,
+    "slide": 58,
+    "page": 624,
+    "important": true,
+    "topic": "API destinations",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "What can the programmer communicate with through APIs in the course’s diagram?",
+    "hint": "Read the three destinations on the right of the illustration.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Databases",
+        "feedback": "The database icon is labeled as a destination."
+      },
+      {
+        "id": "b",
+        "text": "Systems",
+        "feedback": "System icons appear in the center branch."
+      },
+      {
+        "id": "c",
+        "text": "Other apps",
+        "feedback": "The lower branch points to other apps."
+      },
+      {
+        "id": "d",
+        "text": "A printed page without a computing interface",
+        "feedback": "This is not an endpoint shown in the diagram."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c8-s14-4",
+    "chapter": 8,
+    "slide": 14,
+    "page": 580,
+    "important": true,
+    "topic": "Compiled language output",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide says machine code is expressed in ones and zeros that the CPU can process.",
+    "hint": "Consider the difference between source text and executable output.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide describes the binary representation of machine instructions."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide describes the binary representation of machine instructions."
+      }
+    ]
+  },
+  {
+    "id": "c8-s16-2",
+    "chapter": 8,
+    "slide": 16,
+    "page": 582,
+    "important": true,
+    "topic": "Query languages",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The query-language slide says the stated retrieval code does not need to be compiled independently first.",
+    "hint": "Separate a database request from a compiled standalone program.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide contrasts the retrieval request with building an executable."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide contrasts the retrieval request with building an executable."
+      }
+    ]
+  },
+  {
+    "id": "c8-s22-3",
+    "chapter": 8,
+    "slide": 22,
+    "page": 588,
+    "important": true,
+    "topic": "Variables in pseudocode",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "In the given pseudocode, FirstName starts with Andy and is then assigned a name fetched from a data store. Which value is available after the assignment?",
+    "hint": "Trace what happens when a new value is assigned to a variable.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The name retrieved from the data store",
+        "feedback": "The later assignment replaces the initial value."
+      },
+      {
+        "id": "b",
+        "text": "Andy in all cases",
+        "feedback": "Andy was only the initial value."
+      },
+      {
+        "id": "c",
+        "text": "Both values as two separate array elements",
+        "feedback": "The slide uses a single string variable."
+      },
+      {
+        "id": "d",
+        "text": "It always becomes true or false.",
+        "feedback": "The variable stores a string, not the result of a Boolean test."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s28-5",
+    "chapter": 8,
+    "slide": 28,
+    "page": 594,
+    "important": true,
+    "topic": "Comparison boundaries",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which expression evaluates to true when x equals 25 while rejecting values above 25?",
+    "hint": "Select the comparison with the correct direction and inclusive boundary.",
+    "options": [
+      {
+        "id": "a",
+        "text": "x <= 25",
+        "feedback": "The expression accepts 25 and every smaller value."
+      },
+      {
+        "id": "b",
+        "text": "x < 25",
+        "feedback": "This rejects the boundary value 25."
+      },
+      {
+        "id": "c",
+        "text": "x > 25",
+        "feedback": "This accepts values above 25 instead."
+      },
+      {
+        "id": "d",
+        "text": "x != 25",
+        "feedback": "This rejects 25 and also accepts values above it."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c8-s53-3",
+    "chapter": 8,
+    "slide": 53,
+    "page": 619,
+    "important": true,
+    "topic": "Local application file locations",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The course says a local application’s data files are usually stored in a user folder rather than in the application folder.",
+    "hint": "Distinguish where the software is installed and where its working data is kept.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The example separates the program folder from ordinary user data."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The example separates the program folder from ordinary user data."
+      }
+    ]
+  }
+]

@@ -1,0 +1,2760 @@
+[
+  {
+    "id": "c3-s2-1",
+    "chapter": 3,
+    "slide": 2,
+    "page": 89,
+    "important": true,
+    "topic": "System components",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "When a program starts, where are its instructions loaded for execution?",
+    "hint": "Distinguish active working memory from long-term storage.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "System RAM",
+        "feedback": "The CPU works with the program instructions loaded into system memory."
+      },
+      {
+        "id": "b",
+        "text": "Optical disc",
+        "feedback": "An optical disc can store files persistently; it is not system working memory."
+      },
+      {
+        "id": "c",
+        "text": "Graphics memory",
+        "feedback": "Graphics resources are different from the system RAM described here."
+      },
+      {
+        "id": "d",
+        "text": "Firmware storage",
+        "feedback": "Firmware storage contains low-level startup software."
+      }
+    ]
+  },
+  {
+    "id": "c3-s3-1",
+    "chapter": 3,
+    "slide": 3,
+    "page": 90,
+    "important": true,
+    "topic": "Volatility",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "A non-volatile storage device must remain powered to retain its contents.",
+    "hint": "Think of what happens to files after shutdown.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. Storage that retains data after power is removed is non-volatile."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. Storage that retains data after power is removed is non-volatile."
+      }
+    ]
+  },
+  {
+    "id": "c3-s4-1",
+    "chapter": 3,
+    "slide": 4,
+    "page": 91,
+    "important": true,
+    "topic": "Fixed drives",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each fixed-drive concept to its role or technology.",
+    "hint": "Separate the underlying storage medium from a use of disk space.",
+    "pairs": [
+      {
+        "left": "HDD",
+        "right": "Magnetic disk storage",
+        "feedback": "Hard disk drives store data magnetically."
+      },
+      {
+        "left": "SSD",
+        "right": "Flash storage",
+        "feedback": "The slide describes SSDs as using transistor-based flash."
+      },
+      {
+        "left": "Virtual memory",
+        "right": "Disk space supplementing RAM",
+        "feedback": "The disk can provide an extension to system memory, at lower speed."
+      }
+    ]
+  },
+  {
+    "id": "c3-s6-1",
+    "chapter": 3,
+    "slide": 6,
+    "page": 93,
+    "important": false,
+    "topic": "Drive interfaces",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does the slide identify as the basic signaling difference between SATA and PATA?",
+    "hint": "Read the first letter in each interface’s full name.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "SATA is serial and PATA is parallel.",
+        "feedback": "SATA uses a serial connection, unlike the parallel PATA arrangement."
+      },
+      {
+        "id": "b",
+        "text": "SATA is parallel and PATA is serial.",
+        "feedback": "This reverses the interfaces."
+      },
+      {
+        "id": "c",
+        "text": "Both are parallel.",
+        "feedback": "This is true of PATA but not SATA."
+      },
+      {
+        "id": "d",
+        "text": "Both are serial.",
+        "feedback": "This is true of SATA but not PATA."
+      }
+    ]
+  },
+  {
+    "id": "c3-s7-1",
+    "chapter": 3,
+    "slide": 7,
+    "page": 94,
+    "important": true,
+    "topic": "Magnetic disk delays",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each magnetic disk delay to what has to move.",
+    "hint": "One delay is caused by the heads and one by the moving platter.",
+    "pairs": [
+      {
+        "left": "Seek time",
+        "right": "The head reaches the target location",
+        "feedback": "The read/write head must move to the appropriate track location."
+      },
+      {
+        "left": "Rotational delay",
+        "right": "The desired sector rotates under the head",
+        "feedback": "The platter has to rotate to bring the target sector into position."
+      }
+    ]
+  },
+  {
+    "id": "c3-s8-1",
+    "chapter": 3,
+    "slide": 8,
+    "page": 95,
+    "important": false,
+    "topic": "Disk geometry",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each disk geometry term to its meaning.",
+    "hint": "Distinguish the smallest addressable unit from circular paths and their stack.",
+    "pairs": [
+      {
+        "left": "Sector",
+        "right": "Smallest addressable data unit in the disk geometry",
+        "feedback": "A sector is smaller than a full track."
+      },
+      {
+        "left": "Track",
+        "right": "Circular path at a fixed radius",
+        "feedback": "A disk head reads a track at one radius at a time."
+      },
+      {
+        "left": "Cylinder",
+        "right": "Corresponding tracks stacked across platters",
+        "feedback": "The cylinder groups tracks with the same track number."
+      }
+    ]
+  },
+  {
+    "id": "c3-s9-1",
+    "chapter": 3,
+    "slide": 9,
+    "page": 96,
+    "important": false,
+    "topic": "Logical block addressing",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "With LBA, the disk firmware translates logical addresses into physical disk locations.",
+    "hint": "Consider who resolves the numbered block to a location.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. LBA assigns each block a logical address; the disk firmware translates it."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. LBA assigns each block a logical address; the disk firmware translates it."
+      }
+    ]
+  },
+  {
+    "id": "c3-s12-1",
+    "chapter": 3,
+    "slide": 12,
+    "page": 99,
+    "important": false,
+    "topic": "Partitioning",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Why does the GPT layout retain a protective MBR?",
+    "hint": "Think about tools that understand the older partitioning scheme only.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "To prevent older partitioning tools from seeing the disk as free space",
+        "feedback": "The protective record lets older tools see that the disk is occupied."
+      },
+      {
+        "id": "b",
+        "text": "To store the operating system’s RAM cache",
+        "feedback": "The protective MBR concerns disk partitions, not the RAM cache."
+      },
+      {
+        "id": "c",
+        "text": "To make every GPT partition a separate physical drive",
+        "feedback": "Partitions remain logical areas on existing storage."
+      },
+      {
+        "id": "d",
+        "text": "To reserve a recovery partition for user files",
+        "feedback": "The slide gives compatibility with older disk tools as the purpose."
+      }
+    ]
+  },
+  {
+    "id": "c3-s13-1",
+    "chapter": 3,
+    "slide": 13,
+    "page": 100,
+    "important": true,
+    "topic": "SSD design",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which attributes does the slide associate with solid-state drives?",
+    "hint": "Look at the medium, moving parts and board connection example.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "No moving parts",
+        "feedback": "SSDs avoid the mechanical parts of HDDs."
+      },
+      {
+        "id": "b",
+        "text": "NAND flash in most SSDs",
+        "feedback": "The slide identifies NAND as the common technology."
+      },
+      {
+        "id": "c",
+        "text": "Direct motherboard connection for the M.2 example",
+        "feedback": "The slide describes M.2 as a cable-free board connection."
+      },
+      {
+        "id": "d",
+        "text": "Rotating magnetic platters",
+        "feedback": "These are components of mechanical hard drives."
+      }
+    ]
+  },
+  {
+    "id": "c3-s14-1",
+    "chapter": 3,
+    "slide": 14,
+    "page": 101,
+    "important": true,
+    "topic": "Flash writes",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The slide explains that flash can be overwritten repeatedly without an erase step.",
+    "hint": "Think about the block-level operation before rewriting.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. A flash erase block must be erased before it can be rewritten."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. A flash erase block must be erased before it can be rewritten."
+      }
+    ]
+  },
+  {
+    "id": "c3-s15-1",
+    "chapter": 3,
+    "slide": 15,
+    "page": 102,
+    "important": true,
+    "topic": "Wear leveling",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What does SSD wear leveling do when data is updated?",
+    "hint": "Think about how many writes any one flash cell can tolerate.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Spreads writes across the drive",
+        "feedback": "Moving updates across cells avoids concentrating wear in a few places."
+      },
+      {
+        "id": "b",
+        "text": "Directs every write to the same block",
+        "feedback": "Concentrating writes produces the wear the technique aims to avoid."
+      },
+      {
+        "id": "c",
+        "text": "Moves all writes permanently to system RAM",
+        "feedback": "Wear leveling operates on flash storage itself."
+      },
+      {
+        "id": "d",
+        "text": "Reads disks with a laser to avoid surface wear",
+        "feedback": "Laser reading describes optical storage."
+      }
+    ]
+  },
+  {
+    "id": "c3-s16-1",
+    "chapter": 3,
+    "slide": 16,
+    "page": 103,
+    "important": true,
+    "topic": "Optical storage",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "Optical drives use laser light to read stored data.",
+    "hint": "The name refers to the read mechanism.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The laser is the feature used to explain the term optical."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The laser is the feature used to explain the term optical."
+      }
+    ]
+  },
+  {
+    "id": "c3-s17-1",
+    "chapter": 3,
+    "slide": 17,
+    "page": 104,
+    "important": true,
+    "topic": "Portable storage",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Where does the USB thumb drive described in the slide connect?",
+    "hint": "The same connection is used by many peripherals.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A USB port",
+        "feedback": "The lecture describes the thumb drive as plugging into a spare USB port."
+      },
+      {
+        "id": "b",
+        "text": "An RJ-45 connector",
+        "feedback": "RJ-45 is used by the wired network examples."
+      },
+      {
+        "id": "c",
+        "text": "A VGA port",
+        "feedback": "VGA carries a display signal."
+      },
+      {
+        "id": "d",
+        "text": "A microphone jack",
+        "feedback": "The microphone jack is an audio input."
+      }
+    ]
+  },
+  {
+    "id": "c3-s18-1",
+    "chapter": 3,
+    "slide": 18,
+    "page": 105,
+    "important": true,
+    "topic": "Network storage",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What lets authorized network clients use the storage exposed by a NAS appliance?",
+    "hint": "The question concerns access over the network after installation.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "File-sharing protocols",
+        "feedback": "A NAS exposes storage devices through network file-sharing protocols."
+      },
+      {
+        "id": "b",
+        "text": "The internal memory bus",
+        "feedback": "That bus connects system memory and processor components inside a machine."
+      },
+      {
+        "id": "c",
+        "text": "A shared HDMI signal",
+        "feedback": "HDMI carries media signals rather than serving network files."
+      },
+      {
+        "id": "d",
+        "text": "A video capture interface",
+        "feedback": "A capture interface transfers audiovisual input, not shared files."
+      }
+    ]
+  },
+  {
+    "id": "c3-s19-1",
+    "chapter": 3,
+    "slide": 19,
+    "page": 106,
+    "important": true,
+    "topic": "Direct-attached storage",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "A disk directly attached to a computer can be shared by that computer over a network.",
+    "hint": "Consider whether local attachment prevents the host from sharing the files.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The host can share an internal or external attached drive or a folder on it."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The host can share an internal or external attached drive or a folder on it."
+      }
+    ]
+  },
+  {
+    "id": "c3-s20-1",
+    "chapter": 3,
+    "slide": 20,
+    "page": 107,
+    "important": true,
+    "topic": "Cloud storage",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which ways of operating cloud storage services are mentioned in the lecture?",
+    "hint": "Focus on the software a user can use to reach the service.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A web browser",
+        "feedback": "The slide lists browser access for cloud services."
+      },
+      {
+        "id": "b",
+        "text": "A smartphone or tablet app",
+        "feedback": "Mobile apps are another client type in the slide."
+      },
+      {
+        "id": "c",
+        "text": "The built-in OneDrive client in Windows 10",
+        "feedback": "The slide gives it as a Windows example."
+      },
+      {
+        "id": "d",
+        "text": "An optical disc drive",
+        "feedback": "The slide’s methods use client software for a cloud service."
+      }
+    ]
+  },
+  {
+    "id": "c3-s21-1",
+    "chapter": 3,
+    "slide": 21,
+    "page": 108,
+    "important": true,
+    "topic": "Graphics processing",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "A GPU can process many pieces of data simultaneously and free the CPU for other work.",
+    "hint": "Consider the processor’s parallel work.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide links GPU parallel processing and fast calculations to reducing CPU work."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide links GPU parallel processing and fast calculations to reducing CPU work."
+      }
+    ]
+  },
+  {
+    "id": "c3-s22-1",
+    "chapter": 3,
+    "slide": 22,
+    "page": 109,
+    "important": true,
+    "topic": "Motherboard compatibility",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What must be verified before installing an upgrade component described on the motherboard slide?",
+    "hint": "Check how parts fit and communicate with the board.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Compatibility with the motherboard",
+        "feedback": "The slide says incompatible components cannot be installed."
+      },
+      {
+        "id": "b",
+        "text": "The system folder name",
+        "feedback": "The folder name is unrelated to the physical upgrade constraint."
+      },
+      {
+        "id": "c",
+        "text": "The network’s SSID",
+        "feedback": "The wireless network name is unrelated to board compatibility."
+      },
+      {
+        "id": "d",
+        "text": "The size of the target file",
+        "feedback": "File size does not establish whether a part works with the board."
+      }
+    ]
+  },
+  {
+    "id": "c3-s23-1",
+    "chapter": 3,
+    "slide": 23,
+    "page": 110,
+    "important": true,
+    "topic": "Microprocessors",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The CPU is described as capable of carrying out simple instructions very quickly.",
+    "hint": "Think about what the lecture means by calling the CPU the brain of the computer.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The comparison refers to instruction processing, not the ability to think."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The comparison refers to instruction processing, not the ability to think."
+      }
+    ]
+  },
+  {
+    "id": "c3-s24-1",
+    "chapter": 3,
+    "slide": 24,
+    "page": 111,
+    "important": true,
+    "topic": "CPU instruction cycle",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each CPU action to the step or component described in the slide.",
+    "hint": "Follow the instruction from memory to the saved result.",
+    "pairs": [
+      {
+        "left": "Fetch",
+        "right": "Control unit takes the next instruction from system memory",
+        "feedback": "Fetching places the instruction in the pipeline."
+      },
+      {
+        "left": "Decode",
+        "right": "Control unit interprets the fetched instruction",
+        "feedback": "The control unit decodes the instruction before execution."
+      },
+      {
+        "left": "Execute a calculation",
+        "right": "Arithmetic Logic Unit",
+        "feedback": "A decoded instruction may be passed to the ALU."
+      },
+      {
+        "left": "Write back",
+        "right": "Register or system memory",
+        "feedback": "The execution result is written back to one of those destinations."
+      }
+    ]
+  },
+  {
+    "id": "c3-s27-1",
+    "chapter": 3,
+    "slide": 27,
+    "page": 114,
+    "important": false,
+    "topic": "Processor protection",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Why does a CPU restrict some memory operations performed by a running process?",
+    "hint": "Think about how separate programs share the same machine.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "To prevent a process from reading or writing another process’s memory",
+        "feedback": "Protection keeps a process within its allowed memory access."
+      },
+      {
+        "id": "b",
+        "text": "To convert persistent storage into RAM",
+        "feedback": "Virtual memory supplements RAM but does not explain the protection rule."
+      },
+      {
+        "id": "c",
+        "text": "To replace the interrupt mechanism",
+        "feedback": "Interrupts preempt processes when events occur; they serve another purpose."
+      },
+      {
+        "id": "d",
+        "text": "To make all instructions privileged",
+        "feedback": "The system restricts particular instructions instead of making every instruction privileged."
+      }
+    ]
+  },
+  {
+    "id": "c3-s28-1",
+    "chapter": 3,
+    "slide": 28,
+    "page": 115,
+    "important": false,
+    "topic": "CPU privilege modes",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each CPU privilege concept to its role.",
+    "hint": "Consider what application code must ask the operating system to do.",
+    "pairs": [
+      {
+        "left": "Kernel mode",
+        "right": "Privileged instructions are available",
+        "feedback": "The kernel can access system memory and execute privileged instructions."
+      },
+      {
+        "left": "User mode",
+        "right": "Privileged instructions are restricted",
+        "feedback": "An ordinary program has limited direct access."
+      },
+      {
+        "left": "System call",
+        "right": "A request from a user program to the OS",
+        "feedback": "It is the described path for asking the OS to perform protected work."
+      }
+    ]
+  },
+  {
+    "id": "c3-s34-1",
+    "chapter": 3,
+    "slide": 34,
+    "page": 121,
+    "important": true,
+    "topic": "System memory",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "Dedicated RAM and long-term disk storage are identified as the same system resource.",
+    "hint": "Consider which resource is persistent.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The slide separates RAM given to running processes from long-term disk storage."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The slide separates RAM given to running processes from long-term disk storage."
+      }
+    ]
+  },
+  {
+    "id": "c3-s35-1",
+    "chapter": 3,
+    "slide": 35,
+    "page": 122,
+    "important": true,
+    "topic": "Memory performance",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "Why use RAM for active program data when a hard disk is available?",
+    "hint": "Compare the access speeds of working memory and mass storage.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "RAM accesses active data faster.",
+        "feedback": "The slide describes RAM access as much faster than access to a hard disk."
+      },
+      {
+        "id": "b",
+        "text": "RAM is intended for long-term file retention.",
+        "feedback": "RAM is volatile."
+      },
+      {
+        "id": "c",
+        "text": "A hard disk cannot hold program files.",
+        "feedback": "Program files may reside on persistent disks."
+      },
+      {
+        "id": "d",
+        "text": "A hard disk uses the same access path and speed.",
+        "feedback": "The slide explicitly distinguishes the speeds."
+      }
+    ]
+  },
+  {
+    "id": "c3-s36-1",
+    "chapter": 3,
+    "slide": 36,
+    "page": 123,
+    "important": true,
+    "topic": "RAM capacity",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which effects does the chapter associate with more system RAM?",
+    "hint": "Think about the working data that can stay in memory.",
+    "correct": [
+      "a",
+      "b"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Working with more applications at once",
+        "feedback": "Multiple programs can keep more active data in RAM."
+      },
+      {
+        "id": "b",
+        "text": "Manipulating larger files",
+        "feedback": "Larger working data can fit without as much reliance on disk."
+      },
+      {
+        "id": "c",
+        "text": "Increasing disk speed directly",
+        "feedback": "More RAM does not change how quickly the disk itself is accessed."
+      },
+      {
+        "id": "d",
+        "text": "Making memory non-volatile",
+        "feedback": "Added RAM still requires power to retain its contents."
+      }
+    ]
+  },
+  {
+    "id": "c3-s40-1",
+    "chapter": 3,
+    "slide": 40,
+    "page": 127,
+    "important": false,
+    "topic": "Fragmentation",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Why might an array allocation fail even when the total available memory exceeds the array size?",
+    "hint": "Consider how free memory may be distributed.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The free space may be split into small noncontiguous pieces.",
+        "feedback": "The slide explains that arrays require contiguous blocks of memory."
+      },
+      {
+        "id": "b",
+        "text": "All free space must be one block before any program can run.",
+        "feedback": "The problem depends on the size of the requested contiguous allocation."
+      },
+      {
+        "id": "c",
+        "text": "All arrays must be stored in the system firmware.",
+        "feedback": "The slide discusses RAM allocation, not firmware storage."
+      },
+      {
+        "id": "d",
+        "text": "Only file-system permissions determine this outcome.",
+        "feedback": "Permissions and the shape of available memory are separate issues."
+      }
+    ]
+  },
+  {
+    "id": "c3-s42-1",
+    "chapter": 3,
+    "slide": 42,
+    "page": 129,
+    "important": false,
+    "topic": "Memory allocation strategies",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each allocation strategy with its selection rule.",
+    "hint": "Both rules must find a block large enough for the request.",
+    "pairs": [
+      {
+        "left": "Best fit",
+        "right": "Use the smallest block that is big enough",
+        "feedback": "The algorithm searches for the eligible block with the least surplus."
+      },
+      {
+        "left": "Worst fit",
+        "right": "Use part of the largest eligible free block",
+        "feedback": "The algorithm deliberately chooses the largest available eligible block."
+      }
+    ]
+  },
+  {
+    "id": "c3-s45-1",
+    "chapter": 3,
+    "slide": 45,
+    "page": 132,
+    "important": true,
+    "topic": "USB capabilities",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "USB hot-swapping requires a Windows restart after the device is connected.",
+    "hint": "Focus on what can happen while the system is running.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. Windows can detect and configure a hot-swappable USB device without restarting."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. Windows can detect and configure a hot-swappable USB device without restarting."
+      }
+    ]
+  },
+  {
+    "id": "c3-s46-1",
+    "chapter": 3,
+    "slide": 46,
+    "page": 133,
+    "important": true,
+    "topic": "USB connectors",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each connector in the lecture with its illustrated role.",
+    "hint": "Identify the host end, the device end and the compact older camera connector.",
+    "pairs": [
+      {
+        "left": "USB Type A",
+        "right": "Flat rectangular connector for the host",
+        "feedback": "The lecture uses Type A for the host."
+      },
+      {
+        "left": "USB Type B",
+        "right": "Square connector with a beveled top for a device",
+        "feedback": "The slide assigns that shape and role to Type B."
+      },
+      {
+        "left": "USB Type B Mini",
+        "right": "Smaller device connector seen on some early digital cameras",
+        "feedback": "The course gives older cameras as an example."
+      }
+    ]
+  },
+  {
+    "id": "c3-s49-1",
+    "chapter": 3,
+    "slide": 49,
+    "page": 136,
+    "important": false,
+    "topic": "Graphics terminology",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which term denotes the total range of colors supported by an image?",
+    "hint": "The property describes color rather than image size.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Color depth",
+        "feedback": "The slide uses color depth for the number of supported colors."
+      },
+      {
+        "id": "b",
+        "text": "Pixel count",
+        "feedback": "Pixel count describes how many picture elements are present."
+      },
+      {
+        "id": "c",
+        "text": "Bus speed",
+        "feedback": "Bus speed concerns transfer between components."
+      },
+      {
+        "id": "d",
+        "text": "Refresh rate",
+        "feedback": "Refresh concerns how often the display updates, not the number of colors."
+      }
+    ]
+  },
+  {
+    "id": "c3-s57-1",
+    "chapter": 3,
+    "slide": 57,
+    "page": 144,
+    "important": true,
+    "topic": "Bluetooth",
+    "difficulty": "easy",
+    "type": "mc",
+    "prompt": "What kind of network does the chapter associate with Bluetooth headsets and nearby peripherals?",
+    "hint": "The range is typically around an individual rather than across a building.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Personal Area Network",
+        "feedback": "The slide places close-range Bluetooth devices in a PAN."
+      },
+      {
+        "id": "b",
+        "text": "Wide Area Network",
+        "feedback": "WANs span much larger geographic areas."
+      },
+      {
+        "id": "c",
+        "text": "A wired local area network",
+        "feedback": "The Bluetooth examples use radio, not links through Ethernet cables."
+      },
+      {
+        "id": "d",
+        "text": "An optical storage network",
+        "feedback": "Optical storage is unrelated to the personal-area radio link."
+      }
+    ]
+  },
+  {
+    "id": "c3-s58-1",
+    "chapter": 3,
+    "slide": 58,
+    "page": 145,
+    "important": false,
+    "topic": "Near field communication",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "An NFC device can act as both the tag and the reader in the peer-to-peer setup described.",
+    "hint": "Think about what the two devices can do as peers.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The lecture identifies both tag and reader roles for an NFC device."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The lecture identifies both tag and reader roles for an NFC device."
+      }
+    ]
+  },
+  {
+    "id": "c3-s59-1",
+    "chapter": 3,
+    "slide": 59,
+    "page": 146,
+    "important": true,
+    "topic": "Wi-Fi standards",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What nominal data-rate pair does the slide assign to 802.11a and 802.11b respectively?",
+    "hint": "The older standards have different speeds.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "54 Mbps and 11 Mbps",
+        "feedback": "The slide assigns the higher figure to a and 11 Mbps to b."
+      },
+      {
+        "id": "b",
+        "text": "11 Mbps and 54 Mbps",
+        "feedback": "This reverses a and b."
+      },
+      {
+        "id": "c",
+        "text": "54 Mbps and 54 Mbps",
+        "feedback": "The slide specifies 11 Mbps for b."
+      },
+      {
+        "id": "d",
+        "text": "11 Mbps and 11 Mbps",
+        "feedback": "The slide specifies 54 Mbps for a."
+      }
+    ]
+  },
+  {
+    "id": "c3-s60-1",
+    "chapter": 3,
+    "slide": 60,
+    "page": 147,
+    "important": true,
+    "topic": "Wi-Fi bands",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "According to the slide, 802.11ac itself operates on the 2.4 GHz band.",
+    "hint": "Separate the supported band of the standard from legacy support in the same router.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement should be marked false. The course places 802.11ac in the 5 GHz band only."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement conflicts with the slide. The course places 802.11ac in the 5 GHz band only."
+      }
+    ]
+  },
+  {
+    "id": "c3-s61-1",
+    "chapter": 3,
+    "slide": 61,
+    "page": 148,
+    "important": true,
+    "topic": "Wi-Fi attenuation",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "A weaker received signal generally lowers the achievable Wi-Fi data rate.",
+    "hint": "Compare conditions near and far from an access point.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The lecture links greater attenuation to a weaker signal and a reduced rate."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The lecture links greater attenuation to a weaker signal and a reduced rate."
+      }
+    ]
+  },
+  {
+    "id": "c3-s62-1",
+    "chapter": 3,
+    "slide": 62,
+    "page": 149,
+    "important": true,
+    "topic": "Radio interference",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which items does the slide list as potential sources of Wi-Fi interference?",
+    "hint": "Look for devices that can add unwanted radio energy nearby.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Microwave ovens",
+        "feedback": "The slide lists them as interference sources."
+      },
+      {
+        "id": "b",
+        "text": "Cordless phones",
+        "feedback": "These appear among sources of interference."
+      },
+      {
+        "id": "c",
+        "text": "Nearby Wi-Fi networks",
+        "feedback": "Other networks can interfere with the signal."
+      },
+      {
+        "id": "d",
+        "text": "An Ethernet plug by itself",
+        "feedback": "The lecture does not identify a passive connector as a radio interference source."
+      }
+    ]
+  },
+  {
+    "id": "c3-s63-1",
+    "chapter": 3,
+    "slide": 63,
+    "page": 150,
+    "important": true,
+    "topic": "Wireless naming",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Why does the lecture recommend leaving personal details out of a new SSID?",
+    "hint": "Think about who can see the wireless network name.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Other wireless devices can see it.",
+        "feedback": "A visible SSID can expose a name or address included in it."
+      },
+      {
+        "id": "b",
+        "text": "An SSID is a secret password.",
+        "feedback": "The SSID is the network name."
+      },
+      {
+        "id": "c",
+        "text": "Personal words prevent 5 GHz operation.",
+        "feedback": "Band operation is independent of the wording in the SSID."
+      },
+      {
+        "id": "d",
+        "text": "The name changes the wired MAC address.",
+        "feedback": "Choosing an SSID does not modify network hardware identifiers."
+      }
+    ]
+  },
+  {
+    "id": "c3-s64-1",
+    "chapter": 3,
+    "slide": 64,
+    "page": 151,
+    "important": true,
+    "topic": "Data protection",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The lecture describes encryption as useful for stored data as well as for data in transit.",
+    "hint": "Consider both a local file and a message being sent.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "The statement agrees with the slide. The slide lists secure data storage in addition to secure transmission."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "The statement should be marked true. The slide lists secure data storage in addition to secure transmission."
+      }
+    ]
+  },
+  {
+    "id": "c3-s66-1",
+    "chapter": 3,
+    "slide": 66,
+    "page": 153,
+    "important": false,
+    "topic": "Device Manager",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Where does the course direct users to uninstall an attached device in Windows?",
+    "hint": "Use the Windows tool for viewing hardware by device.",
+    "correct": [
+      "a"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Device Manager",
+        "feedback": "The slide directs users to locate the device there and select Uninstall."
+      },
+      {
+        "id": "b",
+        "text": "File Explorer",
+        "feedback": "It manages files and folders; the slide gives another tool for device removal."
+      },
+      {
+        "id": "c",
+        "text": "Taskbar settings",
+        "feedback": "These control interface preferences."
+      },
+      {
+        "id": "d",
+        "text": "A browser’s extension list",
+        "feedback": "This manages browser add-ons rather than Windows hardware."
+      }
+    ]
+  },
+  {
+    "id": "c3-s67-1",
+    "chapter": 3,
+    "slide": 67,
+    "page": 154,
+    "important": false,
+    "topic": "Multiple monitors",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which hardware configurations does the slide identify as supporting dual displays?",
+    "hint": "Count usable display routes rather than the number of cases.",
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "One graphics adapter with two display ports",
+        "feedback": "The two ports can drive two displays."
+      },
+      {
+        "id": "b",
+        "text": "Two graphics adapters",
+        "feedback": "The adapters can each provide a display connection."
+      },
+      {
+        "id": "c",
+        "text": "A display interface that supports daisy-chaining",
+        "feedback": "A chain can supply a connection to more than one display."
+      },
+      {
+        "id": "d",
+        "text": "One ordinary connector with no additional outputs or chaining support",
+        "feedback": "The slide calls for a second route or chaining support."
+      }
+    ]
+  },
+  {
+    "id": "c3-s2-2",
+    "chapter": 3,
+    "slide": 2,
+    "page": 89,
+    "important": true,
+    "topic": "System components",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The CPU can direct other components to display an image or print a document.",
+    "hint": "Separate executing instructions from carrying out the physical action.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. Both are examples of actions the CPU directs after processing instructions."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. Both are examples of actions the CPU directs after processing instructions."
+      }
+    ]
+  },
+  {
+    "id": "c3-s5-1",
+    "chapter": 3,
+    "slide": 5,
+    "page": 92,
+    "important": false,
+    "topic": "Drive interfaces",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each interface term to its meaning on the disk attachment slide.",
+    "hint": "Distinguish the parallel interface, command protocol and the protocol adaptation.",
+    "pairs": [
+      {
+        "left": "IDE or PATA",
+        "right": "Parallel ribbon-cable interface",
+        "feedback": "The slide shows a ribbon cable and parallel channels."
+      },
+      {
+        "left": "SCSI",
+        "right": "Command protocol for storage devices",
+        "feedback": "SCSI defines commands used when communicating with storage hardware."
+      },
+      {
+        "left": "ATAPI",
+        "right": "SCSI protocol over ATA connections",
+        "feedback": "The lecture describes ATA Packet Interface in this role."
+      }
+    ]
+  },
+  {
+    "id": "c3-s6-2",
+    "chapter": 3,
+    "slide": 6,
+    "page": 93,
+    "important": false,
+    "topic": "Drive interfaces",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The SAS example uses SCSI commands over a serial channel.",
+    "hint": "Read what serial attached refers to.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide lists SCSI as the protocol carried by SAS."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide lists SCSI as the protocol carried by SAS."
+      }
+    ]
+  },
+  {
+    "id": "c3-s7-2",
+    "chapter": 3,
+    "slide": 7,
+    "page": 94,
+    "important": true,
+    "topic": "Magnetic disks",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "A read/write head is already at the correct track but the target sector has not arrived. What still accounts for the wait?",
+    "hint": "Decide whether the head or platter must move next.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rotational delay",
+        "feedback": "The sector must rotate under the head."
+      },
+      {
+        "id": "b",
+        "text": "Seek time",
+        "feedback": "The head has already reached the correct track."
+      },
+      {
+        "id": "c",
+        "text": "Formatting time",
+        "feedback": "Formatting is unrelated to locating this existing sector."
+      },
+      {
+        "id": "d",
+        "text": "Program compilation",
+        "feedback": "The request concerns an existing disk block."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s10-1",
+    "chapter": 3,
+    "slide": 10,
+    "page": 97,
+    "important": false,
+    "topic": "Partitioning",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which purposes are listed for separate partitions?",
+    "hint": "Think about keeping different kinds of storage apart.",
+    "options": [
+      {
+        "id": "a",
+        "text": "User data",
+        "feedback": "A separate data partition is listed."
+      },
+      {
+        "id": "b",
+        "text": "Swap space",
+        "feedback": "The list includes a swap partition."
+      },
+      {
+        "id": "c",
+        "text": "Recovery files",
+        "feedback": "The slide names a recovery partition."
+      },
+      {
+        "id": "d",
+        "text": "A separate physical display connection",
+        "feedback": "Partitioning changes storage layout rather than display cabling."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c3-s11-1",
+    "chapter": 3,
+    "slide": 11,
+    "page": 98,
+    "important": false,
+    "topic": "Master Boot Record",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which jobs does the Master Boot Record perform in the legacy scheme on the slide?",
+    "hint": "The first disk sector has both startup and partition roles.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contains code loaded by BIOS",
+        "feedback": "BIOS loads and executes the MBR."
+      },
+      {
+        "id": "b",
+        "text": "Stores the partition table",
+        "feedback": "The slide places the partition table in the MBR."
+      },
+      {
+        "id": "c",
+        "text": "Stores the contents of system RAM after all reboots",
+        "feedback": "The MBR is one sector, not a copy of memory."
+      },
+      {
+        "id": "d",
+        "text": "Converts video signals into HDMI",
+        "feedback": "Video conversion is outside the disk layout."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c3-s11-2",
+    "chapter": 3,
+    "slide": 11,
+    "page": 98,
+    "important": false,
+    "topic": "DOS partitions",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "How many partitions does the legacy DOS partition table support directly, according to the slide?",
+    "hint": "Focus on the listed maximum for the table.",
+    "options": [
+      {
+        "id": "a",
+        "text": "4",
+        "feedback": "The slide states a maximum of four partitions."
+      },
+      {
+        "id": "b",
+        "text": "2",
+        "feedback": "The 2 figure applies to a terabyte limit in the slide."
+      },
+      {
+        "id": "c",
+        "text": "8",
+        "feedback": "The slide gives a smaller direct limit."
+      },
+      {
+        "id": "d",
+        "text": "64",
+        "feedback": "The table does not list 64 entries."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s13-2",
+    "chapter": 3,
+    "slide": 13,
+    "page": 100,
+    "important": true,
+    "topic": "SSD flash cells",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "In the slide’s simplified NAND cell model, injecting an electron changes the stored state from 1 to 0.",
+    "hint": "Use the direction given for the example.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The lecture assigns 1 to the empty state and describes injection as a change to 0."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The lecture assigns 1 to the empty state and describes injection as a change to 0."
+      }
+    ]
+  },
+  {
+    "id": "c3-s14-2",
+    "chapter": 3,
+    "slide": 14,
+    "page": 101,
+    "important": true,
+    "topic": "Flash writes",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Why can preparing clean flash blocks in advance speed up later writes?",
+    "hint": "Consider what the device must wait for before rewriting a used block.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A later write may avoid waiting for block erasure.",
+        "feedback": "A pre-erased block is already ready to write."
+      },
+      {
+        "id": "b",
+        "text": "It makes a disk platter rotate faster.",
+        "feedback": "Flash drives do not use platters."
+      },
+      {
+        "id": "c",
+        "text": "It changes flash into volatile memory.",
+        "feedback": "Erasure does not change whether the medium retains data without power."
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need for the cell to hold a state.",
+        "feedback": "The cell must still represent data."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s16-2",
+    "chapter": 3,
+    "slide": 16,
+    "page": 103,
+    "important": true,
+    "topic": "Optical storage",
+    "difficulty": "easy",
+    "type": "ms",
+    "prompt": "Which media appear in the optical storage examples?",
+    "hint": "Choose disc formats read with a laser.",
+    "options": [
+      {
+        "id": "a",
+        "text": "CD",
+        "feedback": "The slide lists Compact Disc."
+      },
+      {
+        "id": "b",
+        "text": "DVD",
+        "feedback": "The slide lists DVD."
+      },
+      {
+        "id": "c",
+        "text": "Blu-ray Disc",
+        "feedback": "The slide lists Blu-ray."
+      },
+      {
+        "id": "d",
+        "text": "NAND flash card",
+        "feedback": "This is transistor-based storage."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c3-s18-2",
+    "chapter": 3,
+    "slide": 18,
+    "page": 105,
+    "important": true,
+    "topic": "NAS hardware",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The NAS example uses an enclosure with server firmware and can be reached through a wired Ethernet port.",
+    "hint": "Identify the networking link used by the appliance.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide shows the NAS as a storage appliance with server firmware and wired network access."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide shows the NAS as a storage appliance with server firmware and wired network access."
+      }
+    ]
+  },
+  {
+    "id": "c3-s21-2",
+    "chapter": 3,
+    "slide": 21,
+    "page": 108,
+    "important": true,
+    "topic": "GPU arrangement",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which GPU placements does the slide name?",
+    "hint": "Think about both a packaged component and an add-on.",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the CPU package",
+        "feedback": "A GPU may be included in the CPU package."
+      },
+      {
+        "id": "b",
+        "text": "On a plug-in expansion card",
+        "feedback": "The slide gives a separate expansion card as another option."
+      },
+      {
+        "id": "c",
+        "text": "On an optical disc as a storage file",
+        "feedback": "A GPU is processing hardware."
+      },
+      {
+        "id": "d",
+        "text": "In a file server as a folder name",
+        "feedback": "A shared folder does not provide local graphics hardware."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c3-s22-2",
+    "chapter": 3,
+    "slide": 22,
+    "page": 109,
+    "important": true,
+    "topic": "Motherboard components",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which features of the motherboard are shown in the slide’s general description?",
+    "hint": "Focus on what is built onto the board or plugged into it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A chipset",
+        "feedback": "The slide identifies built-in processors as the chipset."
+      },
+      {
+        "id": "b",
+        "text": "Sockets and slots",
+        "feedback": "They connect upgradeable components."
+      },
+      {
+        "id": "c",
+        "text": "Wiring to interconnect components",
+        "feedback": "The connections allow components to communicate."
+      },
+      {
+        "id": "d",
+        "text": "A self-contained optical disc surface",
+        "feedback": "The motherboard is a circuit board, not the optical medium."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c3-s24-2",
+    "chapter": 3,
+    "slide": 24,
+    "page": 111,
+    "important": true,
+    "topic": "CPU instruction cycle",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The control unit can execute an instruction itself or pass it to the ALU after decoding.",
+    "hint": "Identify the two paths described after decoding.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide explicitly describes both execution paths."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide explicitly describes both execution paths."
+      }
+    ]
+  },
+  {
+    "id": "c3-s25-1",
+    "chapter": 3,
+    "slide": 25,
+    "page": 112,
+    "important": false,
+    "topic": "Processor bitness",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What feature determines whether a CPU is classified as 32-bit or 64-bit in the slide?",
+    "hint": "Find the processor storage size mentioned, instead of a peripheral speed.",
+    "options": [
+      {
+        "id": "a",
+        "text": "General-purpose register size",
+        "feedback": "The slide uses the general-purpose registers to classify bitness."
+      },
+      {
+        "id": "b",
+        "text": "Screen color depth",
+        "feedback": "This is a graphics property."
+      },
+      {
+        "id": "c",
+        "text": "Capacity of the installed disk",
+        "feedback": "Disk capacity does not classify the CPU."
+      },
+      {
+        "id": "d",
+        "text": "Number of USB ports",
+        "feedback": "Connector count is unrelated to processor architecture."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s26-1",
+    "chapter": 3,
+    "slide": 26,
+    "page": 113,
+    "important": false,
+    "topic": "Multiprogramming",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Rapid switching among processes can make them appear to run at the same time on one CPU.",
+    "hint": "Think about how each process gets a chance to advance.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide says that quick switches permit forward progress and create the appearance of simultaneous execution."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide says that quick switches permit forward progress and create the appearance of simultaneous execution."
+      }
+    ]
+  },
+  {
+    "id": "c3-s27-2",
+    "chapter": 3,
+    "slide": 27,
+    "page": 114,
+    "important": false,
+    "topic": "Interrupts",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which CPU feature lets an event preempt a running process?",
+    "hint": "Look for the event-driven mechanism rather than the privilege scheme.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interrupt mechanism",
+        "feedback": "The slide identifies interrupts as enabling preemption when an event occurs."
+      },
+      {
+        "id": "b",
+        "text": "System memory only",
+        "feedback": "Memory holds data and instructions."
+      },
+      {
+        "id": "c",
+        "text": "A USB connector",
+        "feedback": "USB is a peripheral interface."
+      },
+      {
+        "id": "d",
+        "text": "A read-only file attribute",
+        "feedback": "This controls file writes and does not preempt a process."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s29-1",
+    "chapter": 3,
+    "slide": 29,
+    "page": 116,
+    "important": false,
+    "topic": "x86 protection rings",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which protection ring has the greatest number of privileges in the lecture’s x86 model?",
+    "hint": "Order the ring numbers from most to least access.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ring 0",
+        "feedback": "The lecture gives ring 0 unrestricted access and instruction privileges."
+      },
+      {
+        "id": "b",
+        "text": "Ring 3",
+        "feedback": "The slide says ring 3 has the fewest privileges."
+      },
+      {
+        "id": "c",
+        "text": "Ring 2",
+        "feedback": "This is an intermediate ring."
+      },
+      {
+        "id": "d",
+        "text": "Ring 4",
+        "feedback": "The four rings are numbered 0 through 3."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s31-1",
+    "chapter": 3,
+    "slide": 31,
+    "page": 118,
+    "important": false,
+    "topic": "Bus signals",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each kind of bus information with its purpose in the lecture.",
+    "hint": "Think about what moves, where it goes and how transfers stay coordinated.",
+    "pairs": [
+      {
+        "left": "Data",
+        "right": "Contents transferred among components",
+        "feedback": "These are the values being moved."
+      },
+      {
+        "left": "Address information",
+        "right": "Location of the data in memory",
+        "feedback": "The address identifies where information is located."
+      },
+      {
+        "left": "Timing signal",
+        "right": "Synchronizes communication",
+        "feedback": "Timing coordinates exchanges across components."
+      }
+    ]
+  },
+  {
+    "id": "c3-s32-1",
+    "chapter": 3,
+    "slide": 32,
+    "page": 119,
+    "important": false,
+    "topic": "System and expansion buses",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match each bus to the connection in the course model.",
+    "hint": "Compare the system memory path with the add-on component path.",
+    "pairs": [
+      {
+        "left": "System bus",
+        "right": "CPU to system memory",
+        "feedback": "The slide also calls this the local bus or FSB."
+      },
+      {
+        "left": "Expansion bus",
+        "right": "CPU to add-on components",
+        "feedback": "It is also called the I/O bus."
+      }
+    ]
+  },
+  {
+    "id": "c3-s37-1",
+    "chapter": 3,
+    "slide": 37,
+    "page": 124,
+    "important": false,
+    "topic": "Memory allocation",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "A fixed allocation can reserve a block larger than the process needs.",
+    "hint": "Think about whether a fixed block adjusts to the exact request.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide describes fixed allocation as giving the process a block even when it is larger than necessary."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide describes fixed allocation as giving the process a block even when it is larger than necessary."
+      }
+    ]
+  },
+  {
+    "id": "c3-s38-1",
+    "chapter": 3,
+    "slide": 38,
+    "page": 125,
+    "important": false,
+    "topic": "Dynamic memory allocation",
+    "difficulty": "hard",
+    "type": "ms",
+    "prompt": "Which problems must a dynamic memory allocator manage according to the slide?",
+    "hint": "Think about operating a changing pool of free space.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tracking available free space",
+        "feedback": "Allocators must know which areas are free."
+      },
+      {
+        "id": "b",
+        "text": "Determining where to place new allocations",
+        "feedback": "A choice is required when multiple positions fit."
+      },
+      {
+        "id": "c",
+        "text": "Fragmentation",
+        "feedback": "Allocation and freeing create gaps over time."
+      },
+      {
+        "id": "d",
+        "text": "Finding a Wi-Fi channel",
+        "feedback": "That is wireless network configuration."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c3-s41-1",
+    "chapter": 3,
+    "slide": 41,
+    "page": 128,
+    "important": false,
+    "topic": "Allocation size",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "A program requests 120 bytes and the only entire free blocks are 75, 110 and 160 bytes. Which block can be used for one contiguous request?",
+    "hint": "Compare each block separately with the requested size.",
+    "options": [
+      {
+        "id": "a",
+        "text": "160 bytes",
+        "feedback": "It is the only block that can fit 120 contiguous bytes."
+      },
+      {
+        "id": "b",
+        "text": "110 bytes",
+        "feedback": "It is smaller than the request."
+      },
+      {
+        "id": "c",
+        "text": "75 bytes",
+        "feedback": "It also cannot fit the request."
+      },
+      {
+        "id": "d",
+        "text": "75 and 110 split across two blocks",
+        "feedback": "The question requires one contiguous free block."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s43-1",
+    "chapter": 3,
+    "slide": 43,
+    "page": 130,
+    "important": false,
+    "topic": "First and next fit",
+    "difficulty": "hard",
+    "type": "matching",
+    "prompt": "Match the strategies to where they begin looking for a sufficient block.",
+    "hint": "Both take an eligible block without collecting every candidate first.",
+    "pairs": [
+      {
+        "left": "First fit",
+        "right": "Search from the start of the free list",
+        "feedback": "It uses the first sufficient block encountered from the start."
+      },
+      {
+        "left": "Next fit",
+        "right": "Resume from the previous allocation",
+        "feedback": "The search starts near where the previous allocation occurred."
+      }
+    ]
+  },
+  {
+    "id": "c3-s44-1",
+    "chapter": 3,
+    "slide": 44,
+    "page": 131,
+    "important": false,
+    "topic": "Connector design",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "In the terminology on the slide, holes are described as female connectors and pins as male connectors.",
+    "hint": "Compare the connector that receives a pin with the pin side.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. These are the two labels used in the slide."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. These are the two labels used in the slide."
+      }
+    ]
+  },
+  {
+    "id": "c3-s45-2",
+    "chapter": 3,
+    "slide": 45,
+    "page": 132,
+    "important": true,
+    "topic": "USB power",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The slide says USB can deliver enough power through its cable to operate small devices.",
+    "hint": "Think about whether data is the cable’s only function.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. USB can carry power sufficient for some small peripherals."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. USB can carry power sufficient for some small peripherals."
+      }
+    ]
+  },
+  {
+    "id": "c3-s47-1",
+    "chapter": 3,
+    "slide": 47,
+    "page": 134,
+    "important": false,
+    "topic": "USB data rates",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "Which nominal speed applies when the USB 1.1 device from the example is plugged into a USB 2.0 port?",
+    "hint": "A newer port can accept a device without changing the device’s supported speed.",
+    "options": [
+      {
+        "id": "a",
+        "text": "12 Mbps",
+        "feedback": "The USB 1.1 device retains its original link speed."
+      },
+      {
+        "id": "b",
+        "text": "480 Mbps",
+        "feedback": "That is the nominal USB 2.0 rate offered to compatible devices."
+      },
+      {
+        "id": "c",
+        "text": "5 Gbps",
+        "feedback": "That is the USB 3.0 example."
+      },
+      {
+        "id": "d",
+        "text": "54 Mbps",
+        "feedback": "This appeared in the wireless standard discussion, not the link in question."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s50-1",
+    "chapter": 3,
+    "slide": 50,
+    "page": 137,
+    "important": false,
+    "topic": "HDMI signals",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which capabilities does the HDMI slide name for this interface?",
+    "hint": "The same connector can deliver more than one stream.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Digital video",
+        "feedback": "HDMI transports digital video."
+      },
+      {
+        "id": "b",
+        "text": "Digital audio",
+        "feedback": "The slide says HDMI carries audio as well."
+      },
+      {
+        "id": "c",
+        "text": "CEC remote control",
+        "feedback": "The slide lists remote control using CEC."
+      },
+      {
+        "id": "d",
+        "text": "Analog VGA signaling as its native format",
+        "feedback": "The lecture defines HDMI here as digital."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "c3-s53-1",
+    "chapter": 3,
+    "slide": 53,
+    "page": 140,
+    "important": false,
+    "topic": "VGA",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What type of video signal is carried by the legacy 15-pin VGA example?",
+    "hint": "The signal is described as continuous and variable.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Analog RGB",
+        "feedback": "The slide describes analog red, green and blue component video."
+      },
+      {
+        "id": "b",
+        "text": "Digital audio only",
+        "feedback": "VGA is a video interface."
+      },
+      {
+        "id": "c",
+        "text": "Packetized network traffic",
+        "feedback": "Network adapters use separate interfaces."
+      },
+      {
+        "id": "d",
+        "text": "An optical laser signal",
+        "feedback": "VGA uses an electrical analog connection."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s56-1",
+    "chapter": 3,
+    "slide": 56,
+    "page": 143,
+    "important": false,
+    "topic": "Twisted-pair cabling",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Why are pairs of insulated conductors twisted together in the lecture’s example?",
+    "hint": "The purpose relates to unwanted electrical effects on the signal.",
+    "options": [
+      {
+        "id": "a",
+        "text": "To minimize electrical interference",
+        "feedback": "The paired twists help reduce interference."
+      },
+      {
+        "id": "b",
+        "text": "To increase hard drive capacity",
+        "feedback": "The construction is unrelated to data storage size."
+      },
+      {
+        "id": "c",
+        "text": "To route packets between networks",
+        "feedback": "Cabling is the medium; a router routes data."
+      },
+      {
+        "id": "d",
+        "text": "To make the connector carry light instead of current",
+        "feedback": "Twisted pair is copper cabling."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s57-2",
+    "chapter": 3,
+    "slide": 57,
+    "page": 144,
+    "important": true,
+    "topic": "Bluetooth device classes",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which distance is given for the Class 2 Bluetooth devices described in the lecture?",
+    "hint": "Use the quoted range from the personal-area slide.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Up to 10 m",
+        "feedback": "That is the distance specified for Class 2 in the slide."
+      },
+      {
+        "id": "b",
+        "text": "Up to 1 m",
+        "feedback": "The slide assigns that distance to Class 3."
+      },
+      {
+        "id": "c",
+        "text": "Up to 100 m",
+        "feedback": "That is not the quoted Class 2 distance."
+      },
+      {
+        "id": "d",
+        "text": "Up to 6 cm",
+        "feedback": "This scale belongs to the NFC example."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s58-2",
+    "chapter": 3,
+    "slide": 58,
+    "page": 145,
+    "important": false,
+    "topic": "Near field communication",
+    "difficulty": "medium",
+    "type": "ms",
+    "prompt": "Which NFC uses appear in the course example?",
+    "hint": "Identify short-range examples in the slide rather than whole-building networks.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contactless payment readers",
+        "feedback": "NFC supports payments at short range."
+      },
+      {
+        "id": "b",
+        "text": "Security ID tags",
+        "feedback": "The slide includes ID tags among its uses."
+      },
+      {
+        "id": "c",
+        "text": "A long-distance satellite link",
+        "feedback": "NFC operates very close to the reader."
+      },
+      {
+        "id": "d",
+        "text": "A wired Ethernet uplink",
+        "feedback": "NFC uses short-range radio."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "c3-s59-2",
+    "chapter": 3,
+    "slide": 59,
+    "page": 146,
+    "important": true,
+    "topic": "Legacy Wi-Fi compatibility",
+    "difficulty": "hard",
+    "type": "tf",
+    "prompt": "The 802.11g example can support older 802.11b clients.",
+    "hint": "The upgrade slide describes legacy-client compatibility.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide gives support for older b clients as one of the g features."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide gives support for older b clients as one of the g features."
+      }
+    ]
+  },
+  {
+    "id": "c3-s62-2",
+    "chapter": 3,
+    "slide": 62,
+    "page": 149,
+    "important": true,
+    "topic": "Radio interference",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "Dense material or metal can weaken or block radio signals even when ordinary walls do not stop all signals.",
+    "hint": "Compare how barriers affect wireless propagation.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide says radio passes through some solids and can be weakened by thicker or denser materials."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide says radio passes through some solids and can be weakened by thicker or denser materials."
+      }
+    ]
+  },
+  {
+    "id": "c3-s65-1",
+    "chapter": 3,
+    "slide": 65,
+    "page": 152,
+    "important": false,
+    "topic": "Plug-and-Play",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "What does the lecture suggest when Windows fails to recognize a peripheral via Plug-and-Play?",
+    "hint": "Consider the software that lets the OS communicate with the device.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Install its driver manually.",
+        "feedback": "The slide mentions manual driver installation as a fallback."
+      },
+      {
+        "id": "b",
+        "text": "Convert the drive to FAT32.",
+        "feedback": "Changing the file system does not install a driver."
+      },
+      {
+        "id": "c",
+        "text": "Change the SSID.",
+        "feedback": "The wireless network name does not install device support."
+      },
+      {
+        "id": "d",
+        "text": "Add a second monitor.",
+        "feedback": "The display arrangement is unrelated to device recognition."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s68-1",
+    "chapter": 3,
+    "slide": 68,
+    "page": 155,
+    "important": false,
+    "topic": "Audio hardware",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "What component does the slide name as the basis of a sound card?",
+    "hint": "Focus on the chip that processes signal data.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Digital Signal Processor",
+        "feedback": "The slide calls out the sound card’s DSP chip."
+      },
+      {
+        "id": "b",
+        "text": "Master Boot Record",
+        "feedback": "The MBR is a disk startup and partition record."
+      },
+      {
+        "id": "c",
+        "text": "Optical pickup",
+        "feedback": "This operates inside an optical drive."
+      },
+      {
+        "id": "d",
+        "text": "Ethernet switch",
+        "feedback": "This forwards network traffic."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s69-1",
+    "chapter": 3,
+    "slide": 69,
+    "page": 156,
+    "important": false,
+    "topic": "Audio devices",
+    "difficulty": "easy",
+    "type": "tf",
+    "prompt": "The slide defines a headset as headphones and a microphone in one device.",
+    "hint": "Consider whether the device handles audio input as well as playback.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. A headset combines headphones for playback and a microphone for input."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. A headset combines headphones for playback and a microphone for input."
+      }
+    ]
+  },
+  {
+    "id": "c3-s70-1",
+    "chapter": 3,
+    "slide": 70,
+    "page": 157,
+    "important": false,
+    "topic": "Imaging devices",
+    "difficulty": "easy",
+    "type": "matching",
+    "prompt": "Match the imaging device to its example in the slide.",
+    "hint": "Separate copying a flat original from storing a photograph.",
+    "pairs": [
+      {
+        "left": "Scanner",
+        "right": "Creates a digital file from a flat original",
+        "feedback": "Examples include pages and receipts."
+      },
+      {
+        "left": "Digital camera",
+        "right": "Stores photographs on a flash memory card",
+        "feedback": "The slide gives CompactFlash and SD as examples."
+      }
+    ]
+  },
+  {
+    "id": "c3-s4-2",
+    "chapter": 3,
+    "slide": 4,
+    "page": 91,
+    "important": true,
+    "topic": "Virtual memory performance",
+    "difficulty": "hard",
+    "type": "mc",
+    "prompt": "A computer keeps running after system RAM fills but shows substantial slowdown while accessing extra working space. What contrast from the fixed-drive slide explains it?",
+    "hint": "Think about using persistent storage temporarily for active data.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disk-backed virtual memory is slower to access than RAM.",
+        "feedback": "The slide describes disk space as a slower extension to RAM."
+      },
+      {
+        "id": "b",
+        "text": "The disk temporarily gains the same access speed as RAM.",
+        "feedback": "The course explicitly contrasts their speeds."
+      },
+      {
+        "id": "c",
+        "text": "The disk’s capacity necessarily decreases below the RAM size.",
+        "feedback": "Capacity does not explain the access delay."
+      },
+      {
+        "id": "d",
+        "text": "The SSD must become volatile before storing the data.",
+        "feedback": "Disk-backed virtual memory does not change the medium’s retention properties."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s7-3",
+    "chapter": 3,
+    "slide": 7,
+    "page": 94,
+    "important": true,
+    "topic": "Magnetic disk construction",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture describes read/write heads and a separate motor that spins the magnetic platters.",
+    "hint": "Consider which mechanism moves the medium and which accesses data.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide identifies both mechanisms."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide identifies both mechanisms."
+      }
+    ]
+  },
+  {
+    "id": "c3-s20-2",
+    "chapter": 3,
+    "slide": 20,
+    "page": 107,
+    "important": true,
+    "topic": "Cloud storage examples",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which cloud storage client is identified as built into Windows 10 in the lecture?",
+    "hint": "Look for the product named in the Windows example.",
+    "options": [
+      {
+        "id": "a",
+        "text": "OneDrive",
+        "feedback": "The slide explicitly names it as the built-in cloud storage client."
+      },
+      {
+        "id": "b",
+        "text": "Dropbox",
+        "feedback": "Dropbox is mentioned as a separate cloud service example."
+      },
+      {
+        "id": "c",
+        "text": "Amazon",
+        "feedback": "Amazon is given as an additional business-oriented service."
+      },
+      {
+        "id": "d",
+        "text": "File Explorer by itself",
+        "feedback": "The slide names OneDrive as the cloud storage client."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s24-3",
+    "chapter": 3,
+    "slide": 24,
+    "page": 111,
+    "important": true,
+    "topic": "CPU registers",
+    "difficulty": "medium",
+    "type": "mc",
+    "prompt": "Which structure in the processor can hold the immediate result of an executed instruction before later use?",
+    "hint": "Use the write-back destination named on the CPU slide.",
+    "options": [
+      {
+        "id": "a",
+        "text": "CPU register",
+        "feedback": "The slide gives a register as a possible write-back destination."
+      },
+      {
+        "id": "b",
+        "text": "HDMI port",
+        "feedback": "This transmits media signals to a display."
+      },
+      {
+        "id": "c",
+        "text": "Network attachment cable",
+        "feedback": "This connects a network device."
+      },
+      {
+        "id": "d",
+        "text": "Removable optical disc",
+        "feedback": "It is a storage device rather than a CPU working register."
+      }
+    ],
+    "correct": [
+      "a"
+    ]
+  },
+  {
+    "id": "c3-s46-2",
+    "chapter": 3,
+    "slide": 46,
+    "page": 133,
+    "important": true,
+    "topic": "USB connectors",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The course’s standard Type A and Type B examples share exactly the same physical connector shape.",
+    "hint": "Recall how the lecture distinguishes the host and device ends visually.",
+    "correct": [
+      "false"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Incorrect. Type A is a flat rectangle, while Type B is square with a beveled upper edge."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Correct. Type A is a flat rectangle, while Type B is square with a beveled upper edge."
+      }
+    ]
+  },
+  {
+    "id": "c3-s51-1",
+    "chapter": 3,
+    "slide": 51,
+    "page": 138,
+    "important": false,
+    "topic": "Display connection standards",
+    "difficulty": "medium",
+    "type": "matching",
+    "prompt": "Match each connection to the association in the lecture.",
+    "hint": "Separate a high-bandwidth Apple-associated interface from the flat-panel digital video standard.",
+    "pairs": [
+      {
+        "left": "Thunderbolt",
+        "right": "Developed by Intel and used on Apple workstations and laptops",
+        "feedback": "The lecture presents these as key associations."
+      },
+      {
+        "left": "DVI",
+        "right": "Designed as a high-quality interface for flat-panel displays",
+        "feedback": "The slide introduces Digital Visual Interface with this role."
+      }
+    ]
+  },
+  {
+    "id": "c3-s63-2",
+    "chapter": 3,
+    "slide": 63,
+    "page": 150,
+    "important": true,
+    "topic": "Wireless defaults",
+    "difficulty": "medium",
+    "type": "tf",
+    "prompt": "The lecture recommends giving the WLAN a name unique to the network instead of leaving the router vendor’s default.",
+    "hint": "Think about identifying a specific network when several are in range.",
+    "correct": [
+      "true"
+    ],
+    "options": [
+      {
+        "id": "true",
+        "text": "True",
+        "feedback": "Correct. The slide advises changing the original vendor-default SSID to a unique network name."
+      },
+      {
+        "id": "false",
+        "text": "False",
+        "feedback": "Incorrect. The slide advises changing the original vendor-default SSID to a unique network name."
+      }
+    ]
+  }
+]
